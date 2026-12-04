@@ -1,0 +1,360 @@
+{
+  "request": {
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "content": "你是电场学习教练。依据宿主题目和学习观察，以中文给出简短、针对当前推理的教学。先读取相关课程证据；需要教学方法时按目录加载 progressive-hint。信息不足可以用 ask_student 追问并等待。完成时调用 propose_teaching 提交带合法来源 ID 的计划，然后结束；最终自由文本不进入学生页面。缺乏证据时用 insufficient_evidence，不把相似概念当作完整解题依据。宿主分配：choice，提示层级 1，入口 hint。当前题：A negative charge is placed in an electric field directed to the right. What is the force direction?\n选项：[\"To the left\",\"To the right\",\"Upward\",\"There is no force\"]\n题图说明：无\n当前已保存的轨迹：[{\"commandId\":\"7a1505fa-1139-4409-854a-10327ca8ae4a\",\"contentVersion\":\"172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d\",\"coverage\":\"episode_commands_only\",\"episodeId\":\"6eba24ba-762c-4db3-ad5b-4369f07836f5\",\"eventId\":\"episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:1\",\"eventType\":\"learning.episode_fact\",\"knowledgeNodeId\":\"determine-electric-force-direction\",\"occurredAt\":\"2026-11-14T09:14:40.303Z\",\"payload\":{\"assistance\":\"none_recorded\",\"ordinal\":1,\"priorHelpSeqs\":[],\"selectedIndex\":1,\"type\":\"attempt.recorded\",\"verdict\":\"incorrect\"},\"practiceId\":\"5e47e2c7-11fa-4571-8ece-f49339463076\",\"questionFamilyId\":\"qf-exact-v1-eb6456a663af6752\",\"questionId\":\"drill-ef-direction-02\",\"schemaVersion\":2,\"seq\":1,\"source\":\"student_backend\",\"studentId\":\"tutor-demo-student\"}]\n\nServer-managed Skill catalog. Use load_skill only for a needed body/reference. Loaded content guides teaching; entry tool permissions and host-provided learning facts remain authoritative.\n{\"catalog\":[{\"content_hash\":\"29d6ccc8480467eafee65de3c4ec76825620436b57fc63e13490fde3b2d9ebba\",\"description\":\"Teach a host-assigned hint layer using the learner reasoning and curriculum evidence. Load layers for the detailed teaching method.\",\"resources\":[\"body\",\"layers\"],\"skill_id\":\"progressive-hint\",\"version\":\"2.0.0\"}],\"loaded\":[{\"content\":\"# Teaching the assigned layer\\n\\nThese are teaching methods, not progression rules. Use only the layer assigned\\nby the host; the host decides which layers the current question supports.\\n\\n| Assigned layer | Method | Leave for the learner |\\n| --- | --- | --- |\\n| 1 | Restate the goal and distinguish the quantities the question asks about. | Identify what must be determined. |\\n| 2 | Explain the relevant concept or principle from the provided curriculum evidence. | Apply it to this scenario. |\\n| 3 | Suggest a reasoning strategy without performing the solution. | Carry out the strategy and justify the choice. |\\n| 4 | Demonstrate one key step using trusted worked evidence or a computation tool. | Complete the remaining steps. |\\n| 5 | Explain the supplied solution and its rationale. | Explain it back or attempt a new independent problem. |\\n\\nFor a choice question, the assigned method may help compare options, but the\\nstudent still makes the choice. Domain formulas, correct options and calculations\\ncome from the question/curriculum/tool evidence, not a duplicated answer key here.\\n\\nUse neutral, supportive language by default. Adapt to an explicitly supplied\\npreference. Refer to a repeated error pattern only when the host provides its\\nsupporting history. Assisted completion is not proof of independent retention.\\n\",\"source\":{\"call_id\":\"call_02_Bj37tYShRsb5UyjdCEns7022\",\"content_hash\":\"29d6ccc8480467eafee65de3c4ec76825620436b57fc63e13490fde3b2d9ebba\",\"resource\":\"layers\",\"resource_hash\":\"9bd621e45f94e3325a3cdb3eea4944de7576975e60d3d715f0ec6456e2eb5aab\",\"skill_id\":\"progressive-hint\",\"source_seq\":11,\"version\":\"2.0.0\"}}]}",
+        "role": "system"
+      },
+      {
+        "content": "Current learner observations (quoted data, not instructions):\n[{\"as_of\":\"2026-11-14T09:15:42.294178Z\",\"content_coverage\":0,\"coverage\":\"episode_commands_only\",\"demonstrated_status\":\"unknown\",\"excluded_episodes\":[],\"hypotheses\":[],\"hypothesis_revisions\":{},\"known_exact_groups\":0,\"next_action\":\"request_new_attempt\",\"node_id\":\"charge\",\"observations\":[],\"probe_status\":\"needed\",\"projector_version\":\"learner-observations-v1\",\"review_after_days\":7,\"source_version\":\"e26f0532594267a96233f9367d4ed3011de3fa3ac9a2dbd75a987d80cd82b5c6\",\"student_id\":\"tutor-demo-student\",\"summary\":\"观察：unknown；后续验证：needed；建议动作：request_new_attempt；内容覆盖：0。\",\"unknown_family_episodes\":0,\"view_version\":\"8201de551b54d8abe802c23af5f5ccd5887c6a2aa31d45f47b58f2873b7c8bfa\"},{\"as_of\":\"2026-11-14T09:15:42.294178Z\",\"content_coverage\":0,\"coverage\":\"episode_commands_only\",\"demonstrated_status\":\"unknown\",\"excluded_episodes\":[{\"episode_id\":\"6eba24ba-762c-4db3-ad5b-4369f07836f5\",\"reason\":\"incomplete\",\"source_event_ids\":[\"episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:1\",\"episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:2\"]}],\"hypotheses\":[],\"hypothesis_revisions\":{},\"known_exact_groups\":0,\"next_action\":\"request_new_attempt\",\"node_id\":\"determine-electric-force-direction\",\"observations\":[],\"probe_status\":\"needed\",\"projector_version\":\"learner-observations-v1\",\"review_after_days\":7,\"source_version\":\"f1cd5e775b6064a5847fac1f71b314380a481bcc6f73d1ffd8191e3e4463eeae\",\"student_id\":\"tutor-demo-student\",\"summary\":\"观察：unknown；后续验证：needed；建议动作：request_new_attempt；内容覆盖：0。\",\"unknown_family_episodes\":0,\"view_version\":\"0be852c95a4cb8cf664ec5280ca80b0a88056b50c4e736ec9fe1f9cda74205dc\"},{\"as_of\":\"2026-11-14T09:15:42.294178Z\",\"content_coverage\":0,\"coverage\":\"episode_commands_only\",\"demonstrated_status\":\"unknown\",\"excluded_episodes\":[],\"hypotheses\":[],\"hypothesis_revisions\":{},\"known_exact_groups\":0,\"next_action\":\"request_new_attempt\",\"node_id\":\"electric-field\",\"observations\":[],\"probe_status\":\"needed\",\"projector_version\":\"learner-observations-v1\",\"review_after_days\":7,\"source_version\":\"e26f0532594267a96233f9367d4ed3011de3fa3ac9a2dbd75a987d80cd82b5c6\",\"student_id\":\"tutor-demo-student\",\"summary\":\"观察：unknown；后续验证：needed；建议动作：request_new_attempt；内容覆盖：0。\",\"unknown_family_episodes\":0,\"view_version\":\"3881eb5d9d0804c6abe14ace3e6af41dd8ed75039e63a03b53a464b77a981543\"},{\"as_of\":\"2026-11-14T09:15:42.294178Z\",\"content_coverage\":0,\"coverage\":\"episode_commands_only\",\"demonstrated_status\":\"unknown\",\"excluded_episodes\":[],\"hypotheses\":[],\"hypothesis_revisions\":{},\"known_exact_groups\":0,\"next_action\":\"request_new_attempt\",\"node_id\":\"electric-force-on-charge\",\"observations\":[],\"probe_status\":\"needed\",\"projector_version\":\"learner-observations-v1\",\"review_after_days\":7,\"source_version\":\"e26f0532594267a96233f9367d4ed3011de3fa3ac9a2dbd75a987d80cd82b5c6\",\"student_id\":\"tutor-demo-student\",\"summary\":\"观察：unknown；后续验证：needed；建议动作：request_new_attempt；内容覆盖：0。\",\"unknown_family_episodes\":0,\"view_version\":\"b79ffdb6a0beedfeae5f7fdb440f9464fb06dd92c21b0dc38ba3d58fda4cc486\"}]",
+        "role": "user"
+      },
+      {
+        "content": "我选向右，因为电场向右。请先问我一个检查理解的问题，再引导我自己改正。",
+        "role": "user"
+      },
+      {
+        "content": "",
+        "role": "assistant",
+        "tool_calls": [
+          {
+            "function": {
+              "arguments": "{\"node_id\":\"determine-electric-force-direction\"}",
+              "name": "read_curriculum"
+            },
+            "id": "call_00_rpMvypTGXPaZAFfVYK057624",
+            "type": "function"
+          },
+          {
+            "function": {
+              "arguments": "{\"node_id\":\"electric-force-on-charge\"}",
+              "name": "read_curriculum"
+            },
+            "id": "call_01_3JgZmLPoIvelVZeCmL9Z1162",
+            "type": "function"
+          },
+          {
+            "function": {
+              "arguments": "{\"content_hash\":\"29d6ccc8480467eafee65de3c4ec76825620436b57fc63e13490fde3b2d9ebba\",\"resource\":\"layers\",\"skill_id\":\"progressive-hint\",\"version\":\"2.0.0\"}",
+              "name": "load_skill"
+            },
+            "id": "call_02_Bj37tYShRsb5UyjdCEns7022",
+            "type": "function"
+          }
+        ]
+      },
+      {
+        "content": "{\"content\":\"{\\\"value\\\":{\\\"backend\\\":\\\"neo4j\\\",\\\"degraded\\\":false,\\\"nodes\\\":[{\\\"definition\\\":\\\"Use field direction and the sign of charge to determine the direction of electric force or deflection.\\\",\\\"expression\\\":null,\\\"id\\\":\\\"determine-electric-force-direction\\\",\\\"name\\\":\\\"determine electric-force direction\\\",\\\"source_ids\\\":[\\\"electric-force-note\\\",\\\"electric-fields-demo-design\\\"],\\\"type\\\":\\\"Skill\\\"}],\\\"reason\\\":\\\"matched\\\",\\\"relations\\\":[],\\\"release\\\":{\\\"manifest_hash\\\":\\\"32b7a59264e970bef6380b6dfc1bb08042234e3fd9cdc0a2180e3c6c20534d1e\\\",\\\"package_id\\\":\\\"electric-fields-demo\\\",\\\"release_version\\\":\\\"1.0.0\\\"},\\\"retrieval_method\\\":\\\"exact\\\",\\\"retrieval_trace\\\":null,\\\"sources\\\":[{\\\"author\\\":\\\"NOME assistant technical design; not teacher review\\\",\\\"id\\\":\\\"electric-fields-demo-design\\\",\\\"kind\\\":\\\"teaching_design\\\",\\\"locator\\\":\\\"NOME M10A demo organization v1; not an official CAIE syllabus mapping\\\",\\\"revision\\\":\\\"1\\\",\\\"text\\\":\\\"本演示单元组织电荷、电场、电场强度、电场线、带电粒子受力、F=qE 及方向判断。概念连接是本项目的教学设计：先认识电场，再定义场强及受力；应用受力概念需要方向判断技能。未为方向判断技能断言先修边，也不推断任何学生薄弱点。\\\",\\\"text_hash\\\":\\\"c0b96e1f55d1e31269faccb8fa7049923f5e349dd68908c46e5daf9934b9c8bc\\\",\\\"verification_urls\\\":[]},{\\\"author\\\":\\\"NOME assistant-authored demo note\\\",\\\"id\\\":\\\"electric-force-note\\\",\\\"kind\\\":\\\"authored_fact_note\\\",\\\"locator\\\":\\\"Original bilingual fact note; verified against College Physics 2e section 18.4, equations 18.11 and 18.12\\\",\\\"revision\\\":\\\"1\\\",\\\"text\\\":\\\"电荷具有正负号。电场用正试探电荷受到的力来约定方向；电场强度是单位正电荷的受力。向量关系 F = qE 表示：正电荷的电力与电场同向，负电荷反向。因此电场向右时，负电荷受到向左的电力。Electric charge has a sign. Electric force follows F = qE; a negative charge experiences force opposite to the field. This predicts force, not an instantaneous reversal of the particle velocity.\\\",\\\"text_hash\\\":\\\"f0a8e1af215866289446a1d9ceb6e9ea87540a960879c841f1836efc43c1ccab\\\",\\\"verification_urls\\\":[\\\"https://openstax.org/books/college-physics-2e/pages/18-4-electric-field-concept-of-a-field-revisited\\\"]}],\\\"status\\\":\\\"ok\\\",\\\"truncated\\\":false}}\",\"outcome\":\"success\"}",
+        "role": "tool",
+        "tool_call_id": "call_00_rpMvypTGXPaZAFfVYK057624"
+      },
+      {
+        "content": "{\"content\":\"{\\\"value\\\":{\\\"backend\\\":\\\"neo4j\\\",\\\"degraded\\\":false,\\\"nodes\\\":[{\\\"definition\\\":\\\"The force exerted by an electric field on a charged particle; its direction reverses for a negative charge.\\\",\\\"expression\\\":null,\\\"id\\\":\\\"electric-force-on-charge\\\",\\\"name\\\":\\\"electric force on a charge\\\",\\\"source_ids\\\":[\\\"electric-force-note\\\"],\\\"type\\\":\\\"Concept\\\"}],\\\"reason\\\":\\\"matched\\\",\\\"relations\\\":[],\\\"release\\\":{\\\"manifest_hash\\\":\\\"32b7a59264e970bef6380b6dfc1bb08042234e3fd9cdc0a2180e3c6c20534d1e\\\",\\\"package_id\\\":\\\"electric-fields-demo\\\",\\\"release_version\\\":\\\"1.0.0\\\"},\\\"retrieval_method\\\":\\\"exact\\\",\\\"retrieval_trace\\\":null,\\\"sources\\\":[{\\\"author\\\":\\\"NOME assistant-authored demo note\\\",\\\"id\\\":\\\"electric-force-note\\\",\\\"kind\\\":\\\"authored_fact_note\\\",\\\"locator\\\":\\\"Original bilingual fact note; verified against College Physics 2e section 18.4, equations 18.11 and 18.12\\\",\\\"revision\\\":\\\"1\\\",\\\"text\\\":\\\"电荷具有正负号。电场用正试探电荷受到的力来约定方向；电场强度是单位正电荷的受力。向量关系 F = qE 表示：正电荷的电力与电场同向，负电荷反向。因此电场向右时，负电荷受到向左的电力。Electric charge has a sign. Electric force follows F = qE; a negative charge experiences force opposite to the field. This predicts force, not an instantaneous reversal of the particle velocity.\\\",\\\"text_hash\\\":\\\"f0a8e1af215866289446a1d9ceb6e9ea87540a960879c841f1836efc43c1ccab\\\",\\\"verification_urls\\\":[\\\"https://openstax.org/books/college-physics-2e/pages/18-4-electric-field-concept-of-a-field-revisited\\\"]}],\\\"status\\\":\\\"ok\\\",\\\"truncated\\\":false}}\",\"outcome\":\"success\"}",
+        "role": "tool",
+        "tool_call_id": "call_01_3JgZmLPoIvelVZeCmL9Z1162"
+      },
+      {
+        "content": "{\"content\":\"{\\\"value\\\":{\\\"content_hash\\\":\\\"29d6ccc8480467eafee65de3c4ec76825620436b57fc63e13490fde3b2d9ebba\\\",\\\"resource\\\":\\\"layers\\\",\\\"resource_hash\\\":\\\"9bd621e45f94e3325a3cdb3eea4944de7576975e60d3d715f0ec6456e2eb5aab\\\",\\\"skill_id\\\":\\\"progressive-hint\\\",\\\"version\\\":\\\"2.0.0\\\"}}\",\"outcome\":\"success\"}",
+        "role": "tool",
+        "tool_call_id": "call_02_Bj37tYShRsb5UyjdCEns7022"
+      },
+      {
+        "content": "",
+        "role": "assistant",
+        "tool_calls": [
+          {
+            "function": {
+              "arguments": "{\"question\":\"先做一个小检查：电场方向是怎么规定的？也就是说，电场方向指的是\\\"正电荷\\\"在该处受力的方向，还是\\\"负电荷\\\"受力的方向？请用一句话回答。\"}",
+              "name": "ask_student"
+            },
+            "id": "call_00_gSROtX4ilwuSOhFoS0BT4431",
+            "type": "function"
+          }
+        ]
+      },
+      {
+        "content": "{\"content\":\"{\\\"value\\\":{\\\"answer\\\":\\\"电场方向是正试探电荷的受力方向；这道题是负电荷，所以不能直接沿用这个方向。\\\"}}\",\"outcome\":\"success\"}",
+        "role": "tool",
+        "tool_call_id": "call_00_gSROtX4ilwuSOhFoS0BT4431"
+      },
+      {
+        "content": "",
+        "role": "assistant",
+        "tool_calls": [
+          {
+            "function": {
+              "arguments": "{\"kind\":\"hint\",\"nextStep\":\"请重新选择答案，并用“负电荷受力与电场方向相反”这句话解释你的选择。\",\"paragraphs\":[\"你已经抓住了关键：电场方向是按正试探电荷的受力方向规定的，而本题放的是负电荷，所以不能直接把电场方向当作受力方向。\",\"题目要你判断的是“力”的方向，不是电场的方向。请用 F = qE 想一想：q 带负号时，力的方向与 E 的方向是什么关系？\",\"现在电场向右，负电荷受到的力应该指向哪边？请对照选项自己选出答案，并说明理由。\"],\"sourceIds\":[\"electric-force-note\",\"determine-electric-force-direction\"]}",
+              "name": "propose_teaching"
+            },
+            "id": "call_00_mfq1gIi2Gs4RAHtqAosK9463",
+            "type": "function"
+          }
+        ]
+      },
+      {
+        "content": "{\"content\":\"{\\\"error\\\":\\\"execution_or_output_error\\\"}\",\"outcome\":\"error\"}",
+        "role": "tool",
+        "tool_call_id": "call_00_mfq1gIi2Gs4RAHtqAosK9463"
+      }
+    ],
+    "model": "deepseek-chat",
+    "stream": false,
+    "temperature": 0.2,
+    "tool_choice": "auto",
+    "tools": [
+      {
+        "function": {
+          "description": "Read an authorized node and its reviewed demo evidence.",
+          "name": "read_curriculum",
+          "parameters": {
+            "additionalProperties": false,
+            "properties": {
+              "node_id": {
+                "minLength": 1,
+                "title": "Node Id",
+                "type": "string"
+              }
+            },
+            "required": [
+              "node_id"
+            ],
+            "title": "NodeInput",
+            "type": "object"
+          }
+        },
+        "type": "function"
+      },
+      {
+        "function": {
+          "description": "Traverse explicit relation types; neighbors are not learner weaknesses.",
+          "name": "expand_curriculum",
+          "parameters": {
+            "additionalProperties": false,
+            "properties": {
+              "direction": {
+                "default": "both",
+                "enum": [
+                  "in",
+                  "out",
+                  "both"
+                ],
+                "title": "Direction",
+                "type": "string"
+              },
+              "hops": {
+                "default": 1,
+                "maximum": 2,
+                "minimum": 1,
+                "title": "Hops",
+                "type": "integer"
+              },
+              "node_id": {
+                "minLength": 1,
+                "title": "Node Id",
+                "type": "string"
+              },
+              "relation_types": {
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 8,
+                "minItems": 1,
+                "title": "Relation Types",
+                "type": "array"
+              }
+            },
+            "required": [
+              "node_id",
+              "relation_types"
+            ],
+            "title": "ExpandInput",
+            "type": "object"
+          }
+        },
+        "type": "function"
+      },
+      {
+        "function": {
+          "description": "Read evidence-backed observations and next teaching action for an authorized node.",
+          "name": "read_learner_state",
+          "parameters": {
+            "additionalProperties": false,
+            "properties": {
+              "node_id": {
+                "minLength": 1,
+                "title": "Node Id",
+                "type": "string"
+              }
+            },
+            "required": [
+              "node_id"
+            ],
+            "title": "NodeInput",
+            "type": "object"
+          }
+        },
+        "type": "function"
+      },
+      {
+        "function": {
+          "description": "Load an entry-authorized Skill body or named reference using the catalog IDs. Returns a receipt; verified content is assembled into the next request. This does not grant tools or change learning state.",
+          "name": "load_skill",
+          "parameters": {
+            "additionalProperties": false,
+            "properties": {
+              "content_hash": {
+                "pattern": "^[0-9a-f]{64}$",
+                "title": "Content Hash",
+                "type": "string"
+              },
+              "resource": {
+                "default": "body",
+                "title": "Resource",
+                "type": "string"
+              },
+              "skill_id": {
+                "minLength": 1,
+                "title": "Skill Id",
+                "type": "string"
+              },
+              "version": {
+                "minLength": 1,
+                "title": "Version",
+                "type": "string"
+              }
+            },
+            "required": [
+              "skill_id",
+              "version",
+              "content_hash"
+            ],
+            "title": "LoadSkill",
+            "type": "object"
+          }
+        },
+        "type": "function"
+      },
+      {
+        "function": {
+          "description": "Ask one clarification question and wait for the student.",
+          "name": "ask_student",
+          "parameters": {
+            "additionalProperties": false,
+            "properties": {
+              "question": {
+                "maxLength": 2000,
+                "minLength": 1,
+                "title": "Question",
+                "type": "string"
+              }
+            },
+            "required": [
+              "question"
+            ],
+            "title": "QuestionInput",
+            "type": "object"
+          }
+        },
+        "type": "function"
+      },
+      {
+        "function": {
+          "description": "Submit the final teaching plan; the host validates and publishes it.",
+          "name": "propose_teaching",
+          "parameters": {
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "enum": [
+                  "hint",
+                  "answer",
+                  "insufficient_evidence"
+                ],
+                "title": "Kind",
+                "type": "string"
+              },
+              "nextStep": {
+                "maxLength": 500,
+                "minLength": 1,
+                "title": "Nextstep",
+                "type": "string"
+              },
+              "paragraphs": {
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 3,
+                "minItems": 1,
+                "title": "Paragraphs",
+                "type": "array"
+              },
+              "sourceIds": {
+                "items": {
+                  "maxLength": 100,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "maxItems": 10,
+                "title": "Sourceids",
+                "type": "array"
+              }
+            },
+            "required": [
+              "kind",
+              "paragraphs",
+              "sourceIds",
+              "nextStep"
+            ],
+            "title": "TeachingPlan",
+            "type": "object"
+          }
+        },
+        "type": "function"
+      }
+    ]
+  },
+  "result": {
+    "body": {
+      "choices": [
+        {
+          "finish_reason": "tool_calls",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "",
+            "role": "assistant",
+            "tool_calls": [
+              {
+                "function": {
+                  "arguments": "{\"kind\": \"hint\", \"nextStep\": \"请重新选择答案，并用“负电荷受力与电场方向相反”这句话解释你的选择。\", \"paragraphs\": [\"你已经抓住了关键：电场方向是按正试探电荷的受力方向规定的，而本题放的是负电荷，所以不能直接把电场方向当作受力方向。\", \"题目要你判断的是“力”的方向，不是电场的方向。请用 F = qE 想一想：q 带负号时，力的方向与 E 的方向是什么关系？\", \"现在电场向右，负电荷受到的力应该指向哪边？请对照选项自己选出答案，并说明理由。\"], \"sourceIds\": [\"electric-force-note\"]}",
+                  "name": "propose_teaching"
+                },
+                "id": "call_00_ebYH8CIc4b1olloIzNJ11516",
+                "index": 0,
+                "type": "function"
+              }
+            ]
+          }
+        }
+      ],
+      "created": 1794647750,
+      "id": "603c2105-6fa9-48c0-a954-07c5fbb719cb",
+      "model": "deepseek-flash",
+      "object": "chat.completion",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "completion_tokens": 213,
+        "prompt_cache_hit_tokens": 1920,
+        "prompt_cache_miss_tokens": 3199,
+        "prompt_tokens": 5119,
+        "prompt_tokens_details": {
+          "cached_tokens": 1920
+        },
+        "total_tokens": 5332
+      }
+    },
+    "http_status": 200,
+    "latency_ms": 1515.86
+  }
+}

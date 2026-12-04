@@ -1,0 +1,84 @@
+{
+  "mode": "kernel",
+  "records": [
+    {
+      "source": "episode",
+      "id": "462cf98c-0ec8-4241-8fbf-97367472646a",
+      "questionId": "drill-ef-direction-02",
+      "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+      "seq": 4,
+      "status": "settled",
+      "title": "A negative charge is placed in an electric field directed to the right. What is the force direction?",
+      "createdAt": "2026-11-14T16:19:42.281Z",
+      "eligible": true,
+      "nodeId": "determine-electric-force-direction",
+      "attemptCount": 2,
+      "incorrectCount": 1,
+      "helpCount": 1,
+      "throughEventId": "episode:462cf98c-0ec8-4241-8fbf-97367472646a:4"
+    }
+  ],
+  "learning": {
+    "status": "ready",
+    "states": [
+      {
+        "student_id": "tutor-demo-student",
+        "node_id": "determine-electric-force-direction",
+        "view_version": "0d1f646456719c60695468abfbbe277443ddc27ab45c175783bfa86b8968aea7",
+        "next_action": "verify_unexposed_content",
+        "observations": [
+          {
+            "episode_id": "462cf98c-0ec8-4241-8fbf-97367472646a",
+            "status": "assisted_success",
+            "original_status": "assisted_success",
+            "question_id": "drill-ef-direction-02",
+            "content_version": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+            "family_id": "qf-exact-v1-eb6456a663af6752",
+            "source_event_ids": [
+              "episode:462cf98c-0ec8-4241-8fbf-97367472646a:1",
+              "episode:462cf98c-0ec8-4241-8fbf-97367472646a:2",
+              "episode:462cf98c-0ec8-4241-8fbf-97367472646a:3",
+              "episode:462cf98c-0ec8-4241-8fbf-97367472646a:4"
+            ],
+            "started_at": "2026-11-14T16:19:49.866Z",
+            "observed_at": "2026-11-14T16:20:12.927Z",
+            "first_verdict": "incorrect",
+            "latest_verdict": "correct",
+            "new_content": true
+          }
+        ],
+        "hypotheses": [],
+        "projector_version": "learner-observations-v1",
+        "source_version": "a983cfb00de75997aecd0567caa1dd7785f119b044aba28b06cb8ee336d69751",
+        "as_of": "2026-11-14T16:22:15.211708Z",
+        "review_after_days": 7,
+        "demonstrated_status": "assisted_success",
+        "probe_status": "coverage_needed",
+        "content_coverage": 1,
+        "known_exact_groups": 1,
+        "unknown_family_episodes": 0,
+        "coverage": "episode_commands_only",
+        "excluded_episodes": [],
+        "hypothesis_revisions": {},
+        "summary": "观察：assisted_success；后续验证：coverage_needed；建议动作：verify_unexposed_content；内容覆盖：1。"
+      }
+    ]
+  },
+  "catalog": [
+    {
+      "id": "drill-ef-direction-02",
+      "title": "A negative charge is placed in an electric field directed to the right. What is the force direction?"
+    },
+    {
+      "id": "q-9702-12-2010-mj-27",
+      "title": "A horizontal electron beam enters a uniform electric field directed away from the observer, perpendicular to the page. In which direction is the beam deflected?"
+    }
+  ],
+  "next": [
+    {
+      "id": "q-9702-12-2010-mj-27",
+      "title": "A horizontal electron beam enters a uniform electric field directed away from the observer, perpendicular to the page. In which direction is the beam deflected?"
+    }
+  ],
+  "legacy": "history_only"
+}

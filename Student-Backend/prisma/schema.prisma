@@ -1,0 +1,344 @@
+generator client {
+  provider     = "prisma-client"
+  output       = "../src/generated/prisma"
+  moduleFormat = "esm"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Student {
+  id                 String              @id
+  name               String
+  avatar             String?
+  joinedDays         Int
+  gradeInfo          String
+  greeting           Json
+  moduleStats        Json
+  learningSummary    Json
+  tasks              Task[]
+  taskAdjustments    TaskAdjustment[]
+  exerciseSets       ExerciseSet[]
+  sessions           Session[]
+  errors             ErrorItem[]
+  notes              Note[]
+  noteFolders        NoteFolder[]
+  materialUploadJobs MaterialUploadJob[]
+  learnerStateReports LearnerStateReport[]
+  outboxEvents       OutboxEvent[]
+  settings           StudentSettings?
+  learningPractices  LearningPractice[]
+  learningEpisodes   LearningEpisode[]
+  tutorConversations TutorConversation[]
+}
+
+model LearningPractice {
+  id            String @id
+  studentId     String
+  commandId     String
+  requestHash   String
+  exerciseSetId String
+  manifest      Json?
+  submission    Json?
+  createdAt     DateTime @default(now())
+  student       Student @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  episodes      LearningEpisode[]
+  chatAttachments TutorChatAttachment[]
+
+  @@unique([studentId, commandId])
+  @@unique([studentId, id])
+}
+
+model TutorConversation {
+  id          String @id
+  studentId   String
+  commandId   String
+  requestHash String
+  title       String
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @default(now())
+  student     Student @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  turns       TutorChatTurn[]
+  attachments TutorChatAttachment[]
+
+  @@unique([studentId, id])
+  @@unique([studentId, commandId])
+  @@index([studentId, updatedAt])
+}
+
+model TutorChatAttachment {
+  studentId         String
+  conversationId    String
+  practiceId        String
+  submissionVersion String
+  createdAt         DateTime @default(now())
+  conversation      TutorConversation @relation(fields: [studentId, conversationId], references: [studentId, id], onDelete: Cascade)
+  practice          LearningPractice @relation(fields: [studentId, practiceId], references: [studentId, id], onDelete: Restrict)
+
+  @@id([conversationId, practiceId])
+  @@index([studentId, practiceId])
+}
+
+model TutorChatTurn {
+  id             String @id
+  studentId      String
+  conversationId String
+  commandId      String
+  requestHash    String
+  ordinal        Int
+  runtimeTurnId  String
+  message        String
+  status         String
+  result         Json?
+  createdAt      DateTime @default(now())
+  conversation   TutorConversation @relation(fields: [studentId, conversationId], references: [studentId, id], onDelete: Cascade)
+
+  @@unique([conversationId, ordinal])
+  @@unique([conversationId, commandId])
+}
+
+model LearningEpisode {
+  id             String @id
+  studentId      String
+  practiceId     String
+  questionId     String
+  contentVersion String
+  snapshot       Json
+  seq            Int @default(0)
+  status         String @default("open")
+  createdAt      DateTime @default(now())
+  student        Student @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  practice       LearningPractice @relation(fields: [studentId, practiceId], references: [studentId, id], onDelete: Cascade)
+  actions        LearningAction[]
+  tutorOperations TutorOperation[]
+
+  @@unique([studentId, practiceId, questionId])
+  @@unique([studentId, id])
+}
+
+model LearningAction {
+  episodeId  String
+  seq        Int
+  studentId  String
+  commandId  String
+  requestHash String
+  fact       Json
+  response   Json
+  episode    LearningEpisode @relation(fields: [studentId, episodeId], references: [studentId, id], onDelete: Cascade)
+
+  @@id([episodeId, seq])
+  @@unique([episodeId, commandId])
+}
+
+model Task {
+  id          String
+  studentId   String
+  type        String
+  status      String
+  dueAt       DateTime?
+  payload     Json
+  student     Student          @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  adjustments TaskAdjustment[]
+  exerciseSets ExerciseSet[]
+  sessions    Session[]
+
+  @@id([studentId, id])
+  @@index([studentId, status, dueAt], map: "Student_Task_status_due_idx")
+  @@index([studentId, type, status], map: "Student_Task_type_status_idx")
+}
+
+model TaskAdjustment {
+  id        String
+  studentId String
+  taskId    String
+  status    String
+  createdAt DateTime
+  payload   Json
+  student   Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  task      Task     @relation(fields: [studentId, taskId], references: [studentId, id], onDelete: Cascade)
+
+  @@id([studentId, id])
+  @@index([studentId, taskId, status], map: "Student_TaskAdjustment_task_status_idx")
+  @@index([studentId, status, createdAt], map: "Student_TaskAdjustment_status_created_idx")
+}
+
+model ExamPaper {
+  id           String @id
+  provider     String
+  syllabusCode String
+  year         Int
+  session      String
+  component    String
+  sources      ExamPaperSource[]
+  questions    ExamQuestionCandidate[]
+
+  @@unique([provider, syllabusCode, year, session, component])
+}
+
+model ExamPaperSource {
+  paperId String
+  kind    String
+  locator String
+  sha256  String @db.Char(64)
+  details Json
+  paper   ExamPaper @relation(fields: [paperId], references: [id], onDelete: Restrict)
+
+  @@id([paperId, kind])
+}
+
+model ExamFigure {
+  sha256    String @id @db.Char(64)
+  data      Bytes
+  questions ExamQuestionCandidate[]
+}
+
+model ExamQuestionCandidate {
+  paperId          String
+  number           Int
+  questionId       String @unique
+  questionFamilyId String
+  payload          Json
+  contentHash      String @db.Char(64)
+  figureSha256     String? @db.Char(64)
+  paper            ExamPaper @relation(fields: [paperId], references: [id], onDelete: Restrict)
+  figure           ExamFigure? @relation(fields: [figureSha256], references: [sha256], onDelete: Restrict)
+
+  @@id([paperId, number])
+  @@index([questionFamilyId])
+}
+
+model ExerciseSet {
+  id        String
+  studentId String
+  taskId    String?
+  kind      String
+  payload   Json
+  student   Student @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  task      Task?   @relation(fields: [studentId, taskId], references: [studentId, id], onDelete: Cascade)
+
+  @@id([studentId, id])
+  @@index([studentId, kind], map: "Student_Exercise_kind_idx")
+  @@index([studentId, taskId], map: "Student_Exercise_task_idx")
+}
+
+model Session {
+  id          String
+  studentId   String
+  taskId      String?
+  submittedAt DateTime
+  payload     Json
+  student     Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  task        Task?    @relation(fields: [studentId, taskId], references: [studentId, id], onDelete: Cascade)
+
+  @@id([studentId, id])
+  @@index([studentId, taskId, submittedAt], map: "Student_Session_task_submitted_idx")
+}
+
+model OutboxEvent {
+  id            String   @id
+  studentId     String
+  aggregateType String
+  aggregateId   String
+  eventType     String
+  schemaVersion Int
+  payload       Json
+  status        String
+  attemptCount  Int      @default(0)
+  availableAt   DateTime
+  lockedAt      DateTime?
+  lockedBy      String?
+  lastErrorCode String?
+  createdAt     DateTime @default(now())
+  deliveredAt   DateTime?
+  student       Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@index([status, availableAt], map: "Student_Outbox_status_available_idx")
+  @@index([studentId, aggregateType, aggregateId], map: "Student_Outbox_aggregate_idx")
+}
+
+model LearnerStateReport {
+  id         String
+  studentId  String
+  reportedAt DateTime
+  expiresAt  DateTime
+  payload    Json
+  student    Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@id([studentId, id])
+  @@index([studentId, expiresAt, reportedAt], map: "Student_LearnerState_active_idx")
+}
+
+model ErrorItem {
+  id             String
+  studentId      String
+  questionId     String
+  status         String
+  lastOccurredAt DateTime
+  payload        Json
+  student        Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@id([studentId, id])
+  @@unique([studentId, questionId], map: "Student_Error_question_key")
+  @@index([studentId, status, lastOccurredAt], map: "Student_Error_status_last_idx")
+}
+
+model Note {
+  id             String
+  studentId      String
+  version        Int
+  updatedAtValue DateTime
+  payload        Json
+  student        Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@id([studentId, id])
+  @@index([studentId, updatedAtValue], map: "Student_Note_updated_idx")
+}
+
+model NoteFolder {
+  id        String
+  studentId String
+  parentId  String?
+  payload   Json
+  student   Student      @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  parent    NoteFolder?  @relation("NoteFolderHierarchy", fields: [studentId, parentId], references: [studentId, id], onDelete: NoAction)
+  children  NoteFolder[] @relation("NoteFolderHierarchy")
+
+  @@id([studentId, id])
+  @@index([studentId, parentId], map: "Student_NoteFolder_parent_idx")
+}
+
+model MaterialUploadJob {
+  id             String
+  studentId      String
+  status         String
+  createdAtValue DateTime
+  payload        Json
+  student        Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@id([studentId, id])
+  @@index([studentId, status, createdAtValue], map: "Student_Material_status_created_idx")
+}
+
+model StudentSettings {
+  studentId String  @id
+  payload   Json
+  student   Student @relation(fields: [studentId], references: [id], onDelete: Cascade)
+}
+
+// Application operation receipt. LearningAction remains the learning fact authority.
+model TutorOperation {
+  id          String @id
+  studentId   String
+  episodeId   String
+  commandId   String
+  requestHash String
+  request     Json
+  status      String @default("created")
+  result      Json?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  episode LearningEpisode @relation(fields: [studentId, episodeId], references: [studentId, id], onDelete: Cascade, map: "TutorOperation_episode_fkey")
+  @@unique([studentId, commandId])
+  @@index([studentId, episodeId, createdAt])
+}

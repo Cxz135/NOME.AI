@@ -1,0 +1,277 @@
+{
+  "version": "m11a-demo-v4",
+  "coreKeys": [
+    "id",
+    "type",
+    "content",
+    "options",
+    "correctIndex",
+    "knowledgeNodeId",
+    "questionFamilyId",
+    "imageDescription"
+  ],
+  "release": {
+    "package_id": "electric-fields-demo",
+    "release_version": "1.1.0",
+    "manifest_hash": "525bcbb24787c1dbeaad6ddcb347979778c5eb7499e9d8f51d36b6c3b1da5a03"
+  },
+  "questions": [
+    {
+      "questionId": "drill-ef-direction-02",
+      "exerciseSetId": "drill-electric-force-direction",
+      "questionHash": "6876192485990428c34453b5293208854ef106411e5c1109a34b248daaeb4a7c",
+      "core": {
+        "id": "drill-ef-direction-02",
+        "type": "choice",
+        "content": "A negative charge is placed in an electric field directed to the right. What is the force direction?",
+        "options": [
+          "To the left",
+          "To the right",
+          "Upward",
+          "There is no force"
+        ],
+        "correctIndex": 0,
+        "knowledgeNodeId": "determine-electric-force-direction",
+        "questionFamilyId": "qf-exact-v1-eb6456a663af6752"
+      },
+      "sourceFile": "question-bank-electric-fields-foundation.v1.json",
+      "reviewerKind": "assistant_technical_review",
+      "rationale": "Using the reviewed electric-force-note: negative charge force opposes the given field. Answer and options checked for this demo; not a teacher or publisher review.",
+      "normalization": "Existing normalizeSet importer; generated qf-exact-v1 is exact-content identity, not a pedagogical family label."
+    },
+    {
+      "questionId": "q-9702-12-2010-mj-27",
+      "exerciseSetId": "bank-9702-12-2010-mj",
+      "questionHash": "2744093928190a9539d7e7e9974eb5c113d995f78205e3df80562c024e193b85",
+      "core": {
+        "id": "q-9702-12-2010-mj-27",
+        "type": "choice",
+        "content": "A horizontal electron beam enters a uniform electric field directed away from the observer, perpendicular to the page. In which direction is the beam deflected?",
+        "options": [
+          "upwards in the page",
+          "downwards in the page",
+          "away from the observer",
+          "towards the observer"
+        ],
+        "correctIndex": 3,
+        "knowledgeNodeId": "determine-electric-force-direction",
+        "questionFamilyId": "qf-exact-v1-540d8e8b2aa568c5",
+        "imageDescription": "A left-to-right electron beam enters a shaded region where the electric field points into the page, away from the observer."
+      },
+      "sourceFile": "question-bank-9702-12-2010-mj.v2.json",
+      "reviewerKind": "assistant_technical_review",
+      "rationale": "Using the reviewed electric-force-note: negative charge force opposes the given field. Answer and options checked for this demo; not a teacher or publisher review.",
+      "normalization": "Existing normalizeSet importer; generated qf-exact-v1 is exact-content identity, not a pedagogical family label."
+    },
+    {
+      "questionId": "assess-ef-direction-equilibrium-v1",
+      "exerciseSetId": "electric-force-direction-assessment-v1",
+      "questionHash": "afe7f3ccb801353fcfe7f0a9dfd6c4f59e9983adf2aeeb0ecd063a5be7e8e567",
+      "core": {
+        "id": "assess-ef-direction-equilibrium-v1",
+        "type": "choice",
+        "content": "A negatively charged bead is held stationary. When a uniform electric field is switched on, the support must add a horizontal force due east to keep the bead stationary. All other forces are unchanged. In which direction does the electric field point?",
+        "options": [
+          "East",
+          "West",
+          "North",
+          "South"
+        ],
+        "correctIndex": 0,
+        "knowledgeNodeId": "determine-electric-force-direction",
+        "questionFamilyId": "qf-exact-v1-2e08b3de23118bea"
+      },
+      "sourceFile": "question-bank-electric-direction-assessment.v1.json",
+      "reviewerKind": "assistant_technical_review",
+      "rationale": "The added support force cancels the new electric force, so the electric force is west. The bead is negatively charged, so its electric force points opposite the electric field. The electric field points east.",
+      "normalization": "Existing normalizeSet importer; reviewed inference group is recorded in mastery_items.json."
+    },
+    {
+      "questionId": "assess-ef-direction-components-v1",
+      "exerciseSetId": "electric-force-direction-assessment-v1",
+      "questionHash": "724f133aac4a5a26cceb8200675bcb7f96b898c24a1389869152b183c52947bf",
+      "core": {
+        "id": "assess-ef-direction-components-v1",
+        "type": "choice",
+        "content": "At point P, two sources produce electric fields of 4 kN/C due east and 3 kN/C due north. A negative test charge is placed at P. Which description gives the direction of the resultant electric force on the test charge?",
+        "options": [
+          "Northeast, closer to east than north",
+          "Southwest, closer to south than west",
+          "Southwest, closer to west than south",
+          "Southeast, closer to east than south"
+        ],
+        "correctIndex": 2,
+        "knowledgeNodeId": "determine-electric-force-direction",
+        "questionFamilyId": "qf-exact-v1-5e6a880407c95751"
+      },
+      "sourceFile": "question-bank-electric-direction-assessment.v1.json",
+      "reviewerKind": "assistant_technical_review",
+      "rationale": "The vector sum has an east component of 4 kN/C and north component of 3 kN/C. Multiplying by the negative charge reverses both components. The west component has the larger magnitude, so the force points southwest, closer to west.",
+      "normalization": "Existing normalizeSet importer; reviewed inference group is recorded in mastery_items.json."
+    },
+    {
+      "questionId": "assess-ef-direction-double-reversal-v1",
+      "exerciseSetId": "electric-force-direction-assessment-v1",
+      "questionHash": "4e94d069c7e5e6168359e659b328d90f04ed2103ff5fe484c83e24f949a14ab2",
+      "core": {
+        "id": "assess-ef-direction-double-reversal-v1",
+        "type": "choice",
+        "content": "A particle of charge +q, where q is positive, experiences an electric force downward in a uniform field. The field is reversed without changing its magnitude. The particle is replaced at the same point by a particle of charge -2q. What is the new electric force relative to the original force?",
+        "options": [
+          "Upward and twice as large",
+          "Downward and twice as large",
+          "Downward with the same magnitude",
+          "Upward and half as large"
+        ],
+        "correctIndex": 1,
+        "knowledgeNodeId": "determine-electric-force-direction",
+        "questionFamilyId": "qf-exact-v1-1ea9dbf18b77504b"
+      },
+      "sourceFile": "question-bank-electric-direction-assessment.v1.json",
+      "reviewerKind": "assistant_technical_review",
+      "rationale": "The new electric field is the negative of the original vector and the new charge is -2 times the original. Thus the new force is +2 times the original force, downward and twice as large.",
+      "normalization": "Existing normalizeSet importer; reviewed inference group is recorded in mastery_items.json."
+    },
+    {
+      "questionId": "probe-ef-direction-velocity-v1",
+      "exerciseSetId": "electric-force-direction-assessment-v1",
+      "questionHash": "0b3b77dae2971551f7267f210402fbab81b2bfdebf970852e204fbc4bc9d1b60",
+      "core": {
+        "id": "probe-ef-direction-velocity-v1",
+        "type": "choice",
+        "content": "A negatively charged droplet is moving south as it enters a region of uniform electric field. Its acceleration immediately on entry is west. Gravity and all other non-electric forces are negligible. At entry, what are the directions of the droplet's velocity and of the electric field, respectively?",
+        "options": [
+          "West and east",
+          "South and west",
+          "East and west",
+          "South and east"
+        ],
+        "correctIndex": 3,
+        "knowledgeNodeId": "determine-electric-force-direction",
+        "questionFamilyId": "qf-exact-v1-133f8e6ead9d7901"
+      },
+      "sourceFile": "question-bank-electric-direction-assessment.v1.json",
+      "reviewerKind": "assistant_technical_review",
+      "rationale": "Its velocity at entry is still south. The electric force and acceleration point west; the negative charge means the electric field points in the opposite direction, east.",
+      "normalization": "Existing normalizeSet importer; reviewed inference group is recorded in mastery_items.json."
+    },
+    {
+      "questionId": "probe-ef-strength-positive-test-v1",
+      "exerciseSetId": "electric-field-definition-probes-v1",
+      "questionHash": "132f2b744830d4e9dcbe8935731d4d1cf82ad06e5484ff7e2657016676625425",
+      "core": {
+        "id": "probe-ef-strength-positive-test-v1",
+        "type": "choice",
+        "content": "A small positive test charge of +2.0 microC is placed at point P. It experiences an electric force of 6.0 mN due west. The test charge does not disturb the charges producing the field. What are the magnitude and direction of the electric field at P?",
+        "options": [
+          "3.0 kN/C due east",
+          "3.0 kN/C due west",
+          "12 kN/C due west",
+          "12 kN/C due east"
+        ],
+        "correctIndex": 1,
+        "knowledgeNodeId": "electric-field-strength",
+        "questionFamilyId": "qf-exact-v1-e9341b2944366ec9"
+      },
+      "sourceFile": "question-bank-electric-field-definition-probes.v1.json",
+      "reviewerKind": "assistant_technical_review",
+      "rationale": "Electric field strength is electric force per unit positive test charge: E = (6.0 x 10^-3 N) / (2.0 x 10^-6 C) = 3.0 x 10^3 N/C. Its direction is the electric-force direction on the positive test charge, due west. The result is 3.0 kN/C due west.",
+      "normalization": "Existing normalizeSet importer and choiceSnapshot schema; the fixed-hint snapshot hash identifies this reviewed probe. Its inference group and hidden probe purpose are recorded in mastery_items.json."
+    },
+    {
+      "questionId": "probe-ef-strength-direction-velocity-v1",
+      "exerciseSetId": "electric-field-definition-probes-v1",
+      "questionHash": "9a4ee0e95917b55d473a8d9b3f6e29a871b56317c0e8edce973427623f621112",
+      "core": {
+        "id": "probe-ef-strength-direction-velocity-v1",
+        "type": "choice",
+        "content": "In trial 1, a small positive test charge passes point P moving north and experiences an electric force due east. In trial 2, an identical positive test charge passes the same point moving west. The charges producing the electrostatic field remain fixed and are not disturbed by either test charge. What is the direction of the electric field at P in trials 1 and 2, respectively?",
+        "options": [
+          "North and west",
+          "East and west",
+          "West and east",
+          "East and east"
+        ],
+        "correctIndex": 3,
+        "knowledgeNodeId": "electric-field-strength",
+        "questionFamilyId": "qf-exact-v1-0b975b73238e0145"
+      },
+      "sourceFile": "question-bank-electric-field-definition-probes.v1.json",
+      "reviewerKind": "assistant_technical_review",
+      "rationale": "The electric field points in the electric-force direction on a positive test charge, so it points east in trial 1. Changing only the test charge's velocity does not change the electrostatic field at the same point when its source charges are fixed and undisturbed. The field therefore points east in both trials.",
+      "normalization": "Existing normalizeSet importer and choiceSnapshot schema; the fixed-hint snapshot hash identifies this reviewed probe. Its inference group and hidden probe purpose are recorded in mastery_items.json."
+    },
+    {
+      "questionId": "probe-ef-line-tangent-v1",
+      "exerciseSetId": "electric-field-line-diagnosis-v1",
+      "questionHash": "5d5915150bac3895ff5980190ae94c5cb096c1db2298662b5264bc330ea57042",
+      "core": {
+        "id": "probe-ef-line-tangent-v1",
+        "type": "choice",
+        "content": "The arrows in the diagram mark the sense of three electric field lines. What is the direction of the electric field at point P on the middle line?",
+        "options": [
+          "Vertically upward",
+          "Horizontally to the right",
+          "Diagonally upward and to the right",
+          "Horizontally to the left"
+        ],
+        "correctIndex": 1,
+        "knowledgeNodeId": "read-electric-field-line-direction",
+        "questionFamilyId": "qf-exact-v1-4f721ae6bb6ffe53",
+        "imageDescription": "Three curved lines dip in the middle and rise toward both ends. P is at the lowest point of the middle line. The arrows farther along the lines face toward the right ends."
+      },
+      "sourceFile": "question-bank-electric-field-line-diagnosis.v1.json",
+      "reviewerKind": "assistant_technical_review",
+      "rationale": "The original diagram isolates the local tangent and arrow sense at P. The field points to the right even though the arrow is slanted away from P.",
+      "normalization": "Existing normalizeSet importer; original image path and description pinned by the fixed hint snapshot."
+    },
+    {
+      "questionId": "assess-ef-line-force-negative-v1",
+      "exerciseSetId": "electric-field-line-diagnosis-v1",
+      "questionHash": "fa2485142465eb23b3c4dcb14379ca17d502a1bb8b6e693bc1040201dace6fb0",
+      "core": {
+        "id": "assess-ef-line-force-negative-v1",
+        "type": "choice",
+        "content": "A small negatively charged particle is placed at P in the field shown. The particle does not disturb the field. In which direction does the electric force on the particle act at P?",
+        "options": [
+          "Diagonally upward and to the right",
+          "Diagonally downward and to the right",
+          "Diagonally downward and to the left",
+          "Horizontally to the left"
+        ],
+        "correctIndex": 2,
+        "knowledgeNodeId": "determine-force-direction-from-field-lines",
+        "questionFamilyId": "qf-exact-v1-a809f9cab0517913",
+        "imageDescription": "Three curved lines rise from lower left to upper right. P lies on the diagonal part of the middle line. The arrows face toward the upper-right ends."
+      },
+      "sourceFile": "question-bank-electric-field-line-diagnosis.v1.json",
+      "reviewerKind": "assistant_technical_review",
+      "rationale": "The original diagram gives a field direction toward the upper right. The negative charge is forced toward the lower left.",
+      "normalization": "Existing normalizeSet importer; original image path and description pinned by the fixed hint snapshot."
+    },
+    {
+      "questionId": "probe-ef-line-force-acceleration-v1",
+      "exerciseSetId": "electric-field-line-diagnosis-v1",
+      "questionHash": "13aa6bed260097034b24f25123eae07ad1aeced84f750a6d776d0fe80dc3e596",
+      "core": {
+        "id": "probe-ef-line-force-acceleration-v1",
+        "type": "choice",
+        "content": "A small positive test charge passes P moving vertically upward. The only force acting on it there is the electric force. What are the directions of its velocity and its acceleration at that instant, respectively?",
+        "options": [
+          "Left and upward",
+          "Upward and right",
+          "Left and left",
+          "Upward and left"
+        ],
+        "correctIndex": 3,
+        "knowledgeNodeId": "determine-force-direction-from-field-lines",
+        "questionFamilyId": "qf-exact-v1-519133a6831856fa",
+        "imageDescription": "Three curved lines rise in the middle and dip toward both ends. P is at the highest point of the middle line. The arrows on the left half face toward the left ends."
+      },
+      "sourceFile": "question-bank-electric-field-line-diagnosis.v1.json",
+      "reviewerKind": "assistant_technical_review",
+      "rationale": "The original diagram shows a leftward field at P. The positive charge accelerates left while its given instantaneous velocity is upward.",
+      "normalization": "Existing normalizeSet importer; original image path and description pinned by the fixed hint snapshot."
+    }
+  ]
+}

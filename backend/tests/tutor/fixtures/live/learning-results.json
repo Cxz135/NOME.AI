@@ -1,0 +1,634 @@
+[
+  {
+    "view": {
+      "code": 0,
+      "message": "ok",
+      "data": {
+        "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+        "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+        "questionId": "drill-ef-direction-02",
+        "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+        "seq": 6,
+        "status": "settled",
+        "question": {
+          "content": "A negative charge is placed in an electric field directed to the right. What is the force direction?",
+          "options": [
+            "To the left",
+            "To the right",
+            "Upward",
+            "There is no force"
+          ],
+          "availableHintLevels": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "actions": [
+          {
+            "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+            "seq": 1,
+            "status": "open",
+            "event": {
+              "schemaVersion": 2,
+              "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:1",
+              "eventType": "learning.episode_fact",
+              "source": "student_backend",
+              "studentId": "tutor-demo-student",
+              "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+              "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+              "questionId": "drill-ef-direction-02",
+              "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+              "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+              "knowledgeNodeId": "determine-electric-force-direction",
+              "commandId": "7a1505fa-1139-4409-854a-10327ca8ae4a",
+              "seq": 1,
+              "occurredAt": "2026-11-14T09:14:40.303Z",
+              "coverage": "episode_commands_only",
+              "payload": {
+                "type": "attempt.recorded",
+                "selectedIndex": 1,
+                "verdict": "incorrect",
+                "ordinal": 1,
+                "assistance": "none_recorded",
+                "priorHelpSeqs": []
+              }
+            }
+          },
+          {
+            "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+            "seq": 2,
+            "status": "open",
+            "event": {
+              "schemaVersion": 3,
+              "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:2",
+              "eventType": "learning.episode_fact",
+              "source": "student_backend",
+              "studentId": "tutor-demo-student",
+              "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+              "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+              "questionId": "drill-ef-direction-02",
+              "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+              "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+              "knowledgeNodeId": "determine-electric-force-direction",
+              "commandId": "publish:339de4690ea77d14d37760b25b6ea2055ef5c4c87b3700010d0b0d5d0cb1d953",
+              "seq": 2,
+              "occurredAt": "2026-11-14T09:14:43.876Z",
+              "coverage": "episode_commands_only",
+              "payload": {
+                "type": "tutor_help.released",
+                "artifactId": "339de4690ea77d14d37760b25b6ea2055ef5c4c87b3700010d0b0d5d0cb1d953",
+                "contentHash": "32d4f82f46b7331e2d408a1931db3256611ab71c39ccff01c158e7f08b29bab0",
+                "kind": "question",
+                "sessionId": "tutor-65615886f248f3e78fe59a6aec610172",
+                "turnId": "97b92a1a-3783-47f5-a1d5-1ef2e59f283e",
+                "eventSeq": 15,
+                "delivery": "release_committed_receipt_unknown"
+              }
+            },
+            "artifact": {
+              "artifactId": "339de4690ea77d14d37760b25b6ea2055ef5c4c87b3700010d0b0d5d0cb1d953",
+              "sessionId": "tutor-65615886f248f3e78fe59a6aec610172",
+              "turnId": "97b92a1a-3783-47f5-a1d5-1ef2e59f283e",
+              "eventSeq": 15,
+              "kind": "question",
+              "content": "先做一个小检查：电场方向是怎么规定的？也就是说，电场方向指的是\"正电荷\"在该处受力的方向，还是\"负电荷\"受力的方向？请用一句话回答。",
+              "sourceIds": [],
+              "releaseHash": "32b7a59264e970bef6380b6dfc1bb08042234e3fd9cdc0a2180e3c6c20534d1e"
+            }
+          },
+          {
+            "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+            "seq": 3,
+            "status": "open",
+            "event": {
+              "schemaVersion": 3,
+              "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:3",
+              "eventType": "learning.episode_fact",
+              "source": "student_backend",
+              "studentId": "tutor-demo-student",
+              "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+              "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+              "questionId": "drill-ef-direction-02",
+              "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+              "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+              "knowledgeNodeId": "determine-electric-force-direction",
+              "commandId": "publish:40602dcfbea987fcd5f186e57a30b21b67c291828a437ffab88d594d60015c34",
+              "seq": 3,
+              "occurredAt": "2026-11-14T09:27:40.942Z",
+              "coverage": "episode_commands_only",
+              "payload": {
+                "type": "tutor_help.released",
+                "artifactId": "40602dcfbea987fcd5f186e57a30b21b67c291828a437ffab88d594d60015c34",
+                "contentHash": "3e638a09f73506d6078a9c6537f3720d65c9a97549cb5a3244ca4058b765c6fa",
+                "kind": "question",
+                "sessionId": "tutor-65615886f248f3e78fe59a6aec610172",
+                "turnId": "0afb439d-89d1-4553-9e68-0a7ec2ea3ce7",
+                "eventSeq": 43,
+                "delivery": "release_committed_receipt_unknown"
+              }
+            },
+            "artifact": {
+              "artifactId": "40602dcfbea987fcd5f186e57a30b21b67c291828a437ffab88d594d60015c34",
+              "sessionId": "tutor-65615886f248f3e78fe59a6aec610172",
+              "turnId": "0afb439d-89d1-4553-9e68-0a7ec2ea3ce7",
+              "eventSeq": 43,
+              "kind": "question",
+              "content": "先做一个检查理解的小问题：电场方向是怎么定义的？也就是说，我们规定电场方向时，用的是「正电荷受到的力」还是「负电荷受到的力」？请用一句话回答。",
+              "sourceIds": [],
+              "releaseHash": "32b7a59264e970bef6380b6dfc1bb08042234e3fd9cdc0a2180e3c6c20534d1e"
+            }
+          },
+          {
+            "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+            "seq": 4,
+            "status": "open",
+            "event": {
+              "schemaVersion": 3,
+              "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:4",
+              "eventType": "learning.episode_fact",
+              "source": "student_backend",
+              "studentId": "tutor-demo-student",
+              "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+              "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+              "questionId": "drill-ef-direction-02",
+              "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+              "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+              "knowledgeNodeId": "determine-electric-force-direction",
+              "commandId": "publish:a8e30716e3f40522d23f6bc41a2b051839950801d7cd1eb6adb69367cc530d4d",
+              "seq": 4,
+              "occurredAt": "2026-11-14T09:28:21.293Z",
+              "coverage": "episode_commands_only",
+              "payload": {
+                "type": "tutor_help.released",
+                "artifactId": "a8e30716e3f40522d23f6bc41a2b051839950801d7cd1eb6adb69367cc530d4d",
+                "contentHash": "02ea19373851786949c4684678d607857b3f023dbd3aed86cccfa90ae5666e94",
+                "kind": "answer",
+                "sessionId": "tutor-65615886f248f3e78fe59a6aec610172",
+                "turnId": "0afb439d-89d1-4553-9e68-0a7ec2ea3ce7",
+                "eventSeq": 51,
+                "delivery": "release_committed_receipt_unknown"
+              }
+            },
+            "artifact": {
+              "artifactId": "a8e30716e3f40522d23f6bc41a2b051839950801d7cd1eb6adb69367cc530d4d",
+              "sessionId": "tutor-65615886f248f3e78fe59a6aec610172",
+              "turnId": "0afb439d-89d1-4553-9e68-0a7ec2ea3ce7",
+              "eventSeq": 51,
+              "kind": "answer",
+              "content": "你已经抓住了关键：电场方向是按「正试探电荷受到的力」来规定的，所以它只是正电荷的受力方向，不是所有电荷的受力方向。\n\n把这一点放进 F = qE 里看：q 带负号，负号的作用就是把方向反过来。电场向右，负电荷受到的力就向左。注意这只决定力的方向，不代表粒子速度立刻反向。\n\n所以这题应选「To the left」。下次遇到方向题，先问自己两句：电场朝哪边？电荷是正还是负？负号就翻一次方向。\n\n请自己复述一遍推理链（电场方向定义 → q 的符号 → 力的方向），然后重新作答本题，并说明为什么不能顺着电场方向选。",
+              "sourceIds": [
+                "electric-force-note",
+                "electric-fields-demo-design"
+              ],
+              "releaseHash": "32b7a59264e970bef6380b6dfc1bb08042234e3fd9cdc0a2180e3c6c20534d1e"
+            }
+          },
+          {
+            "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+            "seq": 5,
+            "status": "open",
+            "event": {
+              "schemaVersion": 2,
+              "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:5",
+              "eventType": "learning.episode_fact",
+              "source": "student_backend",
+              "studentId": "tutor-demo-student",
+              "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+              "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+              "questionId": "drill-ef-direction-02",
+              "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+              "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+              "knowledgeNodeId": "determine-electric-force-direction",
+              "commandId": "d6802227-de7f-49c6-abd8-f8f16bce5f19",
+              "seq": 5,
+              "occurredAt": "2026-11-14T09:28:36.297Z",
+              "coverage": "episode_commands_only",
+              "payload": {
+                "type": "attempt.recorded",
+                "selectedIndex": 0,
+                "verdict": "correct",
+                "ordinal": 2,
+                "assistance": "help_available",
+                "priorHelpSeqs": [
+                  2,
+                  3,
+                  4
+                ]
+              }
+            }
+          },
+          {
+            "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+            "seq": 6,
+            "status": "settled",
+            "event": {
+              "schemaVersion": 2,
+              "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:6",
+              "eventType": "learning.episode_fact",
+              "source": "student_backend",
+              "studentId": "tutor-demo-student",
+              "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+              "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+              "questionId": "drill-ef-direction-02",
+              "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+              "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+              "knowledgeNodeId": "determine-electric-force-direction",
+              "commandId": "3bfdcc32-291a-4ae1-9d1a-a64f5740f4fa",
+              "seq": 6,
+              "occurredAt": "2026-11-14T09:28:42.104Z",
+              "coverage": "episode_commands_only",
+              "payload": {
+                "type": "episode.settled",
+                "throughSeq": 5,
+                "attemptCount": 2,
+                "helpCount": 3,
+                "latestVerdict": "correct",
+                "latestAssistance": "help_available"
+              }
+            }
+          }
+        ],
+        "operations": [
+          {
+            "id": "97b92a1a-3783-47f5-a1d5-1ef2e59f283e",
+            "status": "continued",
+            "result": {
+              "seq": 2,
+              "status": "waiting",
+              "artifact": {
+                "kind": "question",
+                "turnId": "97b92a1a-3783-47f5-a1d5-1ef2e59f283e",
+                "content": "先做一个小检查：电场方向是怎么规定的？也就是说，电场方向指的是\"正电荷\"在该处受力的方向，还是\"负电荷\"受力的方向？请用一句话回答。",
+                "eventSeq": 15,
+                "sessionId": "tutor-65615886f248f3e78fe59a6aec610172",
+                "sourceIds": [],
+                "artifactId": "339de4690ea77d14d37760b25b6ea2055ef5c4c87b3700010d0b0d5d0cb1d953",
+                "releaseHash": "32b7a59264e970bef6380b6dfc1bb08042234e3fd9cdc0a2180e3c6c20534d1e"
+              },
+              "interrupt": {
+                "version": 1,
+                "expires_at": 1794734083.2194078,
+                "interrupt_id": "dd4a587c-3512-41c5-b763-42c5e0d6769c"
+              },
+              "toolCalls": 4,
+              "modelRequests": 2
+            },
+            "entry": "hint"
+          },
+          {
+            "id": "49fc3a87-0229-48ca-91e9-90f22ee18d85",
+            "status": "budget_exhausted",
+            "result": {
+              "code": "model_request_limit",
+              "status": "budget_exhausted"
+            },
+            "entry": "hint"
+          },
+          {
+            "id": "0afb439d-89d1-4553-9e68-0a7ec2ea3ce7",
+            "status": "continued",
+            "result": {
+              "seq": 3,
+              "status": "waiting",
+              "artifact": {
+                "kind": "question",
+                "turnId": "0afb439d-89d1-4553-9e68-0a7ec2ea3ce7",
+                "content": "先做一个检查理解的小问题：电场方向是怎么定义的？也就是说，我们规定电场方向时，用的是「正电荷受到的力」还是「负电荷受到的力」？请用一句话回答。",
+                "eventSeq": 43,
+                "sessionId": "tutor-65615886f248f3e78fe59a6aec610172",
+                "sourceIds": [],
+                "artifactId": "40602dcfbea987fcd5f186e57a30b21b67c291828a437ffab88d594d60015c34",
+                "releaseHash": "32b7a59264e970bef6380b6dfc1bb08042234e3fd9cdc0a2180e3c6c20534d1e"
+              },
+              "interrupt": {
+                "version": 1,
+                "expires_at": 1794734860.307511,
+                "interrupt_id": "8aaa3c93-00e9-4f98-beb0-12287fe2c709"
+              },
+              "toolCalls": 3,
+              "modelRequests": 2
+            },
+            "entry": "qa"
+          },
+          {
+            "id": "fef1fe7c-b520-4d62-811d-a48e8f7b27c3",
+            "status": "completed",
+            "result": {
+              "seq": 4,
+              "status": "completed",
+              "artifact": {
+                "kind": "answer",
+                "turnId": "0afb439d-89d1-4553-9e68-0a7ec2ea3ce7",
+                "content": "你已经抓住了关键：电场方向是按「正试探电荷受到的力」来规定的，所以它只是正电荷的受力方向，不是所有电荷的受力方向。\n\n把这一点放进 F = qE 里看：q 带负号，负号的作用就是把方向反过来。电场向右，负电荷受到的力就向左。注意这只决定力的方向，不代表粒子速度立刻反向。\n\n所以这题应选「To the left」。下次遇到方向题，先问自己两句：电场朝哪边？电荷是正还是负？负号就翻一次方向。\n\n请自己复述一遍推理链（电场方向定义 → q 的符号 → 力的方向），然后重新作答本题，并说明为什么不能顺着电场方向选。",
+                "eventSeq": 51,
+                "sessionId": "tutor-65615886f248f3e78fe59a6aec610172",
+                "sourceIds": [
+                  "electric-force-note",
+                  "electric-fields-demo-design"
+                ],
+                "artifactId": "a8e30716e3f40522d23f6bc41a2b051839950801d7cd1eb6adb69367cc530d4d",
+                "releaseHash": "32b7a59264e970bef6380b6dfc1bb08042234e3fd9cdc0a2180e3c6c20534d1e"
+              },
+              "toolCalls": 4,
+              "modelRequests": 3
+            },
+            "entry": "qa"
+          },
+          {
+            "id": "a3e5d53e-4e0c-4185-a04d-4a03036742f4",
+            "status": "completed",
+            "result": {
+              "status": "completed",
+              "hypothesis": {
+                "status": "candidate",
+                "node_id": "determine-electric-force-direction",
+                "revision": 1,
+                "explanation": "首次作答（seq 1，无帮助）选择索引1，判定错误；随后释放了帮助内容（seq 2–4），第二次作答（seq 5，帮助可用）选择索引0，判定正确。仅凭一次初始错误不足以推断存在稳定的方向判断误解；更可能是在获得帮助后修正了判断。该假设为可纠正的候选解释，不代表掌握度结论。",
+                "inference_id": "inference-fdb64caed418c18e2708380204ee46b6",
+                "source_event_ids": [
+                  "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:1",
+                  "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:2",
+                  "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:3",
+                  "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:4",
+                  "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:5",
+                  "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:6"
+                ]
+              },
+              "interpretation": {
+                "explanation": "首次作答（seq 1，无帮助）选择索引1，判定错误；随后释放了帮助内容（seq 2–4），第二次作答（seq 5，帮助可用）选择索引0，判定正确。仅凭一次初始错误不足以推断存在稳定的方向判断误解；更可能是在获得帮助后修正了判断。该假设为可纠正的候选解释，不代表掌握度结论。",
+                "hasHypothesis": true,
+                "sourceEventIds": [
+                  "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:1",
+                  "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:2",
+                  "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:3",
+                  "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:4",
+                  "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:5",
+                  "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:6"
+                ]
+              }
+            },
+            "entry": "interpret"
+          },
+          {
+            "id": "e07974ef-e981-4e42-b0f2-a14515d210ab",
+            "status": "completed",
+            "result": {
+              "status": "disputed",
+              "node_id": "determine-electric-force-direction",
+              "revision": 2,
+              "explanation": "这不符合我，请撤回这一解释。",
+              "inference_id": "inference-fdb64caed418c18e2708380204ee46b6",
+              "source_event_ids": [
+                "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:1",
+                "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:2",
+                "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:3",
+                "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:4",
+                "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:5",
+                "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:6"
+              ]
+            },
+            "entry": "dispute"
+          }
+        ],
+        "readOnly": true
+      }
+    },
+    "state": {
+      "code": 0,
+      "message": "ok",
+      "data": {
+        "synchronized": true,
+        "state": {
+          "student_id": "tutor-demo-student",
+          "node_id": "determine-electric-force-direction",
+          "projector_version": "learner-observations-v1",
+          "source_version": "226ff10a68a2926ed10ba4436fdbba705814782efe2761d1d30b62138059d723",
+          "view_version": "fed2c9b9493a42ab9524a205829252f3481d9d7d9ada227b5a658e208654ad7e",
+          "as_of": "2026-11-14T09:30:35.945467Z",
+          "review_after_days": 7,
+          "demonstrated_status": "unassisted_success_observed",
+          "probe_status": "coverage_needed",
+          "next_action": "clarify_reason",
+          "content_coverage": 2,
+          "known_exact_groups": 2,
+          "unknown_family_episodes": 0,
+          "coverage": "episode_commands_only",
+          "observations": [
+            {
+              "episode_id": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+              "question_id": "drill-ef-direction-02",
+              "content_version": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+              "family_id": "qf-exact-v1-eb6456a663af6752",
+              "source_event_ids": [
+                "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:1",
+                "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:2",
+                "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:3",
+                "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:4",
+                "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:5",
+                "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:6"
+              ],
+              "started_at": "2026-11-14T09:14:40.303Z",
+              "observed_at": "2026-11-14T09:28:42.104Z",
+              "status": "assisted_success",
+              "original_status": "assisted_success",
+              "first_verdict": "incorrect",
+              "latest_verdict": "correct",
+              "new_content": true
+            },
+            {
+              "episode_id": "f7fe2356-30a1-4e39-b111-0b03b13899d3",
+              "question_id": "q-9702-12-2010-mj-27",
+              "content_version": "65d85923b55c4861a647bde5d6553145f94c2164031c9173bef396a7a30c901b",
+              "family_id": "qf-exact-v1-540d8e8b2aa568c5",
+              "source_event_ids": [
+                "episode:f7fe2356-30a1-4e39-b111-0b03b13899d3:1",
+                "episode:f7fe2356-30a1-4e39-b111-0b03b13899d3:2"
+              ],
+              "started_at": "2026-11-14T09:29:45.219Z",
+              "observed_at": "2026-11-14T09:29:52.850Z",
+              "status": "unassisted_success_observed",
+              "original_status": "unassisted_success_observed",
+              "first_verdict": "correct",
+              "latest_verdict": "correct",
+              "new_content": true
+            }
+          ],
+          "excluded_episodes": [],
+          "hypotheses": [],
+          "hypothesis_revisions": {
+            "inference-fdb64caed418c18e2708380204ee46b6": 2
+          },
+          "summary": "观察：unassisted_success_observed；后续验证：coverage_needed；建议动作：clarify_reason；内容覆盖：2。"
+        }
+      }
+    }
+  },
+  {
+    "view": {
+      "code": 0,
+      "message": "ok",
+      "data": {
+        "episodeId": "f7fe2356-30a1-4e39-b111-0b03b13899d3",
+        "practiceId": "e2c7dba2-a7f8-4a27-a358-0842fd0c28e0",
+        "questionId": "q-9702-12-2010-mj-27",
+        "contentVersion": "65d85923b55c4861a647bde5d6553145f94c2164031c9173bef396a7a30c901b",
+        "seq": 2,
+        "status": "settled",
+        "question": {
+          "content": "A horizontal electron beam enters a uniform electric field directed away from the observer, perpendicular to the page. In which direction is the beam deflected?",
+          "options": [
+            "upwards in the page",
+            "downwards in the page",
+            "away from the observer",
+            "towards the observer"
+          ],
+          "availableHintLevels": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "image": "/question-assets/9702-12-2010-mj/q27.png",
+          "imageDescription": "A left-to-right electron beam enters a shaded region where the electric field points into the page, away from the observer."
+        },
+        "actions": [
+          {
+            "episodeId": "f7fe2356-30a1-4e39-b111-0b03b13899d3",
+            "seq": 1,
+            "status": "open",
+            "event": {
+              "schemaVersion": 2,
+              "eventId": "episode:f7fe2356-30a1-4e39-b111-0b03b13899d3:1",
+              "eventType": "learning.episode_fact",
+              "source": "student_backend",
+              "studentId": "tutor-demo-student",
+              "practiceId": "e2c7dba2-a7f8-4a27-a358-0842fd0c28e0",
+              "episodeId": "f7fe2356-30a1-4e39-b111-0b03b13899d3",
+              "questionId": "q-9702-12-2010-mj-27",
+              "contentVersion": "65d85923b55c4861a647bde5d6553145f94c2164031c9173bef396a7a30c901b",
+              "questionFamilyId": "qf-exact-v1-540d8e8b2aa568c5",
+              "knowledgeNodeId": "determine-electric-force-direction",
+              "commandId": "818c01ef-9025-448f-82d0-f23e94a3425a",
+              "seq": 1,
+              "occurredAt": "2026-11-14T09:29:45.219Z",
+              "coverage": "episode_commands_only",
+              "payload": {
+                "type": "attempt.recorded",
+                "selectedIndex": 3,
+                "verdict": "correct",
+                "ordinal": 1,
+                "assistance": "none_recorded",
+                "priorHelpSeqs": []
+              }
+            }
+          },
+          {
+            "episodeId": "f7fe2356-30a1-4e39-b111-0b03b13899d3",
+            "seq": 2,
+            "status": "settled",
+            "event": {
+              "schemaVersion": 2,
+              "eventId": "episode:f7fe2356-30a1-4e39-b111-0b03b13899d3:2",
+              "eventType": "learning.episode_fact",
+              "source": "student_backend",
+              "studentId": "tutor-demo-student",
+              "practiceId": "e2c7dba2-a7f8-4a27-a358-0842fd0c28e0",
+              "episodeId": "f7fe2356-30a1-4e39-b111-0b03b13899d3",
+              "questionId": "q-9702-12-2010-mj-27",
+              "contentVersion": "65d85923b55c4861a647bde5d6553145f94c2164031c9173bef396a7a30c901b",
+              "questionFamilyId": "qf-exact-v1-540d8e8b2aa568c5",
+              "knowledgeNodeId": "determine-electric-force-direction",
+              "commandId": "a0e5541c-08fe-4e7f-a6a1-5a50e1e1b4fa",
+              "seq": 2,
+              "occurredAt": "2026-11-14T09:29:52.850Z",
+              "coverage": "episode_commands_only",
+              "payload": {
+                "type": "episode.settled",
+                "throughSeq": 1,
+                "attemptCount": 1,
+                "helpCount": 0,
+                "latestVerdict": "correct",
+                "latestAssistance": "none_recorded"
+              }
+            }
+          }
+        ],
+        "operations": [],
+        "readOnly": true
+      }
+    },
+    "state": {
+      "code": 0,
+      "message": "ok",
+      "data": {
+        "synchronized": true,
+        "state": {
+          "student_id": "tutor-demo-student",
+          "node_id": "determine-electric-force-direction",
+          "projector_version": "learner-observations-v1",
+          "source_version": "226ff10a68a2926ed10ba4436fdbba705814782efe2761d1d30b62138059d723",
+          "view_version": "fed2c9b9493a42ab9524a205829252f3481d9d7d9ada227b5a658e208654ad7e",
+          "as_of": "2026-11-14T09:30:35.955920Z",
+          "review_after_days": 7,
+          "demonstrated_status": "unassisted_success_observed",
+          "probe_status": "coverage_needed",
+          "next_action": "clarify_reason",
+          "content_coverage": 2,
+          "known_exact_groups": 2,
+          "unknown_family_episodes": 0,
+          "coverage": "episode_commands_only",
+          "observations": [
+            {
+              "episode_id": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+              "question_id": "drill-ef-direction-02",
+              "content_version": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+              "family_id": "qf-exact-v1-eb6456a663af6752",
+              "source_event_ids": [
+                "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:1",
+                "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:2",
+                "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:3",
+                "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:4",
+                "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:5",
+                "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:6"
+              ],
+              "started_at": "2026-11-14T09:14:40.303Z",
+              "observed_at": "2026-11-14T09:28:42.104Z",
+              "status": "assisted_success",
+              "original_status": "assisted_success",
+              "first_verdict": "incorrect",
+              "latest_verdict": "correct",
+              "new_content": true
+            },
+            {
+              "episode_id": "f7fe2356-30a1-4e39-b111-0b03b13899d3",
+              "question_id": "q-9702-12-2010-mj-27",
+              "content_version": "65d85923b55c4861a647bde5d6553145f94c2164031c9173bef396a7a30c901b",
+              "family_id": "qf-exact-v1-540d8e8b2aa568c5",
+              "source_event_ids": [
+                "episode:f7fe2356-30a1-4e39-b111-0b03b13899d3:1",
+                "episode:f7fe2356-30a1-4e39-b111-0b03b13899d3:2"
+              ],
+              "started_at": "2026-11-14T09:29:45.219Z",
+              "observed_at": "2026-11-14T09:29:52.850Z",
+              "status": "unassisted_success_observed",
+              "original_status": "unassisted_success_observed",
+              "first_verdict": "correct",
+              "latest_verdict": "correct",
+              "new_content": true
+            }
+          ],
+          "excluded_episodes": [],
+          "hypotheses": [],
+          "hypothesis_revisions": {
+            "inference-fdb64caed418c18e2708380204ee46b6": 2
+          },
+          "summary": "观察：unassisted_success_observed；后续验证：coverage_needed；建议动作：clarify_reason；内容覆盖：2。"
+        }
+      }
+    }
+  }
+]

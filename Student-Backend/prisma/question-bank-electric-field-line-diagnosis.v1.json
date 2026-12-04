@@ -1,0 +1,70 @@
+{
+  "subject": "AS Physics",
+  "exerciseSets": [
+    {
+      "id": "electric-field-line-diagnosis-v1",
+      "title": "电场线 · 读图与受力判断",
+      "topic": "Electric field lines and force direction",
+      "collectionType": "topic_drill",
+      "questions": [
+        {
+          "id": "probe-ef-line-tangent-v1",
+          "type": "choice",
+          "difficulty": 2,
+          "content": "The arrows in the diagram mark the sense of three electric field lines. What is the direction of the electric field at point P on the middle line?",
+          "options": [
+            "Vertically upward",
+            "Horizontally to the right",
+            "Diagonally upward and to the right",
+            "Horizontally to the left"
+          ],
+          "correctIndex": 1,
+          "markScheme": "At P the field line has a horizontal tangent. The arrow on that line shows the sense from left to right, so the electric field at P points horizontally to the right.",
+          "knowledgeNodeId": "read-electric-field-line-direction",
+          "image": "/question-assets/electric-fields-demo-1-1/line-tangent-v1.png",
+          "imageDescription": "Three curved lines dip in the middle and rise toward both ends. P is at the lowest point of the middle line. The arrows farther along the lines face toward the right ends.",
+          "source": "ai_generated",
+          "sourceDetail": "NOME E2A original diagnostic question and diagram; paired with the reviewed field-lines-note."
+        },
+        {
+          "id": "assess-ef-line-force-negative-v1",
+          "type": "choice",
+          "difficulty": 2,
+          "content": "A small negatively charged particle is placed at P in the field shown. The particle does not disturb the field. In which direction does the electric force on the particle act at P?",
+          "options": [
+            "Diagonally upward and to the right",
+            "Diagonally downward and to the right",
+            "Diagonally downward and to the left",
+            "Horizontally to the left"
+          ],
+          "correctIndex": 2,
+          "markScheme": "The field at P is tangent to the middle field line, with sense upward and to the right. A negative charge experiences a force opposite to the field, so the force acts diagonally downward and to the left.",
+          "knowledgeNodeId": "determine-force-direction-from-field-lines",
+          "image": "/question-assets/electric-fields-demo-1-1/line-force-negative-v1.png",
+          "imageDescription": "Three curved lines rise from lower left to upper right. P lies on the diagonal part of the middle line. The arrows face toward the upper-right ends.",
+          "source": "ai_generated",
+          "sourceDetail": "NOME E2A original assessment and diagram; combines the reviewed field-lines-note and electric-force-note."
+        },
+        {
+          "id": "probe-ef-line-force-acceleration-v1",
+          "type": "choice",
+          "difficulty": 2,
+          "content": "A small positive test charge passes P moving vertically upward. The only force acting on it there is the electric force. What are the directions of its velocity and its acceleration at that instant, respectively?",
+          "options": [
+            "Left and upward",
+            "Upward and right",
+            "Left and left",
+            "Upward and left"
+          ],
+          "correctIndex": 3,
+          "markScheme": "The charge's instantaneous velocity is given as upward. The field line at P has a horizontal tangent and its arrow points along the line to the left. The positive charge is accelerated in the field direction, so its acceleration is leftward.",
+          "knowledgeNodeId": "determine-force-direction-from-field-lines",
+          "image": "/question-assets/electric-fields-demo-1-1/line-force-acceleration-v1.png",
+          "imageDescription": "Three curved lines rise in the middle and dip toward both ends. P is at the highest point of the middle line. The arrows on the left half face toward the left ends.",
+          "source": "ai_generated",
+          "sourceDetail": "NOME E2A original held-out diagnostic question and diagram; distinguishes instantaneous velocity, acceleration and electric force."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "subject": "AS Physics",
+  "exerciseSets": [
+    {
+      "id": "drill-electric-field-foundations",
+      "title": "Electric Fields · Core Ideas",
+      "topic": "Electric fields",
+      "collectionType": "topic_drill",
+      "questions": [
+        {
+          "id": "drill-ef-core-01",
+          "type": "choice",
+          "topic": "Electric field definition",
+          "chapter": "Electric fields",
+          "difficulty": 1,
+          "content": "Which statement best describes an electric field?",
+          "options": [
+            "A region where a charge experiences an electric force",
+            "A region that must contain moving electrons",
+            "A region where every object accelerates downward",
+            "A path followed by one particular charged particle"
+          ],
+          "correctIndex": 0,
+          "errorType": "knowledge",
+          "knowledgeNodeId": "electric-field",
+          "source": "ai_generated",
+          "sourceDetail": "NOME foundation drill"
+        },
+        {
+          "id": "drill-ef-core-02",
+          "type": "choice",
+          "topic": "Electric field lines",
+          "chapter": "Electric fields",
+          "difficulty": 1,
+          "content": "At any point, what does the direction of an electric field line show?",
+          "options": [
+            "The force direction on a positive test charge",
+            "The force direction on a negative test charge",
+            "The direction in which electrons must be moving",
+            "The direction of increasing charge"
+          ],
+          "correctIndex": 0,
+          "errorType": "knowledge",
+          "knowledgeNodeId": "electric-field-lines",
+          "source": "ai_generated",
+          "sourceDetail": "NOME foundation drill"
+        },
+        {
+          "id": "drill-ef-core-03",
+          "type": "choice",
+          "topic": "Electric field lines",
+          "chapter": "Electric fields",
+          "difficulty": 1,
+          "content": "Two electric-field diagrams use the same scale. In which region is the field stronger?",
+          "options": [
+            "Where the field lines are closer together",
+            "Where the field lines are farther apart",
+            "Where a field line is longer",
+            "Where there are no arrowheads"
+          ],
+          "correctIndex": 0,
+          "errorType": "reading",
+          "knowledgeNodeId": "electric-field-lines",
+          "source": "ai_generated",
+          "sourceDetail": "NOME foundation drill"
+        },
+        {
+          "id": "drill-ef-core-04",
+          "type": "choice",
+          "topic": "Uniform electric field",
+          "chapter": "Electric fields",
+          "difficulty": 2,
+          "content": "Which field-line pattern represents a uniform electric field?",
+          "options": [
+            "Straight, parallel, equally spaced lines",
+            "Radial lines whose spacing increases",
+            "Curved lines that cross each other",
+            "Parallel lines with continually changing spacing"
+          ],
+          "correctIndex": 0,
+          "errorType": "knowledge",
+          "knowledgeNodeId": "uniform-electric-field",
+          "source": "ai_generated",
+          "sourceDetail": "NOME foundation drill"
+        }
+      ]
+    },
+    {
+      "id": "drill-electric-field-strength",
+      "title": "Electric Fields · Strength and Force",
+      "topic": "Electric field strength",
+      "collectionType": "topic_drill",
+      "questions": [
+        {
+          "id": "drill-ef-strength-01",
+          "type": "choice",
+          "topic": "Electric field strength",
+          "chapter": "Electric fields",
+          "difficulty": 1,
+          "content": "Electric field strength at a point is defined as force per unit...",
+          "options": ["positive charge", "mass", "potential difference", "distance"],
+          "correctIndex": 0,
+          "errorType": "knowledge",
+          "knowledgeNodeId": "electric-field-strength",
+          "source": "ai_generated",
+          "sourceDetail": "NOME foundation drill"
+        },
+        {
+          "id": "drill-ef-strength-02",
+          "type": "calculation",
+          "topic": "Using E = F / Q",
+          "chapter": "Electric fields",
+          "difficulty": 1,
+          "content": "A positive charge of 0.002 C experiences a force of 0.006 N. Calculate the electric field strength.",
+          "acceptKeywords": ["3", "3 N/C", "3 N C-1"],
+          "correctDisplay": "E = F/Q = 0.006/0.002 = 3 N C⁻¹.",
+          "errorType": "calculation",
+          "knowledgeNodeId": "e-f-q",
+          "source": "ai_generated",
+          "sourceDetail": "NOME foundation drill"
+        },
+        {
+          "id": "drill-ef-strength-03",
+          "type": "calculation",
+          "topic": "Using F = EQ",
+          "chapter": "Electric fields",
+          "difficulty": 2,
+          "content": "A charge of 3.0 × 10⁻⁶ C is in a field of strength 200 N C⁻¹. Calculate the force magnitude.",
+          "acceptKeywords": ["0.0006", "6.0 × 10^-4", "6e-4"],
+          "correctDisplay": "F = EQ = 200 × 3.0 × 10⁻⁶ = 6.0 × 10⁻⁴ N.",
+          "errorType": "calculation",
+          "knowledgeNodeId": "e-f-q",
+          "source": "ai_generated",
+          "sourceDetail": "NOME foundation drill"
+        },
+        {
+          "id": "drill-ef-strength-04",
+          "type": "choice",
+          "topic": "Electric field strength units",
+          "chapter": "Electric fields",
+          "difficulty": 2,
+          "content": "Which is a valid unit for electric field strength?",
+          "options": ["N C⁻¹", "N C", "C N⁻¹", "J C"],
+          "correctIndex": 0,
+          "errorType": "knowledge",
+          "knowledgeNodeId": "electric-field-strength",
+          "source": "ai_generated",
+          "sourceDetail": "NOME foundation drill"
+        }
+      ]
+    },
+    {
+      "id": "drill-electric-force-direction",
+      "title": "Electric Fields · Force Direction",
+      "topic": "Electric force direction",
+      "collectionType": "topic_drill",
+      "questions": [
+        {
+          "id": "drill-ef-direction-01",
+          "type": "choice",
+          "topic": "Force on a positive charge",
+          "chapter": "Electric fields",
+          "difficulty": 1,
+          "content": "A positive charge is placed in an electric field. Its electric force is...",
+          "options": [
+            "in the same direction as the field",
+            "opposite to the field",
+            "always perpendicular to the field",
+            "always zero"
+          ],
+          "correctIndex": 0,
+          "errorType": "knowledge",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "source": "ai_generated",
+          "sourceDetail": "NOME foundation drill"
+        },
+        {
+          "id": "drill-ef-direction-02",
+          "type": "choice",
+          "topic": "Force on a negative charge",
+          "chapter": "Electric fields",
+          "difficulty": 1,
+          "content": "A negative charge is placed in an electric field directed to the right. What is the force direction?",
+          "options": ["To the left", "To the right", "Upward", "There is no force"],
+          "correctIndex": 0,
+          "errorType": "knowledge",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "source": "ai_generated",
+          "sourceDetail": "NOME foundation drill"
+        },
+        {
+          "id": "drill-ef-direction-03",
+          "type": "choice",
+          "topic": "Electric force magnitude",
+          "chapter": "Electric fields",
+          "difficulty": 2,
+          "content": "For a fixed charge magnitude, the electric field strength doubles. What happens to the electric force magnitude?",
+          "options": ["It doubles", "It halves", "It stays the same", "It becomes zero"],
+          "correctIndex": 0,
+          "errorType": "method",
+          "knowledgeNodeId": "electric-force-on-charge",
+          "source": "ai_generated",
+          "sourceDetail": "NOME foundation drill"
+        },
+        {
+          "id": "drill-ef-direction-04",
+          "type": "choice",
+          "topic": "Electric force and field",
+          "chapter": "Electric fields",
+          "difficulty": 2,
+          "content": "Which change reverses the electric force direction without changing the electric field?",
+          "options": [
+            "Replace the charge with one of the opposite sign",
+            "Double the magnitude of the charge",
+            "Halve the magnitude of the charge",
+            "Move the charge for a shorter time"
+          ],
+          "correctIndex": 0,
+          "errorType": "method",
+          "knowledgeNodeId": "electric-force-on-charge",
+          "source": "ai_generated",
+          "sourceDetail": "NOME foundation drill"
+        }
+      ]
+    }
+  ]
+}

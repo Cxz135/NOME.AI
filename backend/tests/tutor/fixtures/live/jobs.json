@@ -1,0 +1,751 @@
+[
+  {
+    "request": {
+      "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+      "entry": "hint",
+      "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+      "expectedSeq": 1,
+      "facts": [
+        {
+          "commandId": "7a1505fa-1139-4409-854a-10327ca8ae4a",
+          "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+          "coverage": "episode_commands_only",
+          "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+          "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:1",
+          "eventType": "learning.episode_fact",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "occurredAt": "2026-11-14T09:14:40.303Z",
+          "payload": {
+            "assistance": "none_recorded",
+            "ordinal": 1,
+            "priorHelpSeqs": [],
+            "selectedIndex": 1,
+            "type": "attempt.recorded",
+            "verdict": "incorrect"
+          },
+          "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+          "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+          "questionId": "drill-ef-direction-02",
+          "schemaVersion": 2,
+          "seq": 1,
+          "source": "student_backend",
+          "studentId": "tutor-demo-student"
+        }
+      ],
+      "message": "我选向右，因为电场向右。请先问我一个检查理解的问题，再引导我自己改正。",
+      "operationId": "97b92a1a-3783-47f5-a1d5-1ef2e59f283e",
+      "question": {
+        "content": "A negative charge is placed in an electric field directed to the right. What is the force direction?",
+        "correctIndex": 0,
+        "hints": [
+          {
+            "content": "Identify the physical quantities given and what the question asks you to find.",
+            "level": 1,
+            "title": "Clarify"
+          },
+          {
+            "content": "Recall the relevant concept or definition for this topic.",
+            "level": 2,
+            "title": "Knowledge"
+          },
+          {
+            "content": "Choose the relationship or equation that links the given quantities to the unknown.",
+            "level": 3,
+            "title": "Formula"
+          },
+          {
+            "content": "Substitute the known values with consistent units and solve step by step.",
+            "level": 4,
+            "title": "Method"
+          },
+          {
+            "content": "Compute the final value and check its units and significant figures.",
+            "level": 5,
+            "title": "Solution"
+          }
+        ],
+        "id": "drill-ef-direction-02",
+        "knowledgeNodeId": "determine-electric-force-direction",
+        "options": [
+          "To the left",
+          "To the right",
+          "Upward",
+          "There is no force"
+        ],
+        "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+        "type": "choice"
+      },
+      "studentId": "tutor-demo-student",
+      "turnId": "97b92a1a-3783-47f5-a1d5-1ef2e59f283e"
+    },
+    "result": {
+      "artifact": {
+        "artifactId": "339de4690ea77d14d37760b25b6ea2055ef5c4c87b3700010d0b0d5d0cb1d953",
+        "content": "先做一个小检查：电场方向是怎么规定的？也就是说，电场方向指的是\"正电荷\"在该处受力的方向，还是\"负电荷\"受力的方向？请用一句话回答。",
+        "eventSeq": 15,
+        "kind": "question",
+        "releaseHash": "32b7a59264e970bef6380b6dfc1bb08042234e3fd9cdc0a2180e3c6c20534d1e",
+        "sessionId": "tutor-65615886f248f3e78fe59a6aec610172",
+        "sourceIds": [],
+        "turnId": "97b92a1a-3783-47f5-a1d5-1ef2e59f283e"
+      },
+      "interrupt": {
+        "expires_at": 1794734083.2194078,
+        "interrupt_id": "dd4a587c-3512-41c5-b763-42c5e0d6769c",
+        "version": 1
+      },
+      "modelRequests": 2,
+      "status": "waiting",
+      "toolCalls": 4
+    }
+  },
+  {
+    "request": {
+      "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+      "entry": "hint",
+      "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+      "expectedSeq": 2,
+      "facts": [
+        {
+          "commandId": "7a1505fa-1139-4409-854a-10327ca8ae4a",
+          "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+          "coverage": "episode_commands_only",
+          "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+          "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:1",
+          "eventType": "learning.episode_fact",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "occurredAt": "2026-11-14T09:14:40.303Z",
+          "payload": {
+            "assistance": "none_recorded",
+            "ordinal": 1,
+            "priorHelpSeqs": [],
+            "selectedIndex": 1,
+            "type": "attempt.recorded",
+            "verdict": "incorrect"
+          },
+          "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+          "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+          "questionId": "drill-ef-direction-02",
+          "schemaVersion": 2,
+          "seq": 1,
+          "source": "student_backend",
+          "studentId": "tutor-demo-student"
+        },
+        {
+          "commandId": "publish:339de4690ea77d14d37760b25b6ea2055ef5c4c87b3700010d0b0d5d0cb1d953",
+          "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+          "coverage": "episode_commands_only",
+          "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+          "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:2",
+          "eventType": "learning.episode_fact",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "occurredAt": "2026-11-14T09:14:43.876Z",
+          "payload": {
+            "artifactId": "339de4690ea77d14d37760b25b6ea2055ef5c4c87b3700010d0b0d5d0cb1d953",
+            "contentHash": "32d4f82f46b7331e2d408a1931db3256611ab71c39ccff01c158e7f08b29bab0",
+            "delivery": "release_committed_receipt_unknown",
+            "eventSeq": 15,
+            "kind": "question",
+            "sessionId": "tutor-65615886f248f3e78fe59a6aec610172",
+            "turnId": "97b92a1a-3783-47f5-a1d5-1ef2e59f283e",
+            "type": "tutor_help.released"
+          },
+          "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+          "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+          "questionId": "drill-ef-direction-02",
+          "schemaVersion": 3,
+          "seq": 2,
+          "source": "student_backend",
+          "studentId": "tutor-demo-student"
+        }
+      ],
+      "message": "电场方向是正试探电荷的受力方向；这道题是负电荷，所以不能直接沿用这个方向。",
+      "operationId": "49fc3a87-0229-48ca-91e9-90f22ee18d85",
+      "question": {
+        "content": "A negative charge is placed in an electric field directed to the right. What is the force direction?",
+        "correctIndex": 0,
+        "hints": [
+          {
+            "content": "Identify the physical quantities given and what the question asks you to find.",
+            "level": 1,
+            "title": "Clarify"
+          },
+          {
+            "content": "Recall the relevant concept or definition for this topic.",
+            "level": 2,
+            "title": "Knowledge"
+          },
+          {
+            "content": "Choose the relationship or equation that links the given quantities to the unknown.",
+            "level": 3,
+            "title": "Formula"
+          },
+          {
+            "content": "Substitute the known values with consistent units and solve step by step.",
+            "level": 4,
+            "title": "Method"
+          },
+          {
+            "content": "Compute the final value and check its units and significant figures.",
+            "level": 5,
+            "title": "Solution"
+          }
+        ],
+        "id": "drill-ef-direction-02",
+        "knowledgeNodeId": "determine-electric-force-direction",
+        "options": [
+          "To the left",
+          "To the right",
+          "Upward",
+          "There is no force"
+        ],
+        "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+        "type": "choice"
+      },
+      "reply": {
+        "action": "answer",
+        "interrupt_id": "dd4a587c-3512-41c5-b763-42c5e0d6769c",
+        "reply_id": "a0108f4a-9ea8-4d24-ab6e-caf4a36d9b2c",
+        "text": "电场方向是正试探电荷的受力方向；这道题是负电荷，所以不能直接沿用这个方向。",
+        "version": 1
+      },
+      "studentId": "tutor-demo-student",
+      "turnId": "97b92a1a-3783-47f5-a1d5-1ef2e59f283e"
+    },
+    "result": {
+      "code": "model_request_limit",
+      "status": "budget_exhausted"
+    }
+  },
+  {
+    "request": {
+      "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+      "entry": "qa",
+      "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+      "expectedSeq": 2,
+      "facts": [
+        {
+          "commandId": "7a1505fa-1139-4409-854a-10327ca8ae4a",
+          "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+          "coverage": "episode_commands_only",
+          "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+          "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:1",
+          "eventType": "learning.episode_fact",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "occurredAt": "2026-11-14T09:14:40.303Z",
+          "payload": {
+            "assistance": "none_recorded",
+            "ordinal": 1,
+            "priorHelpSeqs": [],
+            "selectedIndex": 1,
+            "type": "attempt.recorded",
+            "verdict": "incorrect"
+          },
+          "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+          "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+          "questionId": "drill-ef-direction-02",
+          "schemaVersion": 2,
+          "seq": 1,
+          "source": "student_backend",
+          "studentId": "tutor-demo-student"
+        },
+        {
+          "commandId": "publish:339de4690ea77d14d37760b25b6ea2055ef5c4c87b3700010d0b0d5d0cb1d953",
+          "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+          "coverage": "episode_commands_only",
+          "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+          "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:2",
+          "eventType": "learning.episode_fact",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "occurredAt": "2026-11-14T09:14:43.876Z",
+          "payload": {
+            "artifactId": "339de4690ea77d14d37760b25b6ea2055ef5c4c87b3700010d0b0d5d0cb1d953",
+            "contentHash": "32d4f82f46b7331e2d408a1931db3256611ab71c39ccff01c158e7f08b29bab0",
+            "delivery": "release_committed_receipt_unknown",
+            "eventSeq": 15,
+            "kind": "question",
+            "sessionId": "tutor-65615886f248f3e78fe59a6aec610172",
+            "turnId": "97b92a1a-3783-47f5-a1d5-1ef2e59f283e",
+            "type": "tutor_help.released"
+          },
+          "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+          "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+          "questionId": "drill-ef-direction-02",
+          "schemaVersion": 3,
+          "seq": 2,
+          "source": "student_backend",
+          "studentId": "tutor-demo-student"
+        }
+      ],
+      "message": "我还是拿不准为什么不能顺着电场方向选。请先问我一个检查理解的问题，再引导我自己改正。",
+      "operationId": "0afb439d-89d1-4553-9e68-0a7ec2ea3ce7",
+      "question": {
+        "content": "A negative charge is placed in an electric field directed to the right. What is the force direction?",
+        "correctIndex": 0,
+        "hints": [
+          {
+            "content": "Identify the physical quantities given and what the question asks you to find.",
+            "level": 1,
+            "title": "Clarify"
+          },
+          {
+            "content": "Recall the relevant concept or definition for this topic.",
+            "level": 2,
+            "title": "Knowledge"
+          },
+          {
+            "content": "Choose the relationship or equation that links the given quantities to the unknown.",
+            "level": 3,
+            "title": "Formula"
+          },
+          {
+            "content": "Substitute the known values with consistent units and solve step by step.",
+            "level": 4,
+            "title": "Method"
+          },
+          {
+            "content": "Compute the final value and check its units and significant figures.",
+            "level": 5,
+            "title": "Solution"
+          }
+        ],
+        "id": "drill-ef-direction-02",
+        "knowledgeNodeId": "determine-electric-force-direction",
+        "options": [
+          "To the left",
+          "To the right",
+          "Upward",
+          "There is no force"
+        ],
+        "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+        "type": "choice"
+      },
+      "studentId": "tutor-demo-student",
+      "turnId": "0afb439d-89d1-4553-9e68-0a7ec2ea3ce7"
+    },
+    "result": {
+      "artifact": {
+        "artifactId": "40602dcfbea987fcd5f186e57a30b21b67c291828a437ffab88d594d60015c34",
+        "content": "先做一个检查理解的小问题：电场方向是怎么定义的？也就是说，我们规定电场方向时，用的是「正电荷受到的力」还是「负电荷受到的力」？请用一句话回答。",
+        "eventSeq": 43,
+        "kind": "question",
+        "releaseHash": "32b7a59264e970bef6380b6dfc1bb08042234e3fd9cdc0a2180e3c6c20534d1e",
+        "sessionId": "tutor-65615886f248f3e78fe59a6aec610172",
+        "sourceIds": [],
+        "turnId": "0afb439d-89d1-4553-9e68-0a7ec2ea3ce7"
+      },
+      "interrupt": {
+        "expires_at": 1794734860.307511,
+        "interrupt_id": "8aaa3c93-00e9-4f98-beb0-12287fe2c709",
+        "version": 1
+      },
+      "modelRequests": 2,
+      "status": "waiting",
+      "toolCalls": 3
+    }
+  },
+  {
+    "request": {
+      "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+      "entry": "qa",
+      "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+      "expectedSeq": 3,
+      "facts": [
+        {
+          "commandId": "7a1505fa-1139-4409-854a-10327ca8ae4a",
+          "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+          "coverage": "episode_commands_only",
+          "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+          "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:1",
+          "eventType": "learning.episode_fact",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "occurredAt": "2026-11-14T09:14:40.303Z",
+          "payload": {
+            "assistance": "none_recorded",
+            "ordinal": 1,
+            "priorHelpSeqs": [],
+            "selectedIndex": 1,
+            "type": "attempt.recorded",
+            "verdict": "incorrect"
+          },
+          "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+          "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+          "questionId": "drill-ef-direction-02",
+          "schemaVersion": 2,
+          "seq": 1,
+          "source": "student_backend",
+          "studentId": "tutor-demo-student"
+        },
+        {
+          "commandId": "publish:339de4690ea77d14d37760b25b6ea2055ef5c4c87b3700010d0b0d5d0cb1d953",
+          "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+          "coverage": "episode_commands_only",
+          "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+          "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:2",
+          "eventType": "learning.episode_fact",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "occurredAt": "2026-11-14T09:14:43.876Z",
+          "payload": {
+            "artifactId": "339de4690ea77d14d37760b25b6ea2055ef5c4c87b3700010d0b0d5d0cb1d953",
+            "contentHash": "32d4f82f46b7331e2d408a1931db3256611ab71c39ccff01c158e7f08b29bab0",
+            "delivery": "release_committed_receipt_unknown",
+            "eventSeq": 15,
+            "kind": "question",
+            "sessionId": "tutor-65615886f248f3e78fe59a6aec610172",
+            "turnId": "97b92a1a-3783-47f5-a1d5-1ef2e59f283e",
+            "type": "tutor_help.released"
+          },
+          "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+          "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+          "questionId": "drill-ef-direction-02",
+          "schemaVersion": 3,
+          "seq": 2,
+          "source": "student_backend",
+          "studentId": "tutor-demo-student"
+        },
+        {
+          "commandId": "publish:40602dcfbea987fcd5f186e57a30b21b67c291828a437ffab88d594d60015c34",
+          "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+          "coverage": "episode_commands_only",
+          "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+          "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:3",
+          "eventType": "learning.episode_fact",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "occurredAt": "2026-11-14T09:27:40.942Z",
+          "payload": {
+            "artifactId": "40602dcfbea987fcd5f186e57a30b21b67c291828a437ffab88d594d60015c34",
+            "contentHash": "3e638a09f73506d6078a9c6537f3720d65c9a97549cb5a3244ca4058b765c6fa",
+            "delivery": "release_committed_receipt_unknown",
+            "eventSeq": 43,
+            "kind": "question",
+            "sessionId": "tutor-65615886f248f3e78fe59a6aec610172",
+            "turnId": "0afb439d-89d1-4553-9e68-0a7ec2ea3ce7",
+            "type": "tutor_help.released"
+          },
+          "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+          "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+          "questionId": "drill-ef-direction-02",
+          "schemaVersion": 3,
+          "seq": 3,
+          "source": "student_backend",
+          "studentId": "tutor-demo-student"
+        }
+      ],
+      "message": "规定电场方向时，用的是正试探电荷受到的力。这题是负电荷，所以受力应当与电场方向相反。",
+      "operationId": "fef1fe7c-b520-4d62-811d-a48e8f7b27c3",
+      "question": {
+        "content": "A negative charge is placed in an electric field directed to the right. What is the force direction?",
+        "correctIndex": 0,
+        "hints": [
+          {
+            "content": "Identify the physical quantities given and what the question asks you to find.",
+            "level": 1,
+            "title": "Clarify"
+          },
+          {
+            "content": "Recall the relevant concept or definition for this topic.",
+            "level": 2,
+            "title": "Knowledge"
+          },
+          {
+            "content": "Choose the relationship or equation that links the given quantities to the unknown.",
+            "level": 3,
+            "title": "Formula"
+          },
+          {
+            "content": "Substitute the known values with consistent units and solve step by step.",
+            "level": 4,
+            "title": "Method"
+          },
+          {
+            "content": "Compute the final value and check its units and significant figures.",
+            "level": 5,
+            "title": "Solution"
+          }
+        ],
+        "id": "drill-ef-direction-02",
+        "knowledgeNodeId": "determine-electric-force-direction",
+        "options": [
+          "To the left",
+          "To the right",
+          "Upward",
+          "There is no force"
+        ],
+        "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+        "type": "choice"
+      },
+      "reply": {
+        "action": "answer",
+        "interrupt_id": "8aaa3c93-00e9-4f98-beb0-12287fe2c709",
+        "reply_id": "38b271f4-56bc-4f66-8f8f-85e563172766",
+        "text": "规定电场方向时，用的是正试探电荷受到的力。这题是负电荷，所以受力应当与电场方向相反。",
+        "version": 1
+      },
+      "studentId": "tutor-demo-student",
+      "turnId": "0afb439d-89d1-4553-9e68-0a7ec2ea3ce7"
+    },
+    "result": {
+      "artifact": {
+        "artifactId": "a8e30716e3f40522d23f6bc41a2b051839950801d7cd1eb6adb69367cc530d4d",
+        "content": "你已经抓住了关键：电场方向是按「正试探电荷受到的力」来规定的，所以它只是正电荷的受力方向，不是所有电荷的受力方向。\n\n把这一点放进 F = qE 里看：q 带负号，负号的作用就是把方向反过来。电场向右，负电荷受到的力就向左。注意这只决定力的方向，不代表粒子速度立刻反向。\n\n所以这题应选「To the left」。下次遇到方向题，先问自己两句：电场朝哪边？电荷是正还是负？负号就翻一次方向。\n\n请自己复述一遍推理链（电场方向定义 → q 的符号 → 力的方向），然后重新作答本题，并说明为什么不能顺着电场方向选。",
+        "eventSeq": 51,
+        "kind": "answer",
+        "releaseHash": "32b7a59264e970bef6380b6dfc1bb08042234e3fd9cdc0a2180e3c6c20534d1e",
+        "sessionId": "tutor-65615886f248f3e78fe59a6aec610172",
+        "sourceIds": [
+          "electric-force-note",
+          "electric-fields-demo-design"
+        ],
+        "turnId": "0afb439d-89d1-4553-9e68-0a7ec2ea3ce7"
+      },
+      "modelRequests": 3,
+      "status": "completed",
+      "toolCalls": 4
+    }
+  },
+  {
+    "request": {
+      "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+      "entry": "interpret",
+      "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+      "expectedSeq": 6,
+      "facts": [
+        {
+          "commandId": "7a1505fa-1139-4409-854a-10327ca8ae4a",
+          "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+          "coverage": "episode_commands_only",
+          "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+          "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:1",
+          "eventType": "learning.episode_fact",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "occurredAt": "2026-11-14T09:14:40.303Z",
+          "payload": {
+            "assistance": "none_recorded",
+            "ordinal": 1,
+            "priorHelpSeqs": [],
+            "selectedIndex": 1,
+            "type": "attempt.recorded",
+            "verdict": "incorrect"
+          },
+          "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+          "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+          "questionId": "drill-ef-direction-02",
+          "schemaVersion": 2,
+          "seq": 1,
+          "source": "student_backend",
+          "studentId": "tutor-demo-student"
+        },
+        {
+          "commandId": "publish:339de4690ea77d14d37760b25b6ea2055ef5c4c87b3700010d0b0d5d0cb1d953",
+          "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+          "coverage": "episode_commands_only",
+          "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+          "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:2",
+          "eventType": "learning.episode_fact",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "occurredAt": "2026-11-14T09:14:43.876Z",
+          "payload": {
+            "artifactId": "339de4690ea77d14d37760b25b6ea2055ef5c4c87b3700010d0b0d5d0cb1d953",
+            "contentHash": "32d4f82f46b7331e2d408a1931db3256611ab71c39ccff01c158e7f08b29bab0",
+            "delivery": "release_committed_receipt_unknown",
+            "eventSeq": 15,
+            "kind": "question",
+            "sessionId": "tutor-65615886f248f3e78fe59a6aec610172",
+            "turnId": "97b92a1a-3783-47f5-a1d5-1ef2e59f283e",
+            "type": "tutor_help.released"
+          },
+          "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+          "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+          "questionId": "drill-ef-direction-02",
+          "schemaVersion": 3,
+          "seq": 2,
+          "source": "student_backend",
+          "studentId": "tutor-demo-student"
+        },
+        {
+          "commandId": "publish:40602dcfbea987fcd5f186e57a30b21b67c291828a437ffab88d594d60015c34",
+          "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+          "coverage": "episode_commands_only",
+          "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+          "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:3",
+          "eventType": "learning.episode_fact",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "occurredAt": "2026-11-14T09:27:40.942Z",
+          "payload": {
+            "artifactId": "40602dcfbea987fcd5f186e57a30b21b67c291828a437ffab88d594d60015c34",
+            "contentHash": "3e638a09f73506d6078a9c6537f3720d65c9a97549cb5a3244ca4058b765c6fa",
+            "delivery": "release_committed_receipt_unknown",
+            "eventSeq": 43,
+            "kind": "question",
+            "sessionId": "tutor-65615886f248f3e78fe59a6aec610172",
+            "turnId": "0afb439d-89d1-4553-9e68-0a7ec2ea3ce7",
+            "type": "tutor_help.released"
+          },
+          "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+          "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+          "questionId": "drill-ef-direction-02",
+          "schemaVersion": 3,
+          "seq": 3,
+          "source": "student_backend",
+          "studentId": "tutor-demo-student"
+        },
+        {
+          "commandId": "publish:a8e30716e3f40522d23f6bc41a2b051839950801d7cd1eb6adb69367cc530d4d",
+          "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+          "coverage": "episode_commands_only",
+          "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+          "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:4",
+          "eventType": "learning.episode_fact",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "occurredAt": "2026-11-14T09:28:21.293Z",
+          "payload": {
+            "artifactId": "a8e30716e3f40522d23f6bc41a2b051839950801d7cd1eb6adb69367cc530d4d",
+            "contentHash": "02ea19373851786949c4684678d607857b3f023dbd3aed86cccfa90ae5666e94",
+            "delivery": "release_committed_receipt_unknown",
+            "eventSeq": 51,
+            "kind": "answer",
+            "sessionId": "tutor-65615886f248f3e78fe59a6aec610172",
+            "turnId": "0afb439d-89d1-4553-9e68-0a7ec2ea3ce7",
+            "type": "tutor_help.released"
+          },
+          "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+          "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+          "questionId": "drill-ef-direction-02",
+          "schemaVersion": 3,
+          "seq": 4,
+          "source": "student_backend",
+          "studentId": "tutor-demo-student"
+        },
+        {
+          "commandId": "d6802227-de7f-49c6-abd8-f8f16bce5f19",
+          "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+          "coverage": "episode_commands_only",
+          "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+          "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:5",
+          "eventType": "learning.episode_fact",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "occurredAt": "2026-11-14T09:28:36.297Z",
+          "payload": {
+            "assistance": "help_available",
+            "ordinal": 2,
+            "priorHelpSeqs": [
+              2,
+              3,
+              4
+            ],
+            "selectedIndex": 0,
+            "type": "attempt.recorded",
+            "verdict": "correct"
+          },
+          "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+          "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+          "questionId": "drill-ef-direction-02",
+          "schemaVersion": 2,
+          "seq": 5,
+          "source": "student_backend",
+          "studentId": "tutor-demo-student"
+        },
+        {
+          "commandId": "3bfdcc32-291a-4ae1-9d1a-a64f5740f4fa",
+          "contentVersion": "172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d",
+          "coverage": "episode_commands_only",
+          "episodeId": "6eba24ba-762c-4db3-ad5b-4369f07836f5",
+          "eventId": "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:6",
+          "eventType": "learning.episode_fact",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "occurredAt": "2026-11-14T09:28:42.104Z",
+          "payload": {
+            "attemptCount": 2,
+            "helpCount": 3,
+            "latestAssistance": "help_available",
+            "latestVerdict": "correct",
+            "throughSeq": 5,
+            "type": "episode.settled"
+          },
+          "practiceId": "5e47e2c7-11fa-4571-8ece-f49339463076",
+          "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+          "questionId": "drill-ef-direction-02",
+          "schemaVersion": 2,
+          "seq": 6,
+          "source": "student_backend",
+          "studentId": "tutor-demo-student"
+        }
+      ],
+      "message": "请根据已保存轨迹解释本次学习表现。",
+      "operationId": "a3e5d53e-4e0c-4185-a04d-4a03036742f4",
+      "question": {
+        "content": "A negative charge is placed in an electric field directed to the right. What is the force direction?",
+        "correctIndex": 0,
+        "hints": [
+          {
+            "content": "Identify the physical quantities given and what the question asks you to find.",
+            "level": 1,
+            "title": "Clarify"
+          },
+          {
+            "content": "Recall the relevant concept or definition for this topic.",
+            "level": 2,
+            "title": "Knowledge"
+          },
+          {
+            "content": "Choose the relationship or equation that links the given quantities to the unknown.",
+            "level": 3,
+            "title": "Formula"
+          },
+          {
+            "content": "Substitute the known values with consistent units and solve step by step.",
+            "level": 4,
+            "title": "Method"
+          },
+          {
+            "content": "Compute the final value and check its units and significant figures.",
+            "level": 5,
+            "title": "Solution"
+          }
+        ],
+        "id": "drill-ef-direction-02",
+        "knowledgeNodeId": "determine-electric-force-direction",
+        "options": [
+          "To the left",
+          "To the right",
+          "Upward",
+          "There is no force"
+        ],
+        "questionFamilyId": "qf-exact-v1-eb6456a663af6752",
+        "type": "choice"
+      },
+      "studentId": "tutor-demo-student",
+      "turnId": "a3e5d53e-4e0c-4185-a04d-4a03036742f4"
+    },
+    "result": {
+      "hypothesis": {
+        "explanation": "首次作答（seq 1，无帮助）选择索引1，判定错误；随后释放了帮助内容（seq 2–4），第二次作答（seq 5，帮助可用）选择索引0，判定正确。仅凭一次初始错误不足以推断存在稳定的方向判断误解；更可能是在获得帮助后修正了判断。该假设为可纠正的候选解释，不代表掌握度结论。",
+        "inference_id": "inference-fdb64caed418c18e2708380204ee46b6",
+        "node_id": "determine-electric-force-direction",
+        "revision": 1,
+        "source_event_ids": [
+          "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:1",
+          "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:2",
+          "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:3",
+          "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:4",
+          "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:5",
+          "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:6"
+        ],
+        "status": "candidate"
+      },
+      "interpretation": {
+        "explanation": "首次作答（seq 1，无帮助）选择索引1，判定错误；随后释放了帮助内容（seq 2–4），第二次作答（seq 5，帮助可用）选择索引0，判定正确。仅凭一次初始错误不足以推断存在稳定的方向判断误解；更可能是在获得帮助后修正了判断。该假设为可纠正的候选解释，不代表掌握度结论。",
+        "hasHypothesis": true,
+        "sourceEventIds": [
+          "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:1",
+          "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:2",
+          "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:3",
+          "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:4",
+          "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:5",
+          "episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:6"
+        ]
+      },
+      "status": "completed"
+    }
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "settings": {
+    "tone": 35,
+    "dailyGoalHours": 2,
+    "reminderTask": true,
+    "reminderErrorReview": true,
+    "reminderStudyTime": false
+  }
+}

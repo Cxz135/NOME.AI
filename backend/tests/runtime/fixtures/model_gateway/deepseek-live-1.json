@@ -1,0 +1,28 @@
+{
+  "id": "4297b099-2d3c-49cd-8675-9b5ab9da67bd",
+  "object": "chat.completion",
+  "created": 1794460818,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The force on a negative charge is opposite to the direction of the electric field. Since the field points to the right, the force on the negative charge points to the **left**.\n\nThis follows from **F = qE**: for a negative q, the force vector is opposite to E."
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 27,
+    "completion_tokens": 58,
+    "total_tokens": 85,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 27
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

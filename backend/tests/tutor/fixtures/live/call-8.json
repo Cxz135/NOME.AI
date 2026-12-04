@@ -1,0 +1,57 @@
+{
+  "request": {
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "content": "Return one JSON object conforming to this schema: {\"additionalProperties\":false,\"properties\":{\"explanation\":{\"maxLength\":1000,\"title\":\"Explanation\",\"type\":\"string\"},\"hasHypothesis\":{\"title\":\"Hashypothesis\",\"type\":\"boolean\"},\"sourceEventIds\":{\"items\":{\"type\":\"string\"},\"maxItems\":30,\"title\":\"Sourceeventids\",\"type\":\"array\"}},\"required\":[\"explanation\",\"sourceEventIds\",\"hasHypothesis\"],\"title\":\"Interpretation\",\"type\":\"object\"}",
+        "role": "system"
+      },
+      {
+        "content": "根据已保存轨迹给出可为空的教学假设。单次错误不证明稳定误解。hasHypothesis=false 时解释可以为空；引用仅可来自本次已结算事实。解释是可纠正的候选，不是成绩或掌握度。\n[{\"commandId\":\"7a1505fa-1139-4409-854a-10327ca8ae4a\",\"contentVersion\":\"172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d\",\"coverage\":\"episode_commands_only\",\"episodeId\":\"6eba24ba-762c-4db3-ad5b-4369f07836f5\",\"eventId\":\"episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:1\",\"eventType\":\"learning.episode_fact\",\"knowledgeNodeId\":\"determine-electric-force-direction\",\"occurredAt\":\"2026-11-14T09:14:40.303Z\",\"payload\":{\"assistance\":\"none_recorded\",\"ordinal\":1,\"priorHelpSeqs\":[],\"selectedIndex\":1,\"type\":\"attempt.recorded\",\"verdict\":\"incorrect\"},\"practiceId\":\"5e47e2c7-11fa-4571-8ece-f49339463076\",\"questionFamilyId\":\"qf-exact-v1-eb6456a663af6752\",\"questionId\":\"drill-ef-direction-02\",\"schemaVersion\":2,\"seq\":1,\"source\":\"student_backend\",\"studentId\":\"tutor-demo-student\"},{\"commandId\":\"publish:339de4690ea77d14d37760b25b6ea2055ef5c4c87b3700010d0b0d5d0cb1d953\",\"contentVersion\":\"172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d\",\"coverage\":\"episode_commands_only\",\"episodeId\":\"6eba24ba-762c-4db3-ad5b-4369f07836f5\",\"eventId\":\"episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:2\",\"eventType\":\"learning.episode_fact\",\"knowledgeNodeId\":\"determine-electric-force-direction\",\"occurredAt\":\"2026-11-14T09:14:43.876Z\",\"payload\":{\"artifactId\":\"339de4690ea77d14d37760b25b6ea2055ef5c4c87b3700010d0b0d5d0cb1d953\",\"contentHash\":\"32d4f82f46b7331e2d408a1931db3256611ab71c39ccff01c158e7f08b29bab0\",\"delivery\":\"release_committed_receipt_unknown\",\"eventSeq\":15,\"kind\":\"question\",\"sessionId\":\"tutor-65615886f248f3e78fe59a6aec610172\",\"turnId\":\"97b92a1a-3783-47f5-a1d5-1ef2e59f283e\",\"type\":\"tutor_help.released\"},\"practiceId\":\"5e47e2c7-11fa-4571-8ece-f49339463076\",\"questionFamilyId\":\"qf-exact-v1-eb6456a663af6752\",\"questionId\":\"drill-ef-direction-02\",\"schemaVersion\":3,\"seq\":2,\"source\":\"student_backend\",\"studentId\":\"tutor-demo-student\"},{\"commandId\":\"publish:40602dcfbea987fcd5f186e57a30b21b67c291828a437ffab88d594d60015c34\",\"contentVersion\":\"172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d\",\"coverage\":\"episode_commands_only\",\"episodeId\":\"6eba24ba-762c-4db3-ad5b-4369f07836f5\",\"eventId\":\"episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:3\",\"eventType\":\"learning.episode_fact\",\"knowledgeNodeId\":\"determine-electric-force-direction\",\"occurredAt\":\"2026-11-14T09:27:40.942Z\",\"payload\":{\"artifactId\":\"40602dcfbea987fcd5f186e57a30b21b67c291828a437ffab88d594d60015c34\",\"contentHash\":\"3e638a09f73506d6078a9c6537f3720d65c9a97549cb5a3244ca4058b765c6fa\",\"delivery\":\"release_committed_receipt_unknown\",\"eventSeq\":43,\"kind\":\"question\",\"sessionId\":\"tutor-65615886f248f3e78fe59a6aec610172\",\"turnId\":\"0afb439d-89d1-4553-9e68-0a7ec2ea3ce7\",\"type\":\"tutor_help.released\"},\"practiceId\":\"5e47e2c7-11fa-4571-8ece-f49339463076\",\"questionFamilyId\":\"qf-exact-v1-eb6456a663af6752\",\"questionId\":\"drill-ef-direction-02\",\"schemaVersion\":3,\"seq\":3,\"source\":\"student_backend\",\"studentId\":\"tutor-demo-student\"},{\"commandId\":\"publish:a8e30716e3f40522d23f6bc41a2b051839950801d7cd1eb6adb69367cc530d4d\",\"contentVersion\":\"172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d\",\"coverage\":\"episode_commands_only\",\"episodeId\":\"6eba24ba-762c-4db3-ad5b-4369f07836f5\",\"eventId\":\"episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:4\",\"eventType\":\"learning.episode_fact\",\"knowledgeNodeId\":\"determine-electric-force-direction\",\"occurredAt\":\"2026-11-14T09:28:21.293Z\",\"payload\":{\"artifactId\":\"a8e30716e3f40522d23f6bc41a2b051839950801d7cd1eb6adb69367cc530d4d\",\"contentHash\":\"02ea19373851786949c4684678d607857b3f023dbd3aed86cccfa90ae5666e94\",\"delivery\":\"release_committed_receipt_unknown\",\"eventSeq\":51,\"kind\":\"answer\",\"sessionId\":\"tutor-65615886f248f3e78fe59a6aec610172\",\"turnId\":\"0afb439d-89d1-4553-9e68-0a7ec2ea3ce7\",\"type\":\"tutor_help.released\"},\"practiceId\":\"5e47e2c7-11fa-4571-8ece-f49339463076\",\"questionFamilyId\":\"qf-exact-v1-eb6456a663af6752\",\"questionId\":\"drill-ef-direction-02\",\"schemaVersion\":3,\"seq\":4,\"source\":\"student_backend\",\"studentId\":\"tutor-demo-student\"},{\"commandId\":\"d6802227-de7f-49c6-abd8-f8f16bce5f19\",\"contentVersion\":\"172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d\",\"coverage\":\"episode_commands_only\",\"episodeId\":\"6eba24ba-762c-4db3-ad5b-4369f07836f5\",\"eventId\":\"episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:5\",\"eventType\":\"learning.episode_fact\",\"knowledgeNodeId\":\"determine-electric-force-direction\",\"occurredAt\":\"2026-11-14T09:28:36.297Z\",\"payload\":{\"assistance\":\"help_available\",\"ordinal\":2,\"priorHelpSeqs\":[2,3,4],\"selectedIndex\":0,\"type\":\"attempt.recorded\",\"verdict\":\"correct\"},\"practiceId\":\"5e47e2c7-11fa-4571-8ece-f49339463076\",\"questionFamilyId\":\"qf-exact-v1-eb6456a663af6752\",\"questionId\":\"drill-ef-direction-02\",\"schemaVersion\":2,\"seq\":5,\"source\":\"student_backend\",\"studentId\":\"tutor-demo-student\"},{\"commandId\":\"3bfdcc32-291a-4ae1-9d1a-a64f5740f4fa\",\"contentVersion\":\"172a28cc59ed445578c6f1714066ec9588450642028d2bf8fa8fe604ffe2cf7d\",\"coverage\":\"episode_commands_only\",\"episodeId\":\"6eba24ba-762c-4db3-ad5b-4369f07836f5\",\"eventId\":\"episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:6\",\"eventType\":\"learning.episode_fact\",\"knowledgeNodeId\":\"determine-electric-force-direction\",\"occurredAt\":\"2026-11-14T09:28:42.104Z\",\"payload\":{\"attemptCount\":2,\"helpCount\":3,\"latestAssistance\":\"help_available\",\"latestVerdict\":\"correct\",\"throughSeq\":5,\"type\":\"episode.settled\"},\"practiceId\":\"5e47e2c7-11fa-4571-8ece-f49339463076\",\"questionFamilyId\":\"qf-exact-v1-eb6456a663af6752\",\"questionId\":\"drill-ef-direction-02\",\"schemaVersion\":2,\"seq\":6,\"source\":\"student_backend\",\"studentId\":\"tutor-demo-student\"}]",
+        "role": "system"
+      },
+      {
+        "content": "请根据已保存轨迹解释本次学习表现。",
+        "role": "user"
+      }
+    ],
+    "model": "deepseek-chat",
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false,
+    "temperature": 0.2
+  },
+  "result": {
+    "body": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "{\"explanation\":\"首次作答（seq 1，无帮助）选择索引1，判定错误；随后释放了帮助内容（seq 2–4），第二次作答（seq 5，帮助可用）选择索引0，判定正确。仅凭一次初始错误不足以推断存在稳定的方向判断误解；更可能是在获得帮助后修正了判断。该假设为可纠正的候选解释，不代表掌握度结论。\",\"sourceEventIds\":[\"episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:1\",\"episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:2\",\"episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:3\",\"episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:4\",\"episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:5\",\"episode:6eba24ba-762c-4db3-ad5b-4369f07836f5:6\"],\"hasHypothesis\":true}",
+            "role": "assistant"
+          }
+        }
+      ],
+      "created": 1794648536,
+      "id": "8dd639ee-0454-4286-bfc8-ae965140b9ef",
+      "model": "deepseek-flash",
+      "object": "chat.completion",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "usage": {
+        "completion_tokens": 268,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2387,
+        "prompt_tokens": 2387,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 2655
+      }
+    },
+    "http_status": 200,
+    "latency_ms": 1744.834
+  }
+}

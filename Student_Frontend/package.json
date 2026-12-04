@@ -1,0 +1,37 @@
+{
+  "name": "nome-ai-student-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "NOME.AI Student web frontend (React SPA, fully decoupled from backend)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "framer-motion": "^11.3.0",
+    "katex": "^0.19.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^10.1.0",
+    "react-router-dom": "7.18.2",
+    "rehype-katex": "^7.0.1",
+    "remark-gfm": "^4.0.1",
+    "remark-math": "^6.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.1.0",
+    "@testing-library/user-event": "^14.5.2",
+    "@vitejs/plugin-react": "^6.0.5",
+    "autoprefixer": "^10.4.19",
+    "jsdom": "^25.0.1",
+    "postcss": "^8.4.40",
+    "tailwindcss": "^3.4.10",
+    "vite": "^8.2.0",
+    "vitest": "^4.1.10"
+  }
+}

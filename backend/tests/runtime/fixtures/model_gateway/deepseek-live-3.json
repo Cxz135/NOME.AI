@@ -1,0 +1,39 @@
+{
+  "id": "3727777d-8877-4ac9-b859-a6e318d92d64",
+  "object": "chat.completion",
+  "created": 1794460820,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I'll read the curriculum node first.",
+        "tool_calls": [
+          {
+            "index": 0,
+            "id": "call_00_d5HAH2WNSy1HFPY2epfp5836",
+            "type": "function",
+            "function": {
+              "name": "read_knowledge",
+              "arguments": "{\"node_id\": \"determine-electric-force-direction\"}"
+            }
+          }
+        ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 337,
+    "completion_tokens": 51,
+    "total_tokens": 388,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 337
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

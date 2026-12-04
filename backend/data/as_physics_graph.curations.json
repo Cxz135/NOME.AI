@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "curationId": "as-physics-electric-fields-v1",
+  "reviewStatus": "candidate",
+  "source": {
+    "type": "exam-gap-analysis",
+    "detail": "CAIE 9702 May/June 2010-2012 papers contained electric-field questions that had no valid node in the extracted AS Physics graph."
+  },
+  "entities": [
+    {
+      "id": "electric-field",
+      "name": "electric field",
+      "type": "Concept",
+      "definition": "A region in which an electric charge experiences an electric force."
+    },
+    {
+      "id": "electric-field-strength",
+      "name": "electric field strength",
+      "type": "Concept",
+      "definition": "The electric force per unit positive charge at a point in an electric field."
+    },
+    {
+      "id": "electric-field-lines",
+      "name": "electric field lines",
+      "type": "Concept",
+      "definition": "Directed lines whose tangent gives the electric-field direction and whose spacing represents relative field strength."
+    },
+    {
+      "id": "uniform-electric-field",
+      "name": "uniform electric field",
+      "type": "Concept",
+      "definition": "An electric field with constant magnitude and direction, approximated between large parallel charged plates."
+    },
+    {
+      "id": "electric-force-on-charge",
+      "name": "electric force on a charge",
+      "type": "Concept",
+      "definition": "The force exerted by an electric field on a charged particle; its direction reverses for a negative charge."
+    },
+    {
+      "id": "charged-particle-motion-in-electric-field",
+      "name": "charged-particle motion in an electric field",
+      "type": "Concept",
+      "definition": "Motion produced when an electric force accelerates a charged particle, including independent velocity components in a uniform field."
+    },
+    {
+      "id": "e-f-q",
+      "name": "electric field strength formula",
+      "type": "Formula",
+      "expression": "E = F / q",
+      "definition": "Electric field strength equals electric force divided by charge; equivalently F = qE."
+    },
+    {
+      "id": "e-v-d",
+      "name": "uniform electric field formula",
+      "type": "Formula",
+      "expression": "E = V / d",
+      "definition": "For a uniform field between parallel plates, field strength equals potential difference divided by plate separation."
+    },
+    {
+      "id": "determine-electric-force-direction",
+      "name": "determine electric-force direction",
+      "type": "Skill",
+      "definition": "Use field direction and the sign of charge to determine the direction of electric force or deflection."
+    },
+    {
+      "id": "analyse-charged-particle-motion-in-electric-field",
+      "name": "analyse charged-particle motion in an electric field",
+      "type": "Skill",
+      "definition": "Resolve a charged particle's motion into components and apply electric force and constant-acceleration reasoning."
+    }
+  ],
+  "relations": [
+    { "source": "electric-field", "target": "topic-ch09", "type": "BELONGS_TO" },
+    { "source": "electric-field-strength", "target": "topic-ch09", "type": "BELONGS_TO" },
+    { "source": "electric-field-lines", "target": "topic-ch09", "type": "BELONGS_TO" },
+    { "source": "uniform-electric-field", "target": "topic-ch09", "type": "BELONGS_TO" },
+    { "source": "electric-force-on-charge", "target": "topic-ch09", "type": "BELONGS_TO" },
+    { "source": "charged-particle-motion-in-electric-field", "target": "topic-ch09", "type": "BELONGS_TO" },
+    { "source": "e-f-q", "target": "topic-ch09", "type": "BELONGS_TO" },
+    { "source": "e-v-d", "target": "topic-ch09", "type": "BELONGS_TO" },
+    { "source": "determine-electric-force-direction", "target": "topic-ch09", "type": "BELONGS_TO" },
+    { "source": "analyse-charged-particle-motion-in-electric-field", "target": "topic-ch09", "type": "BELONGS_TO" },
+
+    { "source": "charge", "target": "electric-field", "type": "PREREQUISITE_OF" },
+    { "source": "electric-field", "target": "electric-field-strength", "type": "PREREQUISITE_OF" },
+    { "source": "electric-field", "target": "electric-field-lines", "type": "PREREQUISITE_OF" },
+    { "source": "electric-field-strength", "target": "uniform-electric-field", "type": "PREREQUISITE_OF" },
+    { "source": "charge", "target": "electric-force-on-charge", "type": "PREREQUISITE_OF" },
+    { "source": "electric-field-strength", "target": "electric-force-on-charge", "type": "PREREQUISITE_OF" },
+    { "source": "electric-field-strength", "target": "e-f-q", "type": "PREREQUISITE_OF" },
+    { "source": "potential-difference", "target": "e-v-d", "type": "PREREQUISITE_OF" },
+    { "source": "uniform-electric-field", "target": "e-v-d", "type": "PREREQUISITE_OF" },
+    { "source": "electric-force-on-charge", "target": "charged-particle-motion-in-electric-field", "type": "PREREQUISITE_OF" },
+    { "source": "projectile-motion", "target": "charged-particle-motion-in-electric-field", "type": "PREREQUISITE_OF" },
+
+    { "source": "electric-force-on-charge", "target": "determine-electric-force-direction", "type": "REQUIRES_SKILL" },
+    { "source": "charged-particle-motion-in-electric-field", "target": "analyse-charged-particle-motion-in-electric-field", "type": "REQUIRES_SKILL" },
+
+    { "source": "electric-field", "target": "bigidea-modeling", "type": "EXEMPLIFIES" },
+    { "source": "electric-field-lines", "target": "bigidea-modeling", "type": "EXEMPLIFIES" },
+    { "source": "uniform-electric-field", "target": "bigidea-modeling", "type": "EXEMPLIFIES" },
+    { "source": "charged-particle-motion-in-electric-field", "target": "bigidea-modeling", "type": "EXEMPLIFIES" },
+    { "source": "e-v-d", "target": "bigidea-modeling", "type": "EXEMPLIFIES" },
+    { "source": "determine-electric-force-direction", "target": "bigidea-modeling", "type": "EXEMPLIFIES" }
+  ]
+}

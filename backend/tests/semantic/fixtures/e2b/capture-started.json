@@ -1,0 +1,1 @@
+{"budget":{"batch_size":10,"max_text_bytes":2048,"requests":5,"texts":28,"utf8_bytes":32768},"dataset_hash":"d2fd0c7546bb19f414aeeec7905ea639925f44ec73567783986be899d93ce67a","profile":{"dimensions":1024,"endpoint_hash":"7fef6a86bd5916aa25086a587f4a6412100950fd3022157bebe5d7a5288c86f4","model":"text-embedding-v3","protocol":"compatible-float-shared-task-v1","provider":"qwen"}}

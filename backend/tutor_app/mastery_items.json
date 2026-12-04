@@ -1,0 +1,74 @@
+[
+  {
+    "questionId": "assess-ef-direction-equilibrium-v1",
+    "contentVersion": "ee847feb26dba849e63947cffd38b618e518d0e5dce3f1fe0e6b1596e1509573",
+    "nodeId": "determine-electric-force-direction",
+    "difficulty": 2,
+    "group": "ef-direction-force-balance-v1",
+    "purpose": "assessment"
+  },
+  {
+    "questionId": "assess-ef-direction-components-v1",
+    "contentVersion": "a4da8de30ffd5c9ccfc5ca455d8cac33f006ca89874d53e4b150ba8fa0f19d1e",
+    "nodeId": "determine-electric-force-direction",
+    "difficulty": 2,
+    "group": "ef-direction-vector-superposition-v1",
+    "purpose": "assessment"
+  },
+  {
+    "questionId": "assess-ef-direction-double-reversal-v1",
+    "contentVersion": "d172c255e4ba15b872edee832e3973c7034d4a6d7a241dca12e83b1c7f55be28",
+    "nodeId": "determine-electric-force-direction",
+    "difficulty": 2,
+    "group": "ef-direction-composed-signs-v1",
+    "purpose": "assessment"
+  },
+  {
+    "questionId": "probe-ef-direction-velocity-v1",
+    "contentVersion": "d4d791d58ce619176d8ccf1c9dfed6478fe6e8efdf0a9be8ef728e1e933e0535",
+    "nodeId": "determine-electric-force-direction",
+    "difficulty": 2,
+    "group": "ef-direction-velocity-acceleration-v1",
+    "purpose": "probe"
+  },
+  {
+    "questionId": "probe-ef-strength-positive-test-v1",
+    "contentVersion": "e61d764047118ebde27eb86978c3ed83383bd54bb288fc6fc5df32c0626935b0",
+    "nodeId": "electric-field-strength",
+    "difficulty": 2,
+    "group": "ef-strength-positive-test-definition-v1",
+    "purpose": "probe"
+  },
+  {
+    "questionId": "probe-ef-strength-direction-velocity-v1",
+    "contentVersion": "888a5e8318e2597920355446db66b80584aa218b20ce49349dd8f8613e24b7d8",
+    "nodeId": "electric-field-strength",
+    "difficulty": 2,
+    "group": "ef-strength-field-versus-probe-velocity-v1",
+    "purpose": "probe"
+  },
+  {
+    "questionId": "probe-ef-line-tangent-v1",
+    "contentVersion": "dcaa1e568efa5392306a3f7963934c74f17ff3639f447384068f02b895786809",
+    "nodeId": "read-electric-field-line-direction",
+    "difficulty": 2,
+    "group": "ef-line-local-tangent-v1",
+    "purpose": "probe"
+  },
+  {
+    "questionId": "assess-ef-line-force-negative-v1",
+    "contentVersion": "77703c19ad2c549486a743617ec863f326bb60bd10a1ee68accf32c2765d8c95",
+    "nodeId": "determine-force-direction-from-field-lines",
+    "difficulty": 2,
+    "group": "ef-line-force-signed-direction-v1",
+    "purpose": "assessment"
+  },
+  {
+    "questionId": "probe-ef-line-force-acceleration-v1",
+    "contentVersion": "1b74cd326b86edf15991724cdb08b8172b0476b5837b3454ab17a413e4fe93de",
+    "nodeId": "determine-force-direction-from-field-lines",
+    "difficulty": 2,
+    "group": "ef-line-force-versus-instantaneous-velocity-v1",
+    "purpose": "probe"
+  }
+]

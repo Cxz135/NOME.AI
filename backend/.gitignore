@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+*.egg-info/
+.pytest_cache/
+# extraction resume cache (regenerable)
+data/.extract_cache.json
+# chroma vector index (regenerable via scripts/vectorize_graph.py)
+data/as_physics_embeddings/
+# Local demo ledgers/catalogs; audited JSON receipts live under test fixtures.
+.runtime/

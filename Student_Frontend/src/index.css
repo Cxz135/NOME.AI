@@ -1,0 +1,201 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  body {
+    @apply bg-warm-paper text-deep-ink font-sans leading-relaxed selection:bg-teal-tint selection:text-deep-teal;
+  }
+
+  h1, h2, h3 {
+    @apply tracking-tight text-deep-ink;
+  }
+
+  /* Consistent accessible keyboard focus ring across all interactive elements */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  summary:focus-visible {
+    @apply outline-none ring-2 ring-deep-teal/70 ring-offset-2 ring-offset-warm-paper;
+  }
+}
+
+@layer components {
+  /* Elevated warm-paper editorial card */
+  .zb-card {
+    @apply bg-pure-surface border border-whisper-line rounded-card p-5 sm:p-6 shadow-paper;
+  }
+
+  .zb-card-hover {
+    @apply transition-all duration-200 cursor-pointer hover:border-teal-border hover:shadow-paper-md;
+  }
+
+  /* Quiet inset surface for nested study regions (hints, citations, hypotheses) */
+  .zb-inset {
+    @apply bg-paper-inset border border-whisper-line rounded-xl p-4;
+  }
+
+  /* Buttons */
+  .zb-btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-comp px-4 h-10 text-sm font-medium transition-all duration-150 select-none cursor-pointer disabled:opacity-45 disabled:pointer-events-none;
+  }
+
+  .zb-btn-sm {
+    @apply h-8 px-3 text-xs rounded-lg;
+  }
+
+  .zb-btn-primary {
+    @apply zb-btn bg-deep-teal text-white shadow-paper hover:bg-deep-teal-hover active:opacity-95;
+  }
+
+  .zb-btn-ghost {
+    @apply zb-btn bg-pure-surface border border-whisper-line text-deep-ink hover:bg-paper-inset hover:border-strong-line active:bg-paper-hover;
+  }
+
+  .zb-btn-soft {
+    @apply zb-btn bg-teal-tint border border-teal-border/70 text-deep-teal hover:bg-teal-tint/90 hover:border-deep-teal/40;
+  }
+
+  .zb-btn-text {
+    @apply zb-btn text-deep-teal hover:bg-teal-tint/80 px-2.5 h-8 text-sm;
+  }
+
+  /* Badge / Pill */
+  .zb-badge {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-xs font-medium whitespace-nowrap;
+  }
+
+  /* Forms */
+  .zb-input {
+    @apply w-full h-10 rounded-comp border border-whisper-line bg-pure-surface px-3.5 text-sm text-deep-ink placeholder:text-muted-stone/75 transition-colors focus:border-deep-teal focus:outline-none focus:ring-2 focus:ring-deep-teal/20;
+  }
+
+  .zb-textarea {
+    @apply w-full rounded-xl border border-whisper-line bg-pure-surface px-3.5 py-3 text-sm leading-7 text-deep-ink placeholder:text-muted-stone/75 transition-colors focus:border-deep-teal focus:outline-none focus:ring-2 focus:ring-deep-teal/20 disabled:opacity-65;
+  }
+
+  /* Editorial headings */
+  .zb-eyebrow {
+    @apply text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-stone;
+  }
+
+  .zb-page-title {
+    @apply font-serif text-2xl sm:text-[32px] font-semibold leading-tight tracking-tight text-deep-ink;
+  }
+
+  .zb-section-title {
+    @apply text-base sm:text-lg font-semibold tracking-tight text-deep-ink;
+  }
+
+  /* Subtle link action without harsh underlines */
+  .zb-link {
+    @apply inline-flex items-center gap-1 text-sm font-medium text-deep-teal transition-colors hover:text-deep-teal-hover underline decoration-deep-teal/30 underline-offset-4 hover:decoration-deep-teal;
+  }
+
+  /* Architectural dot grid for knowledge graph canvas */
+  .zb-dot-canvas {
+    background-color: #FAF9F5;
+    background-image: radial-gradient(#DDD7CA 1px, transparent 1px);
+    background-size: 18px 18px;
+  }
+}
+
+/* Legacy Material Symbols icon font (kept for Notes & LegacyApp compatibility) */
+.mso {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+}
+
+/* Academic formula styling */
+.math {
+  font-family: 'STIX Two Math', 'Newsreader', 'Times New Roman', serif;
+  font-style: italic;
+}
+
+.math-block {
+  @apply math my-3 text-[17px];
+}
+
+/* KaTeX rendering inside RichText */
+.zb-richtext .katex {
+  font-size: 1.03em;
+  font-style: normal;
+}
+
+.zb-richtext .katex-display {
+  margin: 0.75rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
+
+sup, sub {
+  font-size: 0.72em;
+}
+
+/* Clean custom details disclosure */
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Blur effect for locked hints */
+.hint-locked {
+  filter: blur(5px);
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Subtle archival scrollbar */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #DCD6CA;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0F766E;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

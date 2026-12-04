@@ -1,0 +1,76 @@
+{
+  "subject": "AS Physics",
+  "exerciseSets": [
+    {
+      "id": "electric-force-direction-assessment-v1",
+      "title": "电场力方向 · 独立变式",
+      "topic": "Electric force direction",
+      "collectionType": "topic_drill",
+      "questions": [
+        {
+          "id": "assess-ef-direction-equilibrium-v1",
+          "type": "choice",
+          "difficulty": 2,
+          "content": "A negatively charged bead is held stationary. When a uniform electric field is switched on, the support must add a horizontal force due east to keep the bead stationary. All other forces are unchanged. In which direction does the electric field point?",
+          "options": ["East", "West", "North", "South"],
+          "correctIndex": 0,
+          "markScheme": "The added support force cancels the new electric force, so the electric force is west. The bead is negatively charged, so its electric force points opposite the electric field. The electric field points east.",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "source": "ai_generated",
+          "sourceDetail": "NOME v1 practice assessment. Infer field direction from a static force balance."
+        },
+        {
+          "id": "assess-ef-direction-components-v1",
+          "type": "choice",
+          "difficulty": 2,
+          "content": "At point P, two sources produce electric fields of 4 kN/C due east and 3 kN/C due north. A negative test charge is placed at P. Which description gives the direction of the resultant electric force on the test charge?",
+          "options": [
+            "Northeast, closer to east than north",
+            "Southwest, closer to south than west",
+            "Southwest, closer to west than south",
+            "Southeast, closer to east than south"
+          ],
+          "correctIndex": 2,
+          "markScheme": "The vector sum has an east component of 4 kN/C and north component of 3 kN/C. Multiplying by the negative charge reverses both components. The west component has the larger magnitude, so the force points southwest, closer to west.",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "source": "ai_generated",
+          "sourceDetail": "NOME v1 practice assessment. Combine non-collinear fields before using the sign of charge."
+        },
+        {
+          "id": "assess-ef-direction-double-reversal-v1",
+          "type": "choice",
+          "difficulty": 2,
+          "content": "A particle of charge +q, where q is positive, experiences an electric force downward in a uniform field. The field is reversed without changing its magnitude. The particle is replaced at the same point by a particle of charge -2q. What is the new electric force relative to the original force?",
+          "options": [
+            "Upward and twice as large",
+            "Downward and twice as large",
+            "Downward with the same magnitude",
+            "Upward and half as large"
+          ],
+          "correctIndex": 1,
+          "markScheme": "The new electric field is the negative of the original vector and the new charge is -2 times the original. Thus the new force is +2 times the original force, downward and twice as large.",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "source": "ai_generated",
+          "sourceDetail": "NOME v1 practice assessment. Compose two signed transformations and compare force magnitude."
+        },
+        {
+          "id": "probe-ef-direction-velocity-v1",
+          "type": "choice",
+          "difficulty": 2,
+          "content": "A negatively charged droplet is moving south as it enters a region of uniform electric field. Its acceleration immediately on entry is west. Gravity and all other non-electric forces are negligible. At entry, what are the directions of the droplet's velocity and of the electric field, respectively?",
+          "options": [
+            "West and east",
+            "South and west",
+            "East and west",
+            "South and east"
+          ],
+          "correctIndex": 3,
+          "markScheme": "Its velocity at entry is still south. The electric force and acceleration point west; the negative charge means the electric field points in the opposite direction, east.",
+          "knowledgeNodeId": "determine-electric-force-direction",
+          "source": "ai_generated",
+          "sourceDetail": "NOME v1 verification item. Distinguish entry velocity from acceleration, then infer field direction."
+        }
+      ]
+    }
+  ]
+}

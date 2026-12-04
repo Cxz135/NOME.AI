@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-14",
+  "requests": 8,
+  "requestBytes": 106387,
+  "maxRequests": 12,
+  "maxRequestBytes": 131072,
+  "embeddingRequests": 0,
+  "tokens": 33247,
+  "modelNames": [
+    "deepseek-flash"
+  ],
+  "episodeCount": 2,
+  "note": "Synthetic demo student; actual DeepSeek HTTP, PostgreSQL and Neo4j; failed initial turn retained; no headers, credentials or reasoning content."
+}

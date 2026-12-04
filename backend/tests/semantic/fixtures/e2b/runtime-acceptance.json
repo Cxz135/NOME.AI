@@ -1,0 +1,40 @@
+{
+  "release": {
+    "package_id": "electric-fields-demo",
+    "release_version": "1.1.0",
+    "manifest_hash": "525bcbb24787c1dbeaad6ddcb347979778c5eb7499e9d8f51d36b6c3b1da5a03"
+  },
+  "dataset_hash": "d2fd0c7546bb19f414aeeec7905ea639925f44ec73567783986be899d93ce67a",
+  "index_id": "0db8a42e4b1db8d11a71e9ed735922d2015e1de7d672bb104d277c8972114264",
+  "anchor_policy": {
+    "dense_threshold": 0.64,
+    "ambiguity_margin": 0.0,
+    "lexical_margin": 1.0,
+    "version": "chapter-anchor-v1"
+  },
+  "checks": {
+    "concept_top1": false,
+    "personalized_plan": true,
+    "insufficient_course_evidence": true,
+    "stale_anchor_rejected": true
+  },
+  "concept": {
+    "query": "带电粒子射进弯的电场线里怎么判断往哪偏？",
+    "expected_node": "determine-force-direction-from-field-lines",
+    "candidates": [
+      {"node": "determine-electric-force-direction", "score": 0.7010025253221815},
+      {"node": "determine-force-direction-from-field-lines", "score": 0.6982992629681074}
+    ],
+    "course_source": "field-lines-note"
+  },
+  "personalized_plan": {
+    "node": "determine-force-direction-from-field-lines",
+    "graph_backend": "neo4j",
+    "recommended_question": "probe-ef-line-tangent-v1"
+  },
+  "provider": {
+    "embeddings": "Qwen text-embedding-v3",
+    "generation": "scripted tool calls"
+  },
+  "usage": {"requests": 5, "texts": 28, "utf8_bytes": 8697}
+}

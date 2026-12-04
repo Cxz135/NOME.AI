@@ -1,0 +1,7 @@
+{
+  "dataset_hash": "2113fd822c59fe80f926012e89cf0114c7f89d0cfb2e2cde9ee4ea8dc15b004c",
+  "package_hash": "32b7a59264e970bef6380b6dfc1bb08042234e3fd9cdc0a2180e3c6c20534d1e",
+  "query_count": 24,
+  "dev": 8,
+  "holdout": 16
+}

@@ -1,0 +1,47 @@
+{
+  "subject": "AS Physics",
+  "exerciseSets": [
+    {
+      "id": "electric-field-definition-probes-v1",
+      "title": "场强定义 · 诊断核查",
+      "topic": "Electric field strength definition",
+      "collectionType": "topic_drill",
+      "questions": [
+        {
+          "id": "probe-ef-strength-positive-test-v1",
+          "type": "choice",
+          "difficulty": 2,
+          "content": "A small positive test charge of +2.0 microC is placed at point P. It experiences an electric force of 6.0 mN due west. The test charge does not disturb the charges producing the field. What are the magnitude and direction of the electric field at P?",
+          "options": [
+            "3.0 kN/C due east",
+            "3.0 kN/C due west",
+            "12 kN/C due west",
+            "12 kN/C due east"
+          ],
+          "correctIndex": 1,
+          "markScheme": "Electric field strength is electric force per unit positive test charge: E = (6.0 x 10^-3 N) / (2.0 x 10^-6 C) = 3.0 x 10^3 N/C. Its direction is the electric-force direction on the positive test charge, due west. The result is 3.0 kN/C due west.",
+          "knowledgeNodeId": "electric-field-strength",
+          "source": "ai_generated",
+          "sourceDetail": "NOME E1 authored diagnostic probe. Apply the positive-test-charge definition of electric field strength; not an examination-board question or a negative-charge force-direction assessment."
+        },
+        {
+          "id": "probe-ef-strength-direction-velocity-v1",
+          "type": "choice",
+          "difficulty": 2,
+          "content": "In trial 1, a small positive test charge passes point P moving north and experiences an electric force due east. In trial 2, an identical positive test charge passes the same point moving west. The charges producing the electrostatic field remain fixed and are not disturbed by either test charge. What is the direction of the electric field at P in trials 1 and 2, respectively?",
+          "options": [
+            "North and west",
+            "East and west",
+            "West and east",
+            "East and east"
+          ],
+          "correctIndex": 3,
+          "markScheme": "The electric field points in the electric-force direction on a positive test charge, so it points east in trial 1. Changing only the test charge's velocity does not change the electrostatic field at the same point when its source charges are fixed and undisturbed. The field therefore points east in both trials.",
+          "knowledgeNodeId": "electric-field-strength",
+          "source": "ai_generated",
+          "sourceDetail": "NOME E1 authored follow-up diagnostic probe. Distinguish the positive-test-charge field-direction definition from test-charge velocity; a correct response alone does not establish mastery of the complete prerequisite concept."
+        }
+      ]
+    }
+  ]
+}

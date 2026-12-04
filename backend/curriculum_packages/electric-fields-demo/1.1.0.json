@@ -1,0 +1,650 @@
+{
+  "package_id": "electric-fields-demo",
+  "release_version": "1.1.0",
+  "channel": "demo",
+  "ontology_hash": "efe5f09263a9bf11fa914a876d9e0149df2167a661eda50a77f87da2dd90db6b",
+  "scope_note": "Reviewed demo chapter covering field concepts, field-line interpretation and force-direction applications. Scope is limited to these published learning tasks.",
+  "sources": [
+    {
+      "id": "electric-force-note",
+      "revision": "1",
+      "text": "电荷具有正负号。电场用正试探电荷受到的力来约定方向；电场强度是单位正电荷的受力。向量关系 F = qE 表示：正电荷的电力与电场同向，负电荷反向。因此电场向右时，负电荷受到向左的电力。Electric charge has a sign. Electric force follows F = qE; a negative charge experiences force opposite to the field. This predicts force, not an instantaneous reversal of the particle velocity.",
+      "text_hash": "f0a8e1af215866289446a1d9ceb6e9ea87540a960879c841f1836efc43c1ccab",
+      "kind": "authored_fact_note",
+      "author": "NOME assistant-authored demo note",
+      "locator": "Original bilingual fact note; verified against College Physics 2e section 18.4, equations 18.11 and 18.12",
+      "verification_urls": [
+        "https://openstax.org/books/college-physics-2e/pages/18-4-electric-field-concept-of-a-field-revisited"
+      ]
+    },
+    {
+      "id": "field-lines-note",
+      "revision": "1",
+      "text": "电场线是电场的表示方法，不是粒子轨迹。某点的切线方向表示电场方向，线越密集表示场越强。Electric field lines visualize direction and relative strength: the field is tangent to a line, and denser lines represent a stronger field.",
+      "text_hash": "268af5722e2652593a86b35e3edac4dbfc5f695e0e3380633e7a33bf3a831e23",
+      "kind": "authored_fact_note",
+      "author": "NOME assistant-authored demo note",
+      "locator": "Original bilingual fact note; verified against University Physics volume 2 section 5.6, field-line rules",
+      "verification_urls": [
+        "https://openstax.org/books/university-physics-volume-2/pages/5-6-electric-field-lines"
+      ]
+    },
+    {
+      "id": "electric-fields-demo-design",
+      "revision": "1",
+      "text": "本演示单元组织电荷、电场、电场强度、电场线、带电粒子受力、F=qE 及方向判断。概念连接是本项目的教学设计：先认识电场，再定义场强及受力；应用受力概念需要方向判断技能。未为方向判断技能断言先修边，也不推断任何学生薄弱点。",
+      "text_hash": "c0b96e1f55d1e31269faccb8fa7049923f5e349dd68908c46e5daf9934b9c8bc",
+      "kind": "teaching_design",
+      "author": "NOME assistant technical design; not teacher review",
+      "locator": "NOME M10A demo organization v1; not an official CAIE syllabus mapping",
+      "verification_urls": []
+    },
+    {
+      "id": "electric-fields-chapter-design",
+      "revision": "1",
+      "text": "本章把电荷、电场、场强、场线和 F = qE 组织为概念、公式与技能的学习地图。读图任务要求沿给定电场线读取局部切线并看清箭头，再用电荷的正负判断受力。只给出文字或矢量方向的受力题，可以直接使用已给方向。场线阅读只作为图示技能的先修。场强定义中的正试探电荷约定，为独立判断电场力方向提供方向基准。F = qE 的符号应用与方向判断在两次符号反转等练习中作为连续步骤考查。",
+      "text_hash": "136ae79989a7ff9eefd066e4270ee657514d1e7dfc7b313a1eeb4f98864b9967",
+      "kind": "teaching_design",
+      "author": "NOME assistant technical design",
+      "locator": "E2A chapter map and original field-line learning tasks",
+      "verification_urls": []
+    }
+  ],
+  "nodes": [
+    {
+      "id": "charge",
+      "name": "charge",
+      "type": "Concept",
+      "definition": "A property of matter that causes it to experience a force in an electromagnetic field; measured in coulombs.",
+      "source_ids": [
+        "electric-force-note"
+      ],
+      "expression": null
+    },
+    {
+      "id": "electric-field",
+      "name": "electric field",
+      "type": "Concept",
+      "definition": "A region in which an electric charge experiences an electric force.",
+      "source_ids": [
+        "electric-force-note"
+      ],
+      "expression": null
+    },
+    {
+      "id": "electric-field-strength",
+      "name": "electric field strength",
+      "type": "Concept",
+      "definition": "The electric force per unit positive charge at a point in an electric field.",
+      "source_ids": [
+        "electric-force-note"
+      ],
+      "expression": null
+    },
+    {
+      "id": "electric-field-lines",
+      "name": "electric field lines",
+      "type": "Concept",
+      "definition": "Directed lines whose tangent gives the electric-field direction and whose spacing represents relative field strength.",
+      "source_ids": [
+        "field-lines-note"
+      ],
+      "expression": null
+    },
+    {
+      "id": "electric-force-on-charge",
+      "name": "electric force on a charge",
+      "type": "Concept",
+      "definition": "The force exerted by an electric field on a charged particle; its direction reverses for a negative charge.",
+      "source_ids": [
+        "electric-force-note"
+      ],
+      "expression": null
+    },
+    {
+      "id": "e-f-q",
+      "name": "electric field strength formula",
+      "type": "Formula",
+      "definition": "Electric field strength equals electric force divided by charge; equivalently F = qE.",
+      "source_ids": [
+        "electric-force-note"
+      ],
+      "expression": "E = F / q"
+    },
+    {
+      "id": "determine-electric-force-direction",
+      "name": "determine electric-force direction",
+      "type": "Skill",
+      "definition": "Use field direction and the sign of charge to determine the direction of electric force or deflection.",
+      "source_ids": [
+        "electric-force-note",
+        "electric-fields-demo-design"
+      ],
+      "expression": null
+    },
+    {
+      "id": "topic-electric-fields-demo",
+      "name": "Electric fields demo unit",
+      "type": "Topic",
+      "definition": "A bounded demo content unit, not a claim about an official examination syllabus.",
+      "source_ids": [
+        "electric-fields-demo-design"
+      ],
+      "expression": null
+    },
+    {
+      "id": "read-electric-field-line-direction",
+      "name": "Read the direction of an electric field line",
+      "type": "Skill",
+      "definition": "Find the tangent to the field line through a marked point and use the arrow on that line to read the local electric-field direction.",
+      "source_ids": [
+        "field-lines-note",
+        "electric-fields-chapter-design"
+      ],
+      "expression": null
+    },
+    {
+      "id": "determine-force-direction-from-field-lines",
+      "name": "Determine force direction from field lines",
+      "type": "Skill",
+      "definition": "Read the local electric-field direction from a diagram and use the test charge sign to determine its electric force direction.",
+      "source_ids": [
+        "field-lines-note",
+        "electric-force-note",
+        "electric-fields-chapter-design"
+      ],
+      "expression": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-923220cf4ab0f64c4fd8984e8704b03f",
+      "source": "charge",
+      "target": "topic-electric-fields-demo",
+      "type": "BELONGS_TO",
+      "basis": "teaching_design",
+      "source_ids": [
+        "electric-fields-demo-design"
+      ]
+    },
+    {
+      "id": "rel-88df5ac3bfa732f26d0fb6d7e19f14c0",
+      "source": "electric-field",
+      "target": "topic-electric-fields-demo",
+      "type": "BELONGS_TO",
+      "basis": "teaching_design",
+      "source_ids": [
+        "electric-fields-demo-design"
+      ]
+    },
+    {
+      "id": "rel-2099c79fa75d7234c70ff1d9bd732122",
+      "source": "electric-field-strength",
+      "target": "topic-electric-fields-demo",
+      "type": "BELONGS_TO",
+      "basis": "teaching_design",
+      "source_ids": [
+        "electric-fields-demo-design"
+      ]
+    },
+    {
+      "id": "rel-597203b722ed473e6ab6285f46dd802b",
+      "source": "electric-field-lines",
+      "target": "topic-electric-fields-demo",
+      "type": "BELONGS_TO",
+      "basis": "teaching_design",
+      "source_ids": [
+        "electric-fields-demo-design"
+      ]
+    },
+    {
+      "id": "rel-90775c80c7a864173ffd9355bfe2c018",
+      "source": "electric-force-on-charge",
+      "target": "topic-electric-fields-demo",
+      "type": "BELONGS_TO",
+      "basis": "teaching_design",
+      "source_ids": [
+        "electric-fields-demo-design"
+      ]
+    },
+    {
+      "id": "rel-0d45057c9a81ebe3e31f156541f31357",
+      "source": "e-f-q",
+      "target": "topic-electric-fields-demo",
+      "type": "BELONGS_TO",
+      "basis": "teaching_design",
+      "source_ids": [
+        "electric-fields-demo-design"
+      ]
+    },
+    {
+      "id": "rel-e6d8bfab539cca0fc93948daae75386d",
+      "source": "determine-electric-force-direction",
+      "target": "topic-electric-fields-demo",
+      "type": "BELONGS_TO",
+      "basis": "teaching_design",
+      "source_ids": [
+        "electric-fields-demo-design"
+      ]
+    },
+    {
+      "id": "rel-28c2b54705e3ac9aef668236f084b6c9",
+      "source": "electric-field",
+      "target": "electric-field-strength",
+      "type": "PREREQUISITE_OF",
+      "basis": "teaching_design",
+      "source_ids": [
+        "electric-fields-demo-design"
+      ]
+    },
+    {
+      "id": "rel-eebae37be2df61f7c062d261a94af122",
+      "source": "electric-field-strength",
+      "target": "electric-force-on-charge",
+      "type": "PREREQUISITE_OF",
+      "basis": "teaching_design",
+      "source_ids": [
+        "electric-fields-demo-design"
+      ]
+    },
+    {
+      "id": "rel-e219bc6daf1a909012b5061eb4a0f34d",
+      "source": "electric-force-on-charge",
+      "target": "determine-electric-force-direction",
+      "type": "REQUIRES_SKILL",
+      "basis": "teaching_design",
+      "source_ids": [
+        "electric-fields-demo-design"
+      ]
+    },
+    {
+      "id": "rel-4733812ec744b41e1318822d858187ef",
+      "source": "read-electric-field-line-direction",
+      "target": "topic-electric-fields-demo",
+      "type": "BELONGS_TO",
+      "basis": "teaching_design",
+      "source_ids": [
+        "electric-fields-chapter-design"
+      ]
+    },
+    {
+      "id": "rel-f741a2a694d9a9ea010b2126d99c0faa",
+      "source": "determine-force-direction-from-field-lines",
+      "target": "topic-electric-fields-demo",
+      "type": "BELONGS_TO",
+      "basis": "teaching_design",
+      "source_ids": [
+        "electric-fields-chapter-design"
+      ]
+    },
+    {
+      "id": "rel-dd4f41c4d82780d03b63868632827ab8",
+      "source": "electric-field-strength",
+      "target": "determine-electric-force-direction",
+      "type": "PREREQUISITE_OF",
+      "basis": "teaching_design",
+      "source_ids": [
+        "electric-fields-chapter-design"
+      ]
+    },
+    {
+      "id": "rel-97337b8a8ba5ea001567292121478b75",
+      "source": "electric-field",
+      "target": "electric-field-lines",
+      "type": "PREREQUISITE_OF",
+      "basis": "teaching_design",
+      "source_ids": [
+        "electric-fields-chapter-design"
+      ]
+    },
+    {
+      "id": "rel-77884b05540a8927dbb81bacc06d9dee",
+      "source": "electric-field-lines",
+      "target": "read-electric-field-line-direction",
+      "type": "PREREQUISITE_OF",
+      "basis": "teaching_design",
+      "source_ids": [
+        "electric-fields-chapter-design"
+      ]
+    },
+    {
+      "id": "rel-4479540bb1391ee4fd89facd7aa7e1b5",
+      "source": "read-electric-field-line-direction",
+      "target": "determine-force-direction-from-field-lines",
+      "type": "PREREQUISITE_OF",
+      "basis": "teaching_design",
+      "source_ids": [
+        "electric-fields-chapter-design"
+      ]
+    },
+    {
+      "id": "rel-54f3773b040ebaa96caf4e971332c73a",
+      "source": "determine-electric-force-direction",
+      "target": "determine-force-direction-from-field-lines",
+      "type": "PREREQUISITE_OF",
+      "basis": "teaching_design",
+      "source_ids": [
+        "electric-fields-chapter-design"
+      ]
+    },
+    {
+      "id": "rel-f30ec9f3b232340e9bd95622d31482a6",
+      "source": "charge",
+      "target": "electric-force-on-charge",
+      "type": "PREREQUISITE_OF",
+      "basis": "teaching_design",
+      "source_ids": [
+        "electric-fields-chapter-design"
+      ]
+    },
+    {
+      "id": "rel-bbe83ad6dd314a5120e7c1b284e70a4a",
+      "source": "e-f-q",
+      "target": "determine-electric-force-direction",
+      "type": "TESTED_TOGETHER",
+      "basis": "teaching_design",
+      "source_ids": [
+        "electric-fields-chapter-design"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "kind": "source",
+      "item_id": "electric-force-note",
+      "item_hash": "1f4527e2ff10fce3fb814c7362343ee3e212f61e14f58453c107c88f42028066",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Checked physical meaning and local mapping against cited sections; demo technical review, not teacher certification."
+    },
+    {
+      "kind": "source",
+      "item_id": "field-lines-note",
+      "item_hash": "82aada936816d80cc0176d2a214430c5339d619aef900f599a45730249030639",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Checked physical meaning and local mapping against cited sections; demo technical review, not teacher certification."
+    },
+    {
+      "kind": "source",
+      "item_id": "electric-fields-demo-design",
+      "item_hash": "709bdc161a349f201598fb0832be5a2735e583ef892e6bd0545eb38991ddb3e9",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Explicit project teaching design, only admitted to demo; no claim of empirical prerequisite validation."
+    },
+    {
+      "kind": "node",
+      "item_id": "charge",
+      "item_hash": "65d67a541fd926d9b8625979bc6ab8733ac5581a55f8d829ca16f50c2ed00fc9",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Checked physical meaning and local mapping against cited sections; demo technical review, not teacher certification."
+    },
+    {
+      "kind": "node",
+      "item_id": "electric-field",
+      "item_hash": "0aa86bbb0bf48f5a8836189ef3e6b7631acdaa425d0ade5820295fbbbf71e464",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Checked physical meaning and local mapping against cited sections; demo technical review, not teacher certification."
+    },
+    {
+      "kind": "node",
+      "item_id": "electric-field-strength",
+      "item_hash": "bd578e1ed7f0a139402182012a846110605bebfdf3aa0b1e7b5e225b2139525a",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Checked physical meaning and local mapping against cited sections; demo technical review, not teacher certification."
+    },
+    {
+      "kind": "node",
+      "item_id": "electric-field-lines",
+      "item_hash": "2e6c729a504e10f8ac79cceafa051c6387250ecbda0507b66d5c1bae4ba5f489",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Checked physical meaning and local mapping against cited sections; demo technical review, not teacher certification."
+    },
+    {
+      "kind": "node",
+      "item_id": "electric-force-on-charge",
+      "item_hash": "07e7625b56a54fe1bcff31d7c100f98453af0e42354c3ec6cf396f2e2bc20083",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Checked physical meaning and local mapping against cited sections; demo technical review, not teacher certification."
+    },
+    {
+      "kind": "node",
+      "item_id": "e-f-q",
+      "item_hash": "a0447de9fda1d209f32e481dfc97ac6e6420d4e3f3f63523f6f6148e9662eb4e",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Checked physical meaning and local mapping against cited sections; demo technical review, not teacher certification."
+    },
+    {
+      "kind": "node",
+      "item_id": "determine-electric-force-direction",
+      "item_hash": "7c36d7495a28d707ad87b54ecd9c4103a272f66bd0c872538007e8cde1fdccb2",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Checked physical meaning and local mapping against cited sections; demo technical review, not teacher certification."
+    },
+    {
+      "kind": "node",
+      "item_id": "topic-electric-fields-demo",
+      "item_hash": "9b524fb40d49012f2c30249405e08378c86b897d032cf5efd20b159428c58b03",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Checked physical meaning and local mapping against cited sections; demo technical review, not teacher certification."
+    },
+    {
+      "kind": "relation",
+      "item_id": "rel-923220cf4ab0f64c4fd8984e8704b03f",
+      "item_hash": "5bc0f4e8673029cc7c855d532539443af9e8616210d9cee284f5ef17bc60633a",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Explicit project teaching design, only admitted to demo; no claim of empirical prerequisite validation."
+    },
+    {
+      "kind": "relation",
+      "item_id": "rel-88df5ac3bfa732f26d0fb6d7e19f14c0",
+      "item_hash": "51a1cda47b69504475b87f9216fb85ecfd244d354eddfd12403f0fd55ee5b56c",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Explicit project teaching design, only admitted to demo; no claim of empirical prerequisite validation."
+    },
+    {
+      "kind": "relation",
+      "item_id": "rel-2099c79fa75d7234c70ff1d9bd732122",
+      "item_hash": "33287987dfde428ba2f2b1f74ce3e82a250eff8da45a6e82eadbca5c982f2aee",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Explicit project teaching design, only admitted to demo; no claim of empirical prerequisite validation."
+    },
+    {
+      "kind": "relation",
+      "item_id": "rel-597203b722ed473e6ab6285f46dd802b",
+      "item_hash": "e88cc9fecb87bacc84796ae3c4716d43653d90a54e7f820eccf1494f6ec58418",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Explicit project teaching design, only admitted to demo; no claim of empirical prerequisite validation."
+    },
+    {
+      "kind": "relation",
+      "item_id": "rel-90775c80c7a864173ffd9355bfe2c018",
+      "item_hash": "72ca08249716d97d7791f4cdc5f351e3dfaf8f3007a261612c044fba5fb90680",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Explicit project teaching design, only admitted to demo; no claim of empirical prerequisite validation."
+    },
+    {
+      "kind": "relation",
+      "item_id": "rel-0d45057c9a81ebe3e31f156541f31357",
+      "item_hash": "536caceff206f48f2297e0d8a254bc6e7cfca60496c34bec1a9e376203711d6b",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Explicit project teaching design, only admitted to demo; no claim of empirical prerequisite validation."
+    },
+    {
+      "kind": "relation",
+      "item_id": "rel-e6d8bfab539cca0fc93948daae75386d",
+      "item_hash": "5641cbfb8345e8e2a5a433e7650031dc838cd58b885420e15a378374e6b6f698",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Explicit project teaching design, only admitted to demo; no claim of empirical prerequisite validation."
+    },
+    {
+      "kind": "relation",
+      "item_id": "rel-28c2b54705e3ac9aef668236f084b6c9",
+      "item_hash": "e55585640564b3c3bc80b40530cc37c8c4a1f2c9d541eb82e8c00497dc12a4a1",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Explicit project teaching design, only admitted to demo; no claim of empirical prerequisite validation."
+    },
+    {
+      "kind": "relation",
+      "item_id": "rel-eebae37be2df61f7c062d261a94af122",
+      "item_hash": "fca7b6f730dfe228748c159c8de998f41fd41391118de90b571a2adb3470f3f0",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Explicit project teaching design, only admitted to demo; no claim of empirical prerequisite validation."
+    },
+    {
+      "kind": "relation",
+      "item_id": "rel-e219bc6daf1a909012b5061eb4a0f34d",
+      "item_hash": "f8a31c58d3f5607e3d25ea591f26579c7137bd48c98ddf66e72aad9d48f6e25c",
+      "decision": "approved",
+      "reviewer": "Codex assistant, 2026-11-13",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Explicit project teaching design, only admitted to demo; no claim of empirical prerequisite validation."
+    },
+    {
+      "kind": "source",
+      "item_id": "electric-fields-chapter-design",
+      "item_hash": "df9f785905327c9ae4f1ddbbf9a127df6291c971990d6f42f852468f0b653dfc",
+      "decision": "approved",
+      "reviewer": "NOME E2A content and technical review",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Original teaching design, cross-checked against the released OpenStax-referenced field and force notes and the three authored E2A questions."
+    },
+    {
+      "kind": "node",
+      "item_id": "read-electric-field-line-direction",
+      "item_hash": "a85abff4ea4b07b4590980124195f6372c4fe2e5edd3ceb29714c528b5b9b023",
+      "decision": "approved",
+      "reviewer": "NOME E2A content and technical review",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "The original figure questions isolate this diagram skill or combine it with the existing sign rule."
+    },
+    {
+      "kind": "node",
+      "item_id": "determine-force-direction-from-field-lines",
+      "item_hash": "6cb10962691c0ed5f8f5782cd94991e0186bbf9b14a3a77ceca76b1cdca2427b",
+      "decision": "approved",
+      "reviewer": "NOME E2A content and technical review",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "The original figure questions isolate this diagram skill or combine it with the existing sign rule."
+    },
+    {
+      "kind": "relation",
+      "item_id": "rel-4733812ec744b41e1318822d858187ef",
+      "item_hash": "4c3e456c18475a7beb9c5318e4ba7db06cf21a29048eeb79ec0ad51d567a00d1",
+      "decision": "approved",
+      "reviewer": "NOME E2A content and technical review",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Diagram-reading skill belongs in the reviewed electric-fields chapter."
+    },
+    {
+      "kind": "relation",
+      "item_id": "rel-f741a2a694d9a9ea010b2126d99c0faa",
+      "item_hash": "feb4caa3f7a016c2f69d058949c6264c342d36d8ead53f67bb9d75767f25a2a1",
+      "decision": "approved",
+      "reviewer": "NOME E2A content and technical review",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "The composite diagram-and-force skill belongs in the electric-fields chapter."
+    },
+    {
+      "kind": "relation",
+      "item_id": "rel-dd4f41c4d82780d03b63868632827ab8",
+      "item_hash": "978b5b89e6bcc3356d55676f3b87f12086f7803a1f3cc7df1d9d0e5a37b9968c",
+      "decision": "approved",
+      "reviewer": "NOME E2A content and technical review",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Approved E1 diagnosis uses the positive-test-charge direction convention as the reference for the sign reversal."
+    },
+    {
+      "kind": "relation",
+      "item_id": "rel-97337b8a8ba5ea001567292121478b75",
+      "item_hash": "d68eef409a7abafaa7054dfdd4c6bea103a2a98ded25eadda64fb8533c02cf25",
+      "decision": "approved",
+      "reviewer": "NOME E2A content and technical review",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "The diagram represents an electric field, including local direction and relative strength."
+    },
+    {
+      "kind": "relation",
+      "item_id": "rel-77884b05540a8927dbb81bacc06d9dee",
+      "item_hash": "56283809d5794998670944e7a3557f1864ed13a02656f26ab5e3a17e81b46998",
+      "decision": "approved",
+      "reviewer": "NOME E2A content and technical review",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Reading a local tangent and arrow requires understanding the diagram convention."
+    },
+    {
+      "kind": "relation",
+      "item_id": "rel-4479540bb1391ee4fd89facd7aa7e1b5",
+      "item_hash": "d2b33a8454e404cd5c17328fb896a339ba4e9e16eb1cbe5ee02008b611a30221",
+      "decision": "approved",
+      "reviewer": "NOME E2A content and technical review",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "The original diagram items require finding the local field direction before the sign rule can be applied."
+    },
+    {
+      "kind": "relation",
+      "item_id": "rel-54f3773b040ebaa96caf4e971332c73a",
+      "item_hash": "6cae4daf900a4db45032d454e5edb34a86503853b67c6f4fd3763de74c5e19e4",
+      "decision": "approved",
+      "reviewer": "NOME E2A content and technical review",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "The original diagram items require applying the same force-direction sign rule after reading the field."
+    },
+    {
+      "kind": "relation",
+      "item_id": "rel-f30ec9f3b232340e9bd95622d31482a6",
+      "item_hash": "391825c6ab48ee48704d600bff525d3307fc4c65589d7bafdbdfc91d43ba804d",
+      "decision": "approved",
+      "reviewer": "NOME E2A content and technical review",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "The source note explains that the direction of the electric force depends on the sign of the charge."
+    },
+    {
+      "kind": "relation",
+      "item_id": "rel-bbe83ad6dd314a5120e7c1b284e70a4a",
+      "item_hash": "9157a993042d4dd880ffc142ceeed62e7ccb96ba20a6e942c5159f3f86536b22",
+      "decision": "approved",
+      "reviewer": "NOME E2A content and technical review",
+      "reviewer_kind": "assistant_technical_review",
+      "rationale": "Reviewed exercises, including assess-ef-direction-double-reversal-v1, apply the vector formula and the force-direction sign rule in consecutive steps. This is a browsing relation."
+    }
+  ]
+}

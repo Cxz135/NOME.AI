@@ -1,0 +1,28 @@
+{
+  "id": "3bc2c85a-7e99-42f9-be35-061ab5d01edc",
+  "object": "chat.completion",
+  "created": 1794460821,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**The force is directed to the left.**\n\nReasoning from the skill (field direction + sign of charge):\n\n- The electric force on a charge is **F** = q**E**.\n- Here **E** points to the right, and q is **negative**.\n- Multiplying a vector by a negative scalar reverses its direction, so the force points **opposite** the field — to the left.\n\nQuick rule of thumb: positive charges are pushed *along* the field lines; negative charges are pushed *against* them."
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 448,
+    "completion_tokens": 108,
+    "total_tokens": 556,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 192
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

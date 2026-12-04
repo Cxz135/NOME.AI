@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "exam-archive-manifest.v1",
+  "banks": [
+    { "file": "question-bank-9702-11-2010-mj.v2.json", "sha256": "0f0bea6bd751256cf1e03b10fe919180282d3e2b2b9650e183b01374562102e2", "figureMapSha256": "fc8fbb96307766f0cfe4931bf462b15366bac2bd4e55d4d8a2d5af17f46f6a1a" },
+    { "file": "question-bank-9702-12-2010-mj.v2.json", "sha256": "2c0545ee4ad4ab63615477e92698d2b60928f3f7f99b44b364717931a33b4fd4", "figureMapSha256": "407fe23984f91415e882d476aa83d434dc425f7e5a0f6b4662aa10c3008fc198" },
+    { "file": "question-bank-9702-13-2010-mj.v2.json", "sha256": "383043bd93ec09aed5dcf9f3276c6c63aaad9e717503c7a6a8268b03b367bc03", "figureMapSha256": "aa5515476b0d0499bc950885fdebd2c60cd7b55b4ab136ccc1da7429dfe87655" },
+    { "file": "question-bank-9702-11-2011-mj.v2.json", "sha256": "b3d2ac358603f362c1b3629469cf8ba3f709fda32a3987bf4a714ab5a4348eb9", "figureMapSha256": "923a8d89b64f5a951f418c1894e49161c876e77681df393247ef5a535af58c01" },
+    { "file": "question-bank-9702-13-2011-mj.v2.json", "sha256": "3fb5556d3e6389b5a33c70ffd0782184739ff58c6fe06b9db8c1081caf025095", "figureMapSha256": "546f8b688a23c3dedabd33ed1d38ec5553b8c1046c37e604e2b599af3b62d8a2" },
+    { "file": "question-bank-9702-11-2012-mj.v2.json", "sha256": "cfe2f49e2a47af291f8c61a3988dcf04871d3d72b9071e8fb965e4d795506a8d", "figureMapSha256": "9aea098adf26b355ae74a231cb76272c4ef3fa461fe026fdb419745950e86110" }
+  ],
+  "references": [
+    {
+      "provider": "Cambridge International",
+      "syllabusCode": "9702",
+      "paperCode": "9702/11",
+      "year": 2024,
+      "session": "May/June",
+      "documents": [
+        {
+          "kind": "question_paper",
+          "url": "https://www.cambridgeinternational.org/Images/567870-june-2024-question-paper-11.pdf",
+          "sha256": "7887f00a08230707e441629a9fde4c0b66837abfde59bcb612a719ee47ad83e3",
+          "pages": 16,
+          "bytes": 383194
+        },
+        {
+          "kind": "mark_scheme",
+          "url": "https://www.cambridgeinternational.org/Images/567865-june-2024-mark-scheme-paper-11.pdf",
+          "sha256": "c3286c39a87917085f1a25092645afeb34cf1316d706ff8696d8814c61587903",
+          "pages": 3,
+          "bytes": 96260
+        }
+      ]
+    }
+  ]
+}

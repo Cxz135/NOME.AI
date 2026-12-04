@@ -1,0 +1,63 @@
+{
+  "question_id": "drill-ef-direction-02",
+  "configured_model": "deepseek-chat",
+  "results": [
+    {
+      "entry": "smoke_text",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 58,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 27,
+        "prompt_tokens": 27,
+        "total_tokens": 85
+      },
+      "latency_ms": 1418.8,
+      "schema_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "entry": "smoke_json",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 5,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 107,
+        "prompt_tokens": 107,
+        "total_tokens": 112
+      },
+      "latency_ms": 867.8,
+      "schema_hash": "b4ad7ded4da7110a061c2c75391a0471c125f7db089e181ee5d084928f323b0a"
+    },
+    {
+      "entry": "smoke_tools",
+      "model": "deepseek-flash",
+      "finish_reason": "tool_calls",
+      "usage": {
+        "completion_tokens": 51,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 337,
+        "prompt_tokens": 337,
+        "total_tokens": 388
+      },
+      "latency_ms": 667.3,
+      "schema_hash": "778b152509c338e18dd327a58babce0084dcac9f635b50705db928bfa2f5304e"
+    },
+    {
+      "entry": "smoke_tools",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 108,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 192,
+        "prompt_tokens": 448,
+        "total_tokens": 556
+      },
+      "latency_ms": 1032.4,
+      "schema_hash": "778b152509c338e18dd327a58babce0084dcac9f635b50705db928bfa2f5304e"
+    }
+  ],
+  "status": "passed"
+}

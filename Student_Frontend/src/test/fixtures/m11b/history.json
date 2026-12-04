@@ -1,0 +1,56 @@
+{
+  "source": "legacy",
+  "readOnly": true,
+  "sessions": [
+    {
+      "id": "session-calculus-foundations",
+      "submittedAt": "2026-08-10T11:00:00.000Z"
+    }
+  ],
+  "errors": [
+    {
+      "id": "error-calculus-method",
+      "questionId": "question-calculus-foundations",
+      "status": "pending_review"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-calculus-pending",
+      "payload": {
+        "id": "task-calculus-pending",
+        "type": "teacher_assigned",
+        "dueAt": "2026-08-20T12:00:00.000Z",
+        "title": "Calculus extrema practice",
+        "status": "pending",
+        "subject": "A-Level Math",
+        "priority": "P1",
+        "topicIds": [
+          "calculus-extrema"
+        ],
+        "isOverdue": false,
+        "assignedBy": "Ms. Wang",
+        "exerciseSetId": "set-alevel-calculus",
+        "estimatedMinutes": 35
+      }
+    },
+    {
+      "id": "task-calculus-completed",
+      "payload": {
+        "id": "task-calculus-completed",
+        "type": "teacher_assigned",
+        "dueAt": "2026-08-09T12:00:00.000Z",
+        "title": "Derivative foundations review",
+        "status": "completed",
+        "subject": "A-Level Math",
+        "priority": "P2",
+        "isOverdue": false,
+        "assignedBy": "Ms. Wang",
+        "completedAt": "2026-08-10T11:00:00.000Z",
+        "lastAccuracy": 80,
+        "exerciseSetId": "set-calculus-foundations",
+        "estimatedMinutes": 25
+      }
+    }
+  ]
+}

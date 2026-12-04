@@ -1,0 +1,15 @@
+{
+  "skill_id": "progressive-hint",
+  "version": "2.0.0",
+  "description": "Teach a host-assigned hint layer using the learner reasoning and curriculum evidence. Load layers for the detailed teaching method.",
+  "resources": {
+    "body": {
+      "path": "progressive_hint/SKILL.md",
+      "sha256": "7d7052821f5317908c22aceccc04812663facaad3337375d40b36500b324aa35"
+    },
+    "layers": {
+      "path": "progressive_hint/references/layers.md",
+      "sha256": "9bd621e45f94e3325a3cdb3eea4944de7576975e60d3d715f0ec6456e2eb5aab"
+    }
+  }
+}

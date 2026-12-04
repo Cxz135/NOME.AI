@@ -1,0 +1,154 @@
+{
+  "version": "chapter-anchor-eval-v1",
+  "release": {
+    "package_id": "electric-fields-demo",
+    "release_version": "1.1.0",
+    "manifest_hash": "525bcbb24787c1dbeaad6ddcb347979778c5eb7499e9d8f51d36b6c3b1da5a03"
+  },
+  "queries": [
+    {
+      "id": "t01",
+      "split": "tune",
+      "group": "field-strength-positive-test-definition",
+      "text": "A positive test charge of 2 microcoulombs feels a 6 mN force at one point. What defines the electric field strength there?",
+      "allowed_anchors": ["electric-field-strength", "e-f-q"],
+      "intent": "concept",
+      "source": "Paraphrase of probe-ef-strength-positive-test-v1"
+    },
+    {
+      "id": "t02",
+      "split": "tune",
+      "group": "diagram-positive-force-acceleration",
+      "text": "图中正试探电荷经过 P 时正向上飞，只靠场线判断它的加速度朝哪边，应该复习哪个概念？",
+      "allowed_anchors": ["determine-force-direction-from-field-lines"],
+      "intent": "diagnosis",
+      "source": "Paraphrase of probe-ef-line-force-acceleration-v1"
+    },
+    {
+      "id": "t03",
+      "split": "tune",
+      "group": "no-designated-topic",
+      "text": "这该怎么理解？",
+      "allowed_anchors": [],
+      "intent": "clarify",
+      "source": "Authored ambiguity; no attachment or current question"
+    },
+    {
+      "id": "t04",
+      "split": "tune",
+      "group": "beam-known-field-deflection",
+      "text": "An electron beam enters a uniform field pointing into the page. How do I decide which way the electrons initially deflect?",
+      "allowed_anchors": ["determine-electric-force-direction", "electric-force-on-charge"],
+      "intent": "concept",
+      "source": "Paraphrase of q-9702-12-2010-mj-27; field direction explicitly given"
+    },
+    {
+      "id": "t05",
+      "split": "tune",
+      "group": "unsupported-electrostatic-potential-energy",
+      "text": "如何用起点和终点的电势算电场移动质子做的功？",
+      "allowed_anchors": [],
+      "intent": "insufficient_evidence",
+      "source": "Authored near-neighbor negative; 1.1.0 has no potential-difference or work rule"
+    },
+    {
+      "id": "t06",
+      "split": "tune",
+      "group": "meaning-of-electric-field",
+      "text": "请用一句话定义电场，带电物体可以隔空受力是怎么回事？",
+      "allowed_anchors": ["electric-field"],
+      "intent": "concept",
+      "source": "Paraphrase of drill-ef-core-01"
+    },
+    {
+      "id": "h01",
+      "split": "holdout",
+      "group": "diagram-negative-force",
+      "text": "只给一张电场线图，负电荷在 P 点。怎样从图上的箭头判断受力方向，我该先练哪个知识点？",
+      "allowed_anchors": ["determine-force-direction-from-field-lines"],
+      "intent": "diagnosis",
+      "source": "Paraphrase of assess-ef-line-force-negative-v1"
+    },
+    {
+      "id": "h02",
+      "split": "holdout",
+      "group": "known-field-negative",
+      "text": "题目已经告诉我电场向右，负电荷受力方向这一类题我下次该怎么练？",
+      "allowed_anchors": ["determine-electric-force-direction"],
+      "intent": "diagnosis",
+      "source": "Paraphrase of drill-ef-direction-02"
+    },
+    {
+      "id": "h03",
+      "split": "holdout",
+      "group": "read-local-field-tangent",
+      "text": "P 是弯曲场线的最低点，只问电场朝哪个方向，怎么用切线和线上的箭头读？",
+      "allowed_anchors": ["read-electric-field-line-direction"],
+      "intent": "concept",
+      "source": "Paraphrase of probe-ef-line-tangent-v1; no force on a negative charge is asked"
+    },
+    {
+      "id": "h04",
+      "split": "holdout",
+      "group": "diagram-negative-force",
+      "text": "The diagram shows curved electric field lines and a negative charge at P. How do I infer which way the electric force points from the diagram?",
+      "allowed_anchors": ["determine-force-direction-from-field-lines"],
+      "intent": "concept",
+      "source": "English paraphrase of assess-ef-line-force-negative-v1, same group as h01"
+    },
+    {
+      "id": "h05",
+      "split": "holdout",
+      "group": "field-line-spacing",
+      "text": "电场线有的地方画得很密，有的很疏，密集代表哪个物理量更大？",
+      "allowed_anchors": ["electric-field-lines"],
+      "intent": "concept",
+      "source": "field-lines-note; relative field strength and line density"
+    },
+    {
+      "id": "h06",
+      "split": "holdout",
+      "group": "force-field-charge-formula",
+      "text": "In the formula F = qE, what does q stand for and how do I obtain E from the other quantities?",
+      "allowed_anchors": ["e-f-q"],
+      "intent": "concept",
+      "source": "Approved e-f-q formula and electric-force-note"
+    },
+    {
+      "id": "h07",
+      "split": "holdout",
+      "group": "unsupported-uniform-parallel-plate-formula",
+      "text": "只知道两块平行板的电压和板间距，板间电场强度的公式是什么？",
+      "allowed_anchors": [],
+      "intent": "insufficient_evidence",
+      "source": "Related exam h14 from 1.0.0; E = V/d remains outside 1.1.0"
+    },
+    {
+      "id": "h08",
+      "split": "holdout",
+      "group": "unsupported-complete-trajectory",
+      "text": "给定初速度和弯曲电场线图，能算出带电粒子的完整飞行轨迹和落点吗？",
+      "allowed_anchors": [],
+      "intent": "insufficient_evidence",
+      "source": "Related exam h15 from 1.0.0; simulated trajectory is outside 1.1.0"
+    },
+    {
+      "id": "h09",
+      "split": "holdout",
+      "group": "ambiguous-which-vector",
+      "text": "刚才那个方向我还是不懂，下次应该练哪一个？",
+      "allowed_anchors": [],
+      "intent": "clarify",
+      "source": "Authored ambiguity; no question, attachment or identified vector"
+    },
+    {
+      "id": "h10",
+      "split": "holdout",
+      "group": "force-opposes-velocity-no-instant-reversal",
+      "text": "If a negative charge already has velocity, does a force in the opposite direction immediately reverse the direction in which it is moving?",
+      "allowed_anchors": ["electric-force-on-charge", "determine-electric-force-direction"],
+      "intent": "concept",
+      "source": "electric-force-note states that the rule predicts force and not instantaneous velocity reversal"
+    }
+  ]
+}

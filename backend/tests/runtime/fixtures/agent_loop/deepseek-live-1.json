@@ -1,0 +1,39 @@
+{
+  "id": "79993a1b-e1d4-4c86-94fe-1c41e53dd468",
+  "object": "chat.completion",
+  "created": 1794487387,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "index": 0,
+            "id": "call_00_ioJQUSlYGKLAAwY90P7b5727",
+            "type": "function",
+            "function": {
+              "name": "read_knowledge",
+              "arguments": "{\"node_id\": \"determine-electric-force-direction\"}"
+            }
+          }
+        ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 351,
+    "completion_tokens": 44,
+    "total_tokens": 395,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 351
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

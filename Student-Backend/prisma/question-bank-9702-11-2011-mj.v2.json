@@ -1,0 +1,2354 @@
+{
+  "schemaVersion": "question-bank.v2",
+  "subject": "AS Physics",
+  "ontology": {
+    "id": "as-physics",
+    "version": "unversioned-workspace-snapshot-2026-08-28"
+  },
+  "annotationRun": {
+    "modelId": "openai-codex-assisted-curation",
+    "promptVersion": "kg-question-tagging.v1",
+    "createdAt": "2026-08-28T00:00:00Z"
+  },
+  "exerciseSets": [
+    {
+      "id": "bank-9702-11-2011-mj",
+      "title": "Cambridge AS Physics 9702/11 May/June 2011",
+      "topic": "AS Physics Paper 1",
+      "questions": [
+        {
+          "id": "q-9702-11-2011-mj-01",
+          "type": "choice",
+          "topic": "Physical Quantities and Units",
+          "difficulty": 1,
+          "cognitiveLevel": "remember",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "Decimal sub-multiples and multiples of units are indicated using prefixes. Which row gives the factors represented by pico (p) and giga (G)?",
+          "options": [
+            "pico = 10⁻⁹; giga = 10⁹",
+            "pico = 10⁻⁹; giga = 10¹²",
+            "pico = 10⁻¹²; giga = 10⁹",
+            "pico = 10⁻¹²; giga = 10¹²"
+          ],
+          "correctIndex": 2,
+          "correctDisplay": "pico = 10⁻¹²; giga = 10⁹",
+          "markScheme": "Official mark scheme: 1 mark for option C.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "1"
+          },
+          "knowledgeNodeId": "prefixes",
+          "knowledgeComponents": [
+            {
+              "nodeId": "prefixes",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item tests recall of SI prefixes."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q1",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "1",
+            "sourcePage": 4,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "The prefix pico represents 10⁻¹² and giga represents 10⁹.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-20959548e8581e13"
+        },
+        {
+          "id": "q-9702-11-2011-mj-02",
+          "type": "choice",
+          "topic": "Physical Quantities and Units",
+          "difficulty": 1,
+          "cognitiveLevel": "understand",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "Which definition is correct and uses only quantities rather than units?",
+          "options": [
+            "Density is mass per cubic metre.",
+            "Potential difference is energy per unit current.",
+            "Pressure is force per unit area.",
+            "Speed is distance travelled per second."
+          ],
+          "correctIndex": 2,
+          "correctDisplay": "Pressure is force per unit area.",
+          "markScheme": "Official mark scheme: 1 mark for option C.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "2"
+          },
+          "knowledgeNodeId": "physical-quantity",
+          "knowledgeComponents": [
+            {
+              "nodeId": "physical-quantity",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item distinguishes physical quantities from the units used to measure them."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q2",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "2",
+            "sourcePage": 4,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "Pressure is defined as force divided by area. The other statements either use units in place of quantities or give an incorrect relationship.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-3d693a3e1b87db65"
+        },
+        {
+          "id": "q-9702-11-2011-mj-03",
+          "type": "choice",
+          "topic": "Physical Quantities and Units",
+          "difficulty": 1,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A force of 5.0 N pushes a ball due north and another force of 3.0 N pushes it due east. What is the magnitude of the net force?",
+          "options": [
+            "2.8 N",
+            "4.0 N",
+            "5.8 N",
+            "8.0 N"
+          ],
+          "correctIndex": 2,
+          "correctDisplay": "5.8 N",
+          "markScheme": "Official mark scheme: 1 mark for option C.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "3"
+          },
+          "knowledgeNodeId": "resultant-force",
+          "knowledgeComponents": [
+            {
+              "nodeId": "resultant-force",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item requires addition of perpendicular force vectors."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q3",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "3",
+            "sourcePage": 4,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "The forces are perpendicular, so the magnitude is √(5.0² + 3.0²) = 5.8 N.",
+          "image": "/question-assets/9702-11-2011-mj/q03.png",
+          "imageDescription": "Two perpendicular forces, 5.0 N north and 3.0 N east, act on a ball.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-fe3b1652deb13776"
+        },
+        {
+          "id": "q-9702-11-2011-mj-04",
+          "type": "choice",
+          "topic": "Waves",
+          "difficulty": 2,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A CRO trace has 1.0 cm grid spacing, a voltage scale of 4 V cm⁻¹ and a time scale of 5 ms cm⁻¹. What are the amplitude and period?",
+          "options": [
+            "1.5 V; 4 ms",
+            "5.0 V; 10 ms",
+            "6.0 V; 20 ms",
+            "12.0 V; 20 ms"
+          ],
+          "correctIndex": 2,
+          "correctDisplay": "6.0 V; 20 ms",
+          "markScheme": "Official mark scheme: 1 mark for option C.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "4"
+          },
+          "knowledgeNodeId": "use-cro-to-measure-frequency-and-amplitude",
+          "knowledgeComponents": [
+            {
+              "nodeId": "use-cro-to-measure-frequency-and-amplitude",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item requires reading amplitude and period from a CRO grid."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q4",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "4",
+            "sourcePage": 5,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "The amplitude is 1.5 divisions × 4 V cm⁻¹ = 6.0 V. One cycle spans 4 divisions, so the period is 4 × 5 ms = 20 ms.",
+          "image": "/question-assets/9702-11-2011-mj/q04.png",
+          "imageDescription": "A cathode-ray oscilloscope trace on a square grid with 1 cm divisions.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-3b2db7a54783e04b"
+        },
+        {
+          "id": "q-9702-11-2011-mj-05",
+          "type": "choice",
+          "topic": "Physical Quantities and Units",
+          "difficulty": 2,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A falling ball travels from 115 ± 1 mm to 385 ± 1 mm between times 1.50 ± 0.02 s and 3.50 ± 0.02 s. Which expression gives the fractional uncertainty in its calculated speed?",
+          "options": [
+            "2/270 + 0.04/2.00",
+            "2/270 − 0.04/2.00",
+            "1/270 × 0.02/2.00",
+            "1/270 ÷ 0.02/2.00"
+          ],
+          "correctIndex": 0,
+          "correctDisplay": "2/270 + 0.04/2.00",
+          "markScheme": "Official mark scheme: 1 mark for option A.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "5"
+          },
+          "knowledgeNodeId": "combining-uncertainties",
+          "knowledgeComponents": [
+            {
+              "nodeId": "combining-uncertainties",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item tests propagation of absolute and fractional uncertainties."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q5",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "5",
+            "sourcePage": 6,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "Subtraction adds absolute uncertainties: distance uncertainty is 2 mm and time uncertainty is 0.04 s. Division then adds the two fractional uncertainties.",
+          "image": "/question-assets/9702-11-2011-mj/q05.png",
+          "imageDescription": "A falling ball, two timing marks and a millimetre rule beside a glass tube.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-7bf7076fc321940c"
+        },
+        {
+          "id": "q-9702-11-2011-mj-06",
+          "type": "choice",
+          "topic": "Kinematics",
+          "difficulty": 2,
+          "cognitiveLevel": "analyse",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "The acceleration of an object is always positive, rising from zero and later returning to zero. Which graph shows the corresponding variation of velocity with time?",
+          "options": [
+            "graph A",
+            "graph B",
+            "graph C",
+            "graph D"
+          ],
+          "correctIndex": 0,
+          "correctDisplay": "graph A",
+          "markScheme": "Official mark scheme: 1 mark for option A.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "6"
+          },
+          "knowledgeNodeId": "acceleration",
+          "knowledgeComponents": [
+            {
+              "nodeId": "acceleration",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item links acceleration to the gradient of a velocity-time graph."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q6",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "6",
+            "sourcePage": 7,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "A positive acceleration means velocity always increases. Its gradient starts at zero, increases, and returns to zero, which matches graph A.",
+          "image": "/question-assets/9702-11-2011-mj/q06.png",
+          "imageDescription": "An acceleration-time graph followed by four candidate velocity-time graphs.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-153b7f6ca9d797da"
+        },
+        {
+          "id": "q-9702-11-2011-mj-07",
+          "type": "choice",
+          "topic": "Kinematics",
+          "difficulty": 2,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A ball is released from rest, bounces inelastically after 1.0 s and reaches the top of its rebound at 1.5 s. What is its total displacement after 1.5 s?",
+          "options": [
+            "1.25 m",
+            "3.75 m",
+            "5.00 m",
+            "6.25 m"
+          ],
+          "correctIndex": 1,
+          "correctDisplay": "3.75 m",
+          "markScheme": "Official mark scheme: 1 mark for option B.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "7"
+          },
+          "knowledgeNodeId": "displacement",
+          "knowledgeComponents": [
+            {
+              "nodeId": "displacement",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item requires signed area under a velocity-time graph."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q7",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "7",
+            "sourcePage": 8,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "The downward triangular area is ½ × 1.0 × 10 = 5.0 m and the upward area is ½ × 0.5 × 5 = 1.25 m, giving a net displacement magnitude of 3.75 m.",
+          "image": "/question-assets/9702-11-2011-mj/q07.png",
+          "imageDescription": "A velocity-time graph for a falling ball before and after an inelastic bounce.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-4fb94c1a2a7b8388"
+        },
+        {
+          "id": "q-9702-11-2011-mj-08",
+          "type": "choice",
+          "topic": "Dynamics",
+          "difficulty": 1,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A body weighs 58.9 N on Earth. On the Moon, g = 1.64 m s⁻². What are its weight and mass on the Moon?",
+          "options": [
+            "9.85 N; 1.00 kg",
+            "9.85 N; 6.00 kg",
+            "58.9 N; 1.00 kg",
+            "58.9 N; 6.00 kg"
+          ],
+          "correctIndex": 1,
+          "correctDisplay": "9.85 N; 6.00 kg",
+          "markScheme": "Official mark scheme: 1 mark for option B.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "8"
+          },
+          "knowledgeNodeId": "weight-mg",
+          "knowledgeComponents": [
+            {
+              "nodeId": "weight-mg",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item distinguishes invariant mass from weight in a different gravitational field."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q8",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "8",
+            "sourcePage": 9,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "The mass is 58.9/9.81 = 6.00 kg. On the Moon its weight is 6.00 × 1.64 ≈ 9.85 N.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-6b46a5d338e05867"
+        },
+        {
+          "id": "q-9702-11-2011-mj-09",
+          "type": "choice",
+          "topic": "Dynamics",
+          "difficulty": 2,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A body of mass m moving at velocity v collides with a stationary body of the same mass and sticks to it. Which row gives the total momentum and kinetic energy after the collision?",
+          "options": [
+            "mv; ¼mv²",
+            "mv; ⅛mv²",
+            "2mv; ½mv²",
+            "2mv; mv²"
+          ],
+          "correctIndex": 0,
+          "correctDisplay": "mv; ¼mv²",
+          "markScheme": "Official mark scheme: 1 mark for option A.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "9"
+          },
+          "knowledgeNodeId": "inelastic-collision",
+          "knowledgeComponents": [
+            {
+              "nodeId": "inelastic-collision",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item applies momentum conservation to a perfectly inelastic collision."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q9",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "9",
+            "sourcePage": 9,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "Momentum remains mv, so the joined mass 2m moves at v/2. Its kinetic energy is ½(2m)(v/2)² = ¼mv².",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-2ac7bf2225aebac1"
+        },
+        {
+          "id": "q-9702-11-2011-mj-10",
+          "type": "choice",
+          "topic": "Dynamics",
+          "difficulty": 1,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A molecule of mass m moving with velocity u strikes a wall normally and rebounds with the same speed. Taking the initial direction as positive, what is its change in momentum?",
+          "options": [
+            "zero",
+            "mu",
+            "−mu",
+            "−2mu"
+          ],
+          "correctIndex": 3,
+          "correctDisplay": "−2mu",
+          "markScheme": "Official mark scheme: 1 mark for option D.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "10"
+          },
+          "knowledgeNodeId": "momentum",
+          "knowledgeComponents": [
+            {
+              "nodeId": "momentum",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item tests vector change in momentum during reversal."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q10",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "10",
+            "sourcePage": 10,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "The momentum changes from +mu to −mu, so Δp = −mu − mu = −2mu.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-c70c6cd5e9b8c98c"
+        },
+        {
+          "id": "q-9702-11-2011-mj-11",
+          "type": "choice",
+          "topic": "Forces, Density and Pressure",
+          "difficulty": 2,
+          "cognitiveLevel": "analyse",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A cable car of weight W hangs in equilibrium at point P from two cable tensions T1 and T2. Which diagram correctly represents the three forces at P?",
+          "options": [
+            "diagram A",
+            "diagram B",
+            "diagram C",
+            "diagram D"
+          ],
+          "correctIndex": 1,
+          "correctDisplay": "diagram B",
+          "markScheme": "Official mark scheme: 1 mark for option B.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "11"
+          },
+          "knowledgeNodeId": "equilibrium",
+          "knowledgeComponents": [
+            {
+              "nodeId": "equilibrium",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item requires a closed vector triangle for three forces in equilibrium."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q11",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "11",
+            "sourcePage": 10,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "For equilibrium, T1, T2 and W must join head-to-tail to form a closed triangle with directions matching the tensions and weight. This is diagram B.",
+          "image": "/question-assets/9702-11-2011-mj/q11.png",
+          "imageDescription": "A cable car at point P and four candidate force-vector diagrams.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-11742991b271c06f"
+        },
+        {
+          "id": "q-9702-11-2011-mj-12",
+          "type": "choice",
+          "topic": "Forces, Density and Pressure",
+          "difficulty": 2,
+          "cognitiveLevel": "analyse",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "Four forces act on a circular object as shown. Which row describes the resultant force and resultant torque?",
+          "options": [
+            "zero force; zero torque",
+            "zero force; non-zero torque",
+            "non-zero force; zero torque",
+            "non-zero force; non-zero torque"
+          ],
+          "correctIndex": 3,
+          "correctDisplay": "non-zero force; non-zero torque",
+          "markScheme": "Official mark scheme: 1 mark for option D.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "12"
+          },
+          "knowledgeNodeId": "resultant-force",
+          "knowledgeComponents": [
+            {
+              "nodeId": "resultant-force",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item combines force addition with moments about the object."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q12",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "12",
+            "sourcePage": 11,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "The horizontal forces add rather than cancel, and the separated equal forces also produce a turning effect, so both resultant force and torque are non-zero.",
+          "image": "/question-assets/9702-11-2011-mj/q12.png",
+          "imageDescription": "Four labelled forces acting at different points on a circular object.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-9ebab49bc326425a"
+        },
+        {
+          "id": "q-9702-11-2011-mj-13",
+          "type": "choice",
+          "topic": "Forces, Density and Pressure",
+          "difficulty": 2,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A uniform 100 g metre rule is pivoted at 40 cm. A string at 100 cm supports a 20 g mass over a frictionless pulley. At which mark must a 50 g mass be suspended for balance?",
+          "options": [
+            "4 cm",
+            "36 cm",
+            "44 cm",
+            "64 cm"
+          ],
+          "correctIndex": 2,
+          "correctDisplay": "44 cm",
+          "markScheme": "Official mark scheme: 1 mark for option C.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "13"
+          },
+          "knowledgeNodeId": "principle-of-moments",
+          "knowledgeComponents": [
+            {
+              "nodeId": "principle-of-moments",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item applies the principle of moments about a pivot."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q13",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "13",
+            "sourcePage": 12,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "About the 40 cm pivot, the upward string tension gives an anticlockwise moment 20×60, while the rule's weight gives a clockwise moment 100×10. A further clockwise moment of 200 g cm is needed, so the 50 g mass must hang 4 cm to the right of the pivot, at 44 cm.",
+          "image": "/question-assets/9702-11-2011-mj/q13.png",
+          "imageDescription": "A metre rule pivoted at 40 cm and connected over a pulley to a 20 g mass.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-847d6244f5c3c5e7"
+        },
+        {
+          "id": "q-9702-11-2011-mj-14",
+          "type": "choice",
+          "topic": "Work, Energy and Power",
+          "difficulty": 2,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A steel sphere hits a plate at speed u and rebounds at speed v to half its original release height. What is v/u?",
+          "options": [
+            "1/2²",
+            "1/2",
+            "1/√2",
+            "1 − 1/√2"
+          ],
+          "correctIndex": 2,
+          "correctDisplay": "1/√2",
+          "markScheme": "Official mark scheme: 1 mark for option C.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "14"
+          },
+          "knowledgeNodeId": "principle-of-conservation-of-energy",
+          "knowledgeComponents": [
+            {
+              "nodeId": "principle-of-conservation-of-energy",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item relates speed to gravitational height through energy conservation."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q14",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "14",
+            "sourcePage": 12,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "Since speed squared is proportional to height, rebounding to half the original height gives v²/u² = 1/2, so v/u = 1/√2.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-90e467a21282879b"
+        },
+        {
+          "id": "q-9702-11-2011-mj-15",
+          "type": "choice",
+          "topic": "Work, Energy and Power",
+          "difficulty": 2,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A 2.0 kg block moves 7.0 m down a slope, falling vertically by 3.0 m against a 5.0 N frictional force. What is its final speed?",
+          "options": [
+            "4.9 m s⁻¹",
+            "6.6 m s⁻¹",
+            "8.6 m s⁻¹",
+            "10.1 m s⁻¹"
+          ],
+          "correctIndex": 0,
+          "correctDisplay": "4.9 m s⁻¹",
+          "markScheme": "Official mark scheme: 1 mark for option A.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "15"
+          },
+          "knowledgeNodeId": "principle-of-conservation-of-energy",
+          "knowledgeComponents": [
+            {
+              "nodeId": "principle-of-conservation-of-energy",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item balances gravitational energy, frictional work and kinetic energy."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q15",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "15",
+            "sourcePage": 13,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "The gain in kinetic energy is mgh − Fs = 2.0×9.81×3.0 − 5.0×7.0 = 23.9 J. Thus v = √(2E/m) ≈ 4.9 m s⁻¹.",
+          "image": "/question-assets/9702-11-2011-mj/q15.png",
+          "imageDescription": "A 2.0 kg block moving 7.0 m down a slope through a vertical drop of 3.0 m.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-a1a038ca1ef374c5"
+        },
+        {
+          "id": "q-9702-11-2011-mj-16",
+          "type": "choice",
+          "topic": "Work, Energy and Power",
+          "difficulty": 1,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "An 80 kg man uses a fixed pulley to lift himself vertically at 50 cm s⁻¹. What is his average useful power?",
+          "options": [
+            "40 W",
+            "0.39 kW",
+            "4.0 kW",
+            "39 kW"
+          ],
+          "correctIndex": 1,
+          "correctDisplay": "0.39 kW",
+          "markScheme": "Official mark scheme: 1 mark for option B.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "16"
+          },
+          "knowledgeNodeId": "power",
+          "knowledgeComponents": [
+            {
+              "nodeId": "power",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item applies power = force × speed for vertical lifting."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q16",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "16",
+            "sourcePage": 13,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "Useful power is mgv = 80×9.81×0.50 ≈ 392 W = 0.39 kW.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-8030b5c46a95a78d"
+        },
+        {
+          "id": "q-9702-11-2011-mj-17",
+          "type": "choice",
+          "topic": "Work, Energy and Power",
+          "difficulty": 1,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A body has kinetic energy 1500 J at 10 m s⁻¹. What is its kinetic energy at 40 m s⁻¹?",
+          "options": [
+            "4500 J",
+            "6000 J",
+            "24 000 J",
+            "1 350 000 J"
+          ],
+          "correctIndex": 2,
+          "correctDisplay": "24 000 J",
+          "markScheme": "Official mark scheme: 1 mark for option C.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "17"
+          },
+          "knowledgeNodeId": "kinetic-energy-formula",
+          "knowledgeComponents": [
+            {
+              "nodeId": "kinetic-energy-formula",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item tests the square dependence of kinetic energy on speed."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q17",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "17",
+            "sourcePage": 14,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "The speed increases by a factor of 4, so kinetic energy increases by 4² = 16: 1500×16 = 24 000 J.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-0d946eb51cbd85fe"
+        },
+        {
+          "id": "q-9702-11-2011-mj-18",
+          "type": "choice",
+          "topic": "Work, Energy and Power",
+          "difficulty": 1,
+          "cognitiveLevel": "understand",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "Which process does not require energy to be supplied?",
+          "options": [
+            "boiling",
+            "evaporation",
+            "freezing",
+            "melting"
+          ],
+          "correctIndex": 2,
+          "correctDisplay": "freezing",
+          "markScheme": "Official mark scheme: 1 mark for option C.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "18"
+          },
+          "knowledgeNodeId": "energy",
+          "knowledgeComponents": [
+            {
+              "nodeId": "energy",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item distinguishes energy-absorbing and energy-releasing changes of state."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q18",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "18",
+            "sourcePage": 14,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "Freezing releases latent heat to the surroundings; boiling, evaporation and melting require energy input.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-9fc67eacbc55b1f6"
+        },
+        {
+          "id": "q-9702-11-2011-mj-19",
+          "type": "choice",
+          "topic": "Forces, Density and Pressure",
+          "difficulty": 1,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "1.5 m³ of water of density 1000 kg m⁻³ is mixed with 0.50 m³ of alcohol of density 800 kg m⁻³. The final volume is 2.0 m³. What is the mixture density?",
+          "options": [
+            "850 kg m⁻³",
+            "900 kg m⁻³",
+            "940 kg m⁻³",
+            "950 kg m⁻³"
+          ],
+          "correctIndex": 3,
+          "correctDisplay": "950 kg m⁻³",
+          "markScheme": "Official mark scheme: 1 mark for option D.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "19"
+          },
+          "knowledgeNodeId": "density",
+          "knowledgeComponents": [
+            {
+              "nodeId": "density",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item applies density to a mixture using total mass and volume."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q19",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "19",
+            "sourcePage": 14,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "Total mass is 1.5×1000 + 0.50×800 = 1900 kg. Dividing by 2.0 m³ gives 950 kg m⁻³.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-758386574d733f02"
+        },
+        {
+          "id": "q-9702-11-2011-mj-20",
+          "type": "choice",
+          "topic": "Deformation of Solids",
+          "difficulty": 2,
+          "cognitiveLevel": "analyse",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A wire is loaded and then unloaded, producing the shown force-extension graph. Where would the elastic limit lie?",
+          "options": [
+            "anywhere between R and S",
+            "beyond S but before T",
+            "exactly at S",
+            "exactly at T"
+          ],
+          "correctIndex": 1,
+          "correctDisplay": "beyond S but before T",
+          "markScheme": "Official mark scheme: 1 mark for option B.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "20"
+          },
+          "knowledgeNodeId": "elastic-limit",
+          "knowledgeComponents": [
+            {
+              "nodeId": "elastic-limit",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item interprets permanent extension on a loading-unloading graph."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q20",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "20",
+            "sourcePage": 15,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "Point S marks departure from proportional behaviour, not necessarily the elastic limit. Since unloading after T leaves permanent extension, the elastic limit lies after S but before T.",
+          "image": "/question-assets/9702-11-2011-mj/q20.png",
+          "imageDescription": "A loading and unloading force-extension graph with points R, S, T and V.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-b7ab08f95fdeccaf"
+        },
+        {
+          "id": "q-9702-11-2011-mj-21",
+          "type": "choice",
+          "topic": "Deformation of Solids",
+          "difficulty": 1,
+          "cognitiveLevel": "understand",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "Which set of measurements is sufficient to determine the Young modulus of a stretched wire?",
+          "options": [
+            "mass of stretching load; original length; diameter; extension",
+            "mass of stretching load; new length; cross-sectional area; diameter",
+            "mass of wire; original length; cross-sectional area; new length",
+            "mass of wire; new length; diameter; extension"
+          ],
+          "correctIndex": 0,
+          "correctDisplay": "mass of stretching load; original length; diameter; extension",
+          "markScheme": "Official mark scheme: 1 mark for option A.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "21"
+          },
+          "knowledgeNodeId": "young-modulus-formula",
+          "knowledgeComponents": [
+            {
+              "nodeId": "young-modulus-formula",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item identifies measurements required for stress and strain."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q21",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "21",
+            "sourcePage": 16,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "Young modulus = FL/(AΔL). The load mass gives force, diameter gives area, and original length and extension give strain.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-8407f5c1eb0364da"
+        },
+        {
+          "id": "q-9702-11-2011-mj-22",
+          "type": "choice",
+          "topic": "Waves",
+          "difficulty": 1,
+          "cognitiveLevel": "understand",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "Four graphs show displacement against distance or time for a progressive wave. Which graph correctly labels amplitude, wavelength and period?",
+          "options": [
+            "graph A",
+            "graph B",
+            "graph C",
+            "graph D"
+          ],
+          "correctIndex": 3,
+          "correctDisplay": "graph D",
+          "markScheme": "Official mark scheme: 1 mark for option D.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "22"
+          },
+          "knowledgeNodeId": "displacement-time-graph",
+          "knowledgeComponents": [
+            {
+              "nodeId": "displacement-time-graph",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item distinguishes amplitude and period on displacement-time graphs from wavelength on displacement-distance graphs."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q22",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "22",
+            "sourcePage": 17,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "On a displacement-time graph, amplitude is the maximum displacement and one full horizontal cycle is the period T. Only graph D labels both correctly.",
+          "image": "/question-assets/9702-11-2011-mj/q22.png",
+          "imageDescription": "Four progressive-wave graphs with candidate amplitude, wavelength and period labels.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-c7e1a319ba71d85a"
+        },
+        {
+          "id": "q-9702-11-2011-mj-23",
+          "type": "choice",
+          "topic": "Waves",
+          "difficulty": 1,
+          "cognitiveLevel": "understand",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "Which statement about sound waves in air at constant temperature is correct?",
+          "options": [
+            "Amplitude is inversely proportional to velocity.",
+            "Frequency is inversely proportional to wavelength.",
+            "Velocity is proportional to wavelength.",
+            "Wavelength is proportional to amplitude."
+          ],
+          "correctIndex": 1,
+          "correctDisplay": "Frequency is inversely proportional to wavelength.",
+          "markScheme": "Official mark scheme: 1 mark for option B.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "23"
+          },
+          "knowledgeNodeId": "wave-equation",
+          "knowledgeComponents": [
+            {
+              "nodeId": "wave-equation",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item applies v = fλ at constant wave speed."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q23",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "23",
+            "sourcePage": 18,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "At constant temperature, sound speed is constant. From v = fλ, frequency is inversely proportional to wavelength.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-4ca5238ddd31a732"
+        },
+        {
+          "id": "q-9702-11-2011-mj-24",
+          "type": "choice",
+          "topic": "Waves",
+          "difficulty": 2,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A point sound source has constant power and intensity I = P/(4πr²). How does the displacement amplitude a of air molecules vary with distance r?",
+          "options": [
+            "a ∝ 1/r",
+            "a ∝ 1/r²",
+            "a ∝ r",
+            "a ∝ r²"
+          ],
+          "correctIndex": 0,
+          "correctDisplay": "a ∝ 1/r",
+          "markScheme": "Official mark scheme: 1 mark for option A.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "24"
+          },
+          "knowledgeNodeId": "intensity-amplitude-relation",
+          "knowledgeComponents": [
+            {
+              "nodeId": "intensity-amplitude-relation",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item combines inverse-square intensity with intensity proportional to amplitude squared."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q24",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "24",
+            "sourcePage": 18,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "Since I ∝ a² and I ∝ 1/r², amplitude varies as a ∝ 1/r.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-ea9a1df4a07ad25e"
+        },
+        {
+          "id": "q-9702-11-2011-mj-25",
+          "type": "choice",
+          "topic": "Superposition",
+          "difficulty": 2,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A horn behaves as an air column with a node at the mouthpiece and an antinode at the bell. Its fundamental frequency is 75 Hz. What are the next two higher resonant frequencies?",
+          "options": [
+            "113 Hz; 150 Hz",
+            "150 Hz; 225 Hz",
+            "150 Hz; 300 Hz",
+            "225 Hz; 375 Hz"
+          ],
+          "correctIndex": 3,
+          "correctDisplay": "225 Hz; 375 Hz",
+          "markScheme": "Official mark scheme: 1 mark for option D.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "25"
+          },
+          "knowledgeNodeId": "harmonic",
+          "knowledgeComponents": [
+            {
+              "nodeId": "harmonic",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item applies the odd-harmonic sequence of a closed-open air column."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q25",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "25",
+            "sourcePage": 19,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "A node-antinode air column supports odd harmonics. After 75 Hz, the next frequencies are 3×75 = 225 Hz and 5×75 = 375 Hz.",
+          "image": "/question-assets/9702-11-2011-mj/q25.png",
+          "imageDescription": "A horn represented as an air column from mouthpiece to bell.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-8e54c2a3f26d4e7c"
+        },
+        {
+          "id": "q-9702-11-2011-mj-26",
+          "type": "choice",
+          "topic": "Superposition",
+          "difficulty": 1,
+          "cognitiveLevel": "understand",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "Which electromagnetic-wave phenomenon is needed to explain the spectrum produced when white light falls on a diffraction grating?",
+          "options": [
+            "coherence",
+            "interference",
+            "polarisation",
+            "refraction"
+          ],
+          "correctIndex": 1,
+          "correctDisplay": "interference",
+          "markScheme": "Official mark scheme: 1 mark for option B.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "26"
+          },
+          "knowledgeNodeId": "constructive-interference",
+          "knowledgeComponents": [
+            {
+              "nodeId": "constructive-interference",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item identifies interference as the mechanism producing grating maxima."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q26",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "26",
+            "sourcePage": 19,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "Light from adjacent grating slits interferes. Different wavelengths form constructive maxima at different angles, producing the spectrum.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-81ae174f41fda2a4"
+        },
+        {
+          "id": "q-9702-11-2011-mj-27",
+          "type": "choice",
+          "topic": "Superposition",
+          "difficulty": 3,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 2,
+          "maxMarks": 1,
+          "content": "A diffraction grating has 500 lines per mm and is illuminated by 600 nm light. How many images of the slit are visible as an observer moves through all viewing angles?",
+          "options": [
+            "3",
+            "4",
+            "6",
+            "7"
+          ],
+          "correctIndex": 3,
+          "correctDisplay": "7",
+          "markScheme": "Official mark scheme: 1 mark for option D.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "27"
+          },
+          "knowledgeNodeId": "diffraction-grating-formula",
+          "knowledgeComponents": [
+            {
+              "nodeId": "diffraction-grating-formula",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item applies the grating equation and the physical limit sin θ ≤ 1."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q27",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "27",
+            "sourcePage": 20,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "The spacing is 1/(500 mm⁻¹) = 2.0 μm. The largest order is floor(d/λ) = floor(2.0 μm/0.60 μm) = 3, giving three orders on each side plus the central image: 7.",
+          "image": "/question-assets/9702-11-2011-mj/q27.png",
+          "imageDescription": "A slit, diffraction grating and observer positions X, Y and Z.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-2e65e6f7310826cc"
+        },
+        {
+          "id": "q-9702-11-2011-mj-28",
+          "type": "choice",
+          "topic": "Electricity",
+          "difficulty": 2,
+          "cognitiveLevel": "analyse",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A potential difference is applied between two metal plates that are not parallel. Which diagram shows the electric field between them?",
+          "options": [
+            "diagram A",
+            "diagram B",
+            "diagram C",
+            "diagram D"
+          ],
+          "correctIndex": 0,
+          "correctDisplay": "diagram A",
+          "markScheme": "Official mark scheme: 1 mark for option A.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "28"
+          },
+          "knowledgeNodeId": "electric-field-lines",
+          "knowledgeComponents": [
+            {
+              "nodeId": "electric-field-lines",
+              "role": "primary",
+              "mappingConfidence": 0.98,
+              "rationale": "The item tests the direction and spacing conventions of electric field lines."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q28",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "28",
+            "sourcePage": 21,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "Field lines run from the positive plate to the negative plate, meet conducting surfaces normally, and are closer together where the field is stronger. Diagram A satisfies these conditions.",
+          "image": "/question-assets/9702-11-2011-mj/q28.png",
+          "imageDescription": "Four candidate electric-field patterns between non-parallel charged plates.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-3477adbc26184d28"
+        },
+        {
+          "id": "q-9702-11-2011-mj-29",
+          "type": "choice",
+          "topic": "Electricity",
+          "difficulty": 1,
+          "cognitiveLevel": "understand",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A charged particle enters horizontally between oppositely charged parallel plates in a vacuum. Which row describes its horizontal and vertical motion?",
+          "options": [
+            "constant horizontal acceleration; constant vertical acceleration",
+            "constant horizontal acceleration; constant vertical velocity",
+            "constant horizontal velocity; constant vertical acceleration",
+            "constant horizontal velocity; constant vertical velocity"
+          ],
+          "correctIndex": 2,
+          "correctDisplay": "constant horizontal velocity; constant vertical acceleration",
+          "markScheme": "Official mark scheme: 1 mark for option C.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "29"
+          },
+          "knowledgeNodeId": "charged-particle-motion-in-electric-field",
+          "knowledgeComponents": [
+            {
+              "nodeId": "charged-particle-motion-in-electric-field",
+              "role": "primary",
+              "mappingConfidence": 0.98,
+              "rationale": "The item separates constant horizontal velocity from uniformly accelerated transverse motion."
+            },
+            {
+              "nodeId": "analyse-charged-particle-motion-in-electric-field",
+              "role": "supporting",
+              "mappingConfidence": 0.92,
+              "rationale": "Required supporting knowledge for charged-particle-motion-in-electric-field."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q29",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "29",
+            "sourcePage": 22,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "There is no horizontal electric force, so horizontal velocity is constant. The uniform vertical field produces a constant vertical force and hence constant vertical acceleration.",
+          "image": "/question-assets/9702-11-2011-mj/q29.png",
+          "imageDescription": "A charged particle entering the space between oppositely charged parallel plates.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-ae7820a86a70fb91"
+        },
+        {
+          "id": "q-9702-11-2011-mj-30",
+          "type": "choice",
+          "topic": "Electricity",
+          "difficulty": 2,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "Parallel plates 25 mm apart have a potential difference of 12 kV. What is the force on an electron in the uniform field between them?",
+          "options": [
+            "4.8 × 10⁻²⁰ N",
+            "7.7 × 10⁻²⁰ N",
+            "4.8 × 10⁻¹⁷ N",
+            "7.7 × 10⁻¹⁴ N"
+          ],
+          "correctIndex": 3,
+          "correctDisplay": "7.7 × 10⁻¹⁴ N",
+          "markScheme": "Official mark scheme: 1 mark for option D.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "30"
+          },
+          "knowledgeNodeId": "e-f-q",
+          "knowledgeComponents": [
+            {
+              "nodeId": "e-f-q",
+              "role": "primary",
+              "mappingConfidence": 0.98,
+              "rationale": "The calculation combines E = V/d with F = qE."
+            },
+            {
+              "nodeId": "e-v-d",
+              "role": "supporting",
+              "mappingConfidence": 0.92,
+              "rationale": "Required supporting knowledge for e-f-q."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q30",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "30",
+            "sourcePage": 22,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "E = V/d = 12 000/0.025 = 4.8×10⁵ V m⁻¹. The force magnitude is eE = 1.60×10⁻¹⁹×4.8×10⁵ ≈ 7.7×10⁻¹⁴ N.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-de8b9f91a08c267a"
+        },
+        {
+          "id": "q-9702-11-2011-mj-31",
+          "type": "choice",
+          "topic": "Electricity",
+          "difficulty": 1,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A wire carries a current of 10 A. How many electrons pass a cross-section of the wire in one second?",
+          "options": [
+            "1.0 × 10¹",
+            "5.0 × 10⁶",
+            "6.3 × 10¹⁹",
+            "3.1 × 10²⁵"
+          ],
+          "correctIndex": 2,
+          "correctDisplay": "6.3 × 10¹⁹",
+          "markScheme": "Official mark scheme: 1 mark for option C.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "31"
+          },
+          "knowledgeNodeId": "q-it",
+          "knowledgeComponents": [
+            {
+              "nodeId": "q-it",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item converts current into charge carriers per second."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q31",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "31",
+            "sourcePage": 23,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "In one second Q = It = 10 C. The number of electrons is Q/e = 10/(1.60×10⁻¹⁹) ≈ 6.3×10¹⁹.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-00d858705221aeae"
+        },
+        {
+          "id": "q-9702-11-2011-mj-32",
+          "type": "choice",
+          "topic": "D.C. Circuits",
+          "difficulty": 1,
+          "cognitiveLevel": "understand",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A battery is marked 9.0 V. What does this mean?",
+          "options": [
+            "Each coulomb of charge from the battery supplies 9.0 J of electrical energy to the whole circuit.",
+            "The battery supplies 9.0 J to an external circuit for each coulomb of charge.",
+            "The potential difference across any component connected to the battery is 9.0 V.",
+            "There is always 9.0 V across the battery terminals."
+          ],
+          "correctIndex": 0,
+          "correctDisplay": "Each coulomb of charge from the battery supplies 9.0 J of electrical energy to the whole circuit.",
+          "markScheme": "Official mark scheme: 1 mark for option A.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "32"
+          },
+          "knowledgeNodeId": "e-m-f",
+          "knowledgeComponents": [
+            {
+              "nodeId": "e-m-f",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item tests the definition of electromotive force."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q32",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "32",
+            "sourcePage": 23,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "The e.m.f. is energy supplied by the source per unit charge around the complete circuit. Terminal p.d. may be less when current flows because of internal resistance.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-6bc99310d92d61f4"
+        },
+        {
+          "id": "q-9702-11-2011-mj-33",
+          "type": "choice",
+          "topic": "Electricity",
+          "difficulty": 2,
+          "cognitiveLevel": "analyse",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "Four candidate I-V graphs P, Q, R and S are shown. Which pair correctly represents a filament lamp and a semiconductor diode?",
+          "options": [
+            "lamp P; diode R",
+            "lamp P; diode S",
+            "lamp Q; diode R",
+            "lamp Q; diode S"
+          ],
+          "correctIndex": 0,
+          "correctDisplay": "lamp P; diode R",
+          "markScheme": "Official mark scheme: 1 mark for option A.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "33"
+          },
+          "knowledgeNodeId": "interpret-i-v-graphs",
+          "knowledgeComponents": [
+            {
+              "nodeId": "interpret-i-v-graphs",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item interprets non-ohmic current-voltage characteristics."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q33",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "33",
+            "sourcePage": 24,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "A filament lamp's resistance rises as it heats, so its I-V gradient decreases (P). A forward diode has negligible current before a threshold and then conducts (R).",
+          "image": "/question-assets/9702-11-2011-mj/q33.png",
+          "imageDescription": "Four candidate current-voltage graphs labelled P, Q, R and S.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-03cabc3dbbcdb944"
+        },
+        {
+          "id": "q-9702-11-2011-mj-34",
+          "type": "choice",
+          "topic": "Electricity",
+          "difficulty": 2,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A metal cube of volume V and resistivity ρ is connected between opposite faces. Which expression gives its resistance?",
+          "options": [
+            "ρV^(1/3)",
+            "ρV^(2/3)",
+            "ρ/V^(1/3)",
+            "ρ/V^(2/3)"
+          ],
+          "correctIndex": 2,
+          "correctDisplay": "ρ/V^(1/3)",
+          "markScheme": "Official mark scheme: 1 mark for option C.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "34"
+          },
+          "knowledgeNodeId": "resistivity",
+          "knowledgeComponents": [
+            {
+              "nodeId": "resistivity",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item applies R = ρL/A to a cube expressed in terms of volume."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q34",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "34",
+            "sourcePage": 25,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "If the cube side is a = V^(1/3), then R = ρa/a² = ρ/a = ρ/V^(1/3).",
+          "image": "/question-assets/9702-11-2011-mj/q34.png",
+          "imageDescription": "A conducting cube held between parallel plates at terminals X and Y.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-4bb3235d330d7259"
+        },
+        {
+          "id": "q-9702-11-2011-mj-35",
+          "type": "choice",
+          "topic": "D.C. Circuits",
+          "difficulty": 2,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A total current of 5.0 A divides between parallel 1.0 Ω, 2.0 Ω and 5.0 Ω branches. What is the current through the 2.0 Ω branch?",
+          "options": [
+            "0.7 A",
+            "1.3 A",
+            "1.5 A",
+            "1.7 A"
+          ],
+          "correctIndex": 2,
+          "correctDisplay": "1.5 A",
+          "markScheme": "Official mark scheme: 1 mark for option C.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "35"
+          },
+          "knowledgeNodeId": "kirchhoffs-first-law",
+          "knowledgeComponents": [
+            {
+              "nodeId": "kirchhoffs-first-law",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item applies current division and conservation of current at junctions."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q35",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "35",
+            "sourcePage": 25,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "Branch current is proportional to conductance. The 2.0 Ω branch takes 5.0×(1/2)/(1 + 1/2 + 1/5) ≈ 1.47 A, which rounds to 1.5 A.",
+          "image": "/question-assets/9702-11-2011-mj/q35.png",
+          "imageDescription": "Three parallel resistor branches carrying a total current of 5.0 A.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-8a4ead6dcf1fcbfc"
+        },
+        {
+          "id": "q-9702-11-2011-mj-36",
+          "type": "choice",
+          "topic": "D.C. Circuits",
+          "difficulty": 3,
+          "cognitiveLevel": "analyse",
+          "estimatedMinutes": 2,
+          "maxMarks": 1,
+          "content": "Four equal resistors form two parallel pairs in series. How do the powers in X, Y and Z change when resistor W is removed?",
+          "options": [
+            "powers in X, Y and Z all increase",
+            "power in X decreases; powers in Y and Z increase",
+            "power in X increases; powers in Y and Z decrease",
+            "power in X increases; powers in Y and Z are unchanged"
+          ],
+          "correctIndex": 2,
+          "correctDisplay": "power in X increases; powers in Y and Z decrease",
+          "markScheme": "Official mark scheme: 1 mark for option C.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "36"
+          },
+          "knowledgeNodeId": "p-i-2r",
+          "knowledgeComponents": [
+            {
+              "nodeId": "p-i-2r",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item analyses power changes after a series-parallel circuit is altered."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q36",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "36",
+            "sourcePage": 26,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "Removing W raises the left section resistance and the total resistance, reducing total current. X then carries all current in the left section, increasing its power, while the reduced current shared by Y and Z lowers their powers.",
+          "image": "/question-assets/9702-11-2011-mj/q36.png",
+          "imageDescription": "Four equal resistors W, X, Y and Z arranged as two parallel pairs in series.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-73bd867fb17af61c"
+        },
+        {
+          "id": "q-9702-11-2011-mj-37",
+          "type": "choice",
+          "topic": "D.C. Circuits",
+          "difficulty": 2,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "A slide-wire null circuit balances at a point a distance x from X on a uniform wire of length L. What is the ratio V1/V2 across resistors R1 and R2?",
+          "options": [
+            "L/x",
+            "x/L",
+            "(L − x)/x",
+            "x/(L − x)"
+          ],
+          "correctIndex": 3,
+          "correctDisplay": "x/(L − x)",
+          "markScheme": "Official mark scheme: 1 mark for option D.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "37"
+          },
+          "knowledgeNodeId": "null-measurement",
+          "knowledgeComponents": [
+            {
+              "nodeId": "null-measurement",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item applies the proportionality of potential difference and length in a uniform potentiometer wire."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q37",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "37",
+            "sourcePage": 27,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "At null, V1 is proportional to length x and V2 to the remaining length L − x, so V1/V2 = x/(L − x).",
+          "image": "/question-assets/9702-11-2011-mj/q37.png",
+          "imageDescription": "A potentiometer-style null circuit with slide contact J and resistors R1 and R2.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-45fbddd4226c7409"
+        },
+        {
+          "id": "q-9702-11-2011-mj-38",
+          "type": "choice",
+          "topic": "Particle Physics",
+          "difficulty": 2,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "Aluminium-27 is bombarded with an α-particle to form phosphorus-30. What is the other product of the reaction?",
+          "options": [
+            "an α-particle",
+            "a β-particle",
+            "a γ-ray",
+            "a neutron"
+          ],
+          "correctIndex": 3,
+          "correctDisplay": "a neutron",
+          "markScheme": "Official mark scheme: 1 mark for option D.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "38"
+          },
+          "knowledgeNodeId": "conservation-of-nucleons",
+          "knowledgeComponents": [
+            {
+              "nodeId": "conservation-of-nucleons",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item uses conservation of nucleon number and charge in a nuclear reaction."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q38",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "38",
+            "sourcePage": 27,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "The left side has nucleon number 31 and proton number 15. Phosphorus-30 accounts for proton number 15 and 30 nucleons, leaving one neutron.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-54d01a31e05a1392"
+        },
+        {
+          "id": "q-9702-11-2011-mj-39",
+          "type": "choice",
+          "topic": "Particle Physics",
+          "difficulty": 2,
+          "cognitiveLevel": "apply",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "Uranium-238 undergoes α-emission and its daughter then undergoes β⁻-emission. What is the grand-daughter product?",
+          "options": [
+            "²³⁴₉₀Th",
+            "²³⁴₉₁Pa",
+            "²³⁴₉₂U",
+            "²³⁰₉₀Th"
+          ],
+          "correctIndex": 1,
+          "correctDisplay": "²³⁴₉₁Pa",
+          "markScheme": "Official mark scheme: 1 mark for option B.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "39"
+          },
+          "knowledgeNodeId": "write-nuclear-equations",
+          "knowledgeComponents": [
+            {
+              "nodeId": "write-nuclear-equations",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item tracks nucleon and proton numbers through alpha and beta-minus decay."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q39",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "39",
+            "sourcePage": 28,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "Alpha decay gives ²³⁴₉₀Th. Beta-minus decay keeps A = 234 and increases Z to 91, producing ²³⁴₉₁Pa.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-eccfbd1b85bbec9e"
+        },
+        {
+          "id": "q-9702-11-2011-mj-40",
+          "type": "choice",
+          "topic": "Particle Physics",
+          "difficulty": 1,
+          "cognitiveLevel": "understand",
+          "estimatedMinutes": 1,
+          "maxMarks": 1,
+          "content": "Which statement about nuclei is correct?",
+          "options": [
+            "Different isotopic nuclei have different proton numbers.",
+            "For some nuclei, nucleon number can be less than proton number.",
+            "In some nuclear processes, mass-energy is not conserved.",
+            "Nucleon numbers of nuclei are unchanged by emission of β-particles."
+          ],
+          "correctIndex": 3,
+          "correctDisplay": "Nucleon numbers of nuclei are unchanged by emission of β-particles.",
+          "markScheme": "Official mark scheme: 1 mark for option D.",
+          "answerSource": {
+            "type": "official_mark_scheme",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "40"
+          },
+          "knowledgeNodeId": "beta-minus-decay-equation",
+          "knowledgeComponents": [
+            {
+              "nodeId": "beta-minus-decay-equation",
+              "role": "primary",
+              "mappingConfidence": 0.95,
+              "rationale": "The item tests conservation and nuclear-number changes in beta decay."
+            }
+          ],
+          "source": "past_exam",
+          "sourceDetail": "Cambridge International AS & A Level Physics 9702/11 May/June 2011 Q40",
+          "provenance": {
+            "provider": "Cambridge International",
+            "qualification": "AS & A Level Physics",
+            "syllabusCode": "9702",
+            "paperCode": "9702/11",
+            "year": 2011,
+            "session": "May/June",
+            "questionNumber": "40",
+            "sourcePage": 28,
+            "sourceUrl": null,
+            "licenseStatus": "unknown"
+          },
+          "understandingExplanation": "Beta emission converts a neutron and proton into one another, so proton number changes by one but nucleon number remains unchanged.",
+          "review": {
+            "status": "candidate",
+            "answerChecked": false,
+            "nodeMappingChecked": false,
+            "issues": []
+          },
+          "questionFamilyId": "qf-exact-v1-96dfbf5abaf4292c"
+        }
+      ]
+    }
+  ]
+}

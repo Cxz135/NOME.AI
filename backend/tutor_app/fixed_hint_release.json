@@ -1,0 +1,198 @@
+{
+  "version": "electric-force-fixed-hints-v4",
+  "questions": [
+    {
+      "questionId": "drill-ef-direction-02",
+      "exerciseSetId": "drill-electric-force-direction",
+      "difficulty": 1,
+      "hints": [
+        {
+          "level": 1,
+          "title": "提示 1",
+          "content": "先画出正试探电荷在这里的受力箭头，再考虑把电荷的符号换成负号时，箭头会怎样变化。"
+        }
+      ],
+      "questionHash": "33bdebdd01892b9aaafa0f9b3efb8ed50362a063944ab48700bb93224b37524e"
+    },
+    {
+      "questionId": "q-9702-12-2010-mj-27",
+      "exerciseSetId": "bank-9702-12-2010-mj",
+      "difficulty": 2,
+      "hints": [
+        {
+          "level": 1,
+          "title": "提示 1",
+          "content": "先标出电场沿纸面法线的方向。把束流的水平速度箭头另画在一旁。"
+        },
+        {
+          "level": 2,
+          "title": "提示 2",
+          "content": "偏转方向由电场力决定。用电子的电荷符号判断受力箭头与电场箭头的关系，再换回观察者视角。"
+        }
+      ],
+      "questionHash": "c40ae9f580ace995526a5ad92a093ea0bcf5e61a378c62d2f353561466643c32"
+    },
+    {
+      "questionId": "assess-ef-direction-equilibrium-v1",
+      "exerciseSetId": "electric-force-direction-assessment-v1",
+      "difficulty": 2,
+      "hints": [
+        {
+          "level": 1,
+          "title": "提示 1",
+          "content": "画出新增的支撑力。比较开电场前后，哪个条件说明新增的两种力应互相平衡？"
+        },
+        {
+          "level": 2,
+          "title": "提示 2",
+          "content": "先根据平衡条件找出电场力方向，再根据电荷符号判断电场方向。"
+        }
+      ],
+      "questionHash": "ee847feb26dba849e63947cffd38b618e518d0e5dce3f1fe0e6b1596e1509573"
+    },
+    {
+      "questionId": "assess-ef-direction-components-v1",
+      "exerciseSetId": "electric-force-direction-assessment-v1",
+      "difficulty": 2,
+      "hints": [
+        {
+          "level": 1,
+          "title": "提示 1",
+          "content": "先分别画出向东和向北的两个电场分量，比较它们的长度。"
+        },
+        {
+          "level": 2,
+          "title": "提示 2",
+          "content": "先合成电场，再用负电荷的符号判断合力方向。反向后，较长的是哪一个分量？"
+        }
+      ],
+      "questionHash": "a4da8de30ffd5c9ccfc5ca455d8cac33f006ca89874d53e4b150ba8fa0f19d1e"
+    },
+    {
+      "questionId": "assess-ef-direction-double-reversal-v1",
+      "exerciseSetId": "electric-force-direction-assessment-v1",
+      "difficulty": 2,
+      "hints": [
+        {
+          "level": 1,
+          "title": "提示 1",
+          "content": "在 F = qE 中，分别比较电荷和电场在变更前后的符号。"
+        },
+        {
+          "level": 2,
+          "title": "提示 2",
+          "content": "把电荷变为原来的 −2 倍、电场变为原来的 −1 倍，再判断这两个倍数的乘积怎样改变力。"
+        }
+      ],
+      "questionHash": "d172c255e4ba15b872edee832e3973c7034d4a6d7a241dca12e83b1c7f55be28"
+    },
+    {
+      "questionId": "probe-ef-direction-velocity-v1",
+      "exerciseSetId": "electric-force-direction-assessment-v1",
+      "difficulty": 2,
+      "hints": [
+        {
+          "level": 1,
+          "title": "提示 1",
+          "content": "分别画出进入时的速度箭头和测得的加速度箭头。哪个箭头能告诉你合力方向？"
+        },
+        {
+          "level": 2,
+          "title": "提示 2",
+          "content": "这里只考虑电场力。知道加速度方向后，用负电荷的符号倒推电场方向。"
+        }
+      ],
+      "questionHash": "d4d791d58ce619176d8ccf1c9dfed6478fe6e8efdf0a9be8ef728e1e933e0535"
+    },
+    {
+      "questionId": "probe-ef-strength-positive-test-v1",
+      "exerciseSetId": "electric-field-definition-probes-v1",
+      "difficulty": 2,
+      "hints": [
+        {
+          "level": 1,
+          "title": "提示 1",
+          "content": "把电场强度定义中的“每单位正电荷”拆成两个问题：大小应把哪两个量相除，方向应参照哪一个箭头？"
+        },
+        {
+          "level": 2,
+          "title": "提示 2",
+          "content": "先把 mN 和 microC 换成 N 和 C，再用 E = F/q。这里的试探电荷为正，场强箭头应与它的电场力箭头同向。"
+        }
+      ],
+      "questionHash": "e61d764047118ebde27eb86978c3ed83383bd54bb288fc6fc5df32c0626935b0"
+    },
+    {
+      "questionId": "probe-ef-strength-direction-velocity-v1",
+      "exerciseSetId": "electric-field-definition-probes-v1",
+      "difficulty": 2,
+      "hints": [
+        {
+          "level": 1,
+          "title": "提示 1",
+          "content": "分别标出试探电荷的速度箭头和电场力箭头。场强方向的定义参照其中哪一个？"
+        },
+        {
+          "level": 2,
+          "title": "提示 2",
+          "content": "场强方向按正试探电荷的电场力方向约定。两次都在同一点，产生静电场的电荷也没有变化；仅改变试探电荷的速度会不会改变这里的场？"
+        }
+      ],
+      "questionHash": "888a5e8318e2597920355446db66b80584aa218b20ce49349dd8f8613e24b7d8"
+    },
+    {
+      "questionId": "probe-ef-line-tangent-v1",
+      "exerciseSetId": "electric-field-line-diagnosis-v1",
+      "difficulty": 2,
+      "hints": [
+        {
+          "level": 1,
+          "title": "提示 1",
+          "content": "只看经过 P 的电场线，在 P 处画一条很短的切线。它的方向会和远处箭头的斜率一样吗？"
+        },
+        {
+          "level": 2,
+          "title": "提示 2",
+          "content": "先用切线确定局部方向，再沿同一条电场线上的箭头确定切线的指向。"
+        }
+      ],
+      "questionHash": "dcaa1e568efa5392306a3f7963934c74f17ff3639f447384068f02b895786809"
+    },
+    {
+      "questionId": "assess-ef-line-force-negative-v1",
+      "exerciseSetId": "electric-field-line-diagnosis-v1",
+      "difficulty": 2,
+      "hints": [
+        {
+          "level": 1,
+          "title": "提示 1",
+          "content": "沿经过 P 的电场线画出 P 点切线，先依据线上的箭头标出电场方向。"
+        },
+        {
+          "level": 2,
+          "title": "提示 2",
+          "content": "题目要的是电场力。把负的 q 代入向量关系 F = qE，电场力箭头与电场箭头的夹角是多少？"
+        }
+      ],
+      "questionHash": "77703c19ad2c549486a743617ec863f326bb60bd10a1ee68accf32c2765d8c95"
+    },
+    {
+      "questionId": "probe-ef-line-force-acceleration-v1",
+      "exerciseSetId": "electric-field-line-diagnosis-v1",
+      "difficulty": 2,
+      "hints": [
+        {
+          "level": 1,
+          "title": "提示 1",
+          "content": "把题干明确给出的速度和图中需要读出的电场方向画成两个箭头。哪个箭头决定此刻的加速度？"
+        },
+        {
+          "level": 2,
+          "title": "提示 2",
+          "content": "用 P 点切线和电场线箭头判断场的方向。试探电荷为正且仅受电场力，用它的受力方向判断加速度。"
+        }
+      ],
+      "questionHash": "1b74cd326b86edf15991724cdb08b8172b0476b5837b3454ab17a413e4fe93de"
+    }
+  ]
+}
